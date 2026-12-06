@@ -1,0 +1,83 @@
+{
+ "id": "snake-id",
+ "sound": "tension",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Texas snakes",
+   "title": "Texas has all 4 kinds of venomous snakes",
+   "body": "Can you name them?"
+  },
+  {
+   "type": "text",
+   "kicker": "Rattlesnakes",
+   "title": "A rattle is a warning, not a promise",
+   "body": "Small or wet rattlesnakes do not always make much noise. Western diamondbacks have black and white bands before the rattle."
+  },
+  {
+   "type": "text",
+   "kicker": "Copperheads",
+   "title": "Hidden in the leaves",
+   "body": "Reddish brown crossbands that blend into leaf litter. Most bites happen when someone steps on one or reaches into a woodpile."
+  },
+  {
+   "type": "text",
+   "kicker": "Cottonmouths",
+   "title": "The white mouth",
+   "body": "Eastern half of Texas, near water. Lots of harmless water snakes get killed by mistake. Not sure? Leave it alone."
+  },
+  {
+   "type": "text",
+   "kicker": "Coral snakes",
+   "title": "Red touches yellow",
+   "body": "The only Texas snake with red and yellow bands touching. On the harmless milk snake, red touches black. Never pick one up to check."
+  },
+  {
+   "type": "end",
+   "title": "ID, avoid, and what to do if bitten",
+   "body": "Built on TPWD and Texas DSHS info.",
+   "cta": "Field Notes - link in bio",
+   "src": "Source: TPWD, Texas DSHS"
+  }
+ ],
+ "pin": {
+  "kicker": "Field Notes",
+  "title": "Venomous snakes of Texas: how to tell them apart",
+  "rows": [
+   [
+    "Rattlesnake",
+    "Rattle, banded tail"
+   ],
+   [
+    "Copperhead",
+    "Leaf litter bands"
+   ],
+   [
+    "Cottonmouth",
+    "White mouth"
+   ],
+   [
+    "Coral snake",
+    "Red touches yellow"
+   ]
+  ]
+ },
+ "story": {
+  "kicker": "New on Field Notes",
+  "title": "Venomous snakes of Texas",
+  "body": "How to ID them, avoid them, and what to do if someone is bitten.",
+  "cta": "Link in bio"
+ },
+ "caption": "Texas has all four groups of venomous snakes: rattlesnakes, copperheads, cottonmouths and coral snakes. Here is how to tell them apart. Not sure what you are looking at? Give it room and leave it alone. Full guide on Field Notes, link in bio. 🐍\n\nSource: Texas Parks and Wildlife, Texas DSHS.\n\n#texassnakes #rattlesnake #copperhead #texaswildlife #texas #outdoors",
+ "yt_title": "The 4 venomous snakes of Texas (and how to tell them apart) #shorts",
+ "yt_desc": "Texas has all four groups of dangerously venomous snakes in North America: rattlesnakes, copperheads, cottonmouths and the coral snake. Sources: TPWD, Texas DSHS. Full guide: https://webbitoutdoors.wordpress.com/2026/12/08/venomous-snakes-of-texas/",
+ "yt_tags": [
+  "texas snakes",
+  "venomous snakes",
+  "rattlesnake",
+  "copperhead",
+  "cottonmouth",
+  "coral snake"
+ ],
+ "link": "https://webbitoutdoors.wordpress.com/2026/12/08/venomous-snakes-of-texas/"
+}

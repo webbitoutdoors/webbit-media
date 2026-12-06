@@ -1,0 +1,106 @@
+{
+ "id": "coyote-setup",
+ "sound": "texas-night",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Predator hunting",
+   "title": "Why your first coyote never comes in",
+   "body": "It smelled you first."
+  },
+  {
+   "type": "text",
+   "kicker": "Rule one",
+   "title": "Play the wind",
+   "body": "A coyote circles downwind before it commits. Keep the wind in your face or crossing, with open ground downwind so you see it coming."
+  },
+  {
+   "type": "rows",
+   "kicker": "Your first stand",
+   "rows": [
+    [
+     "Park far away",
+     "Doors soft"
+    ],
+    [
+     "Sit with cover",
+     "Break outline"
+    ],
+    [
+     "Start the call",
+     "Soft"
+    ],
+    [
+     "Then build",
+     "Louder"
+    ],
+    [
+     "Stay",
+     "15 to 20 min"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Running coyote?",
+   "title": "Bark to stop it",
+   "body": "A sharp bark or lip squeak often makes it pause and look. Be ready before you make the noise."
+  },
+  {
+   "type": "text",
+   "kicker": "The law",
+   "title": "License still required",
+   "body": "No closed season or limit, but you need a hunting license and Hunter Ed applies."
+  },
+  {
+   "type": "end",
+   "title": "Full beginner coyote guide",
+   "cta": "Field Notes - link in bio",
+   "src": "Rules: TPWD Outdoor Annual"
+  }
+ ],
+ "pin": {
+  "kicker": "Field Notes",
+  "title": "Coyote hunting in Texas for beginners",
+  "rows": [
+   [
+    "Season",
+    "Open all year"
+   ],
+   [
+    "License",
+    "Required"
+   ],
+   [
+    "Set up",
+    "Wind in your face"
+   ],
+   [
+    "Call",
+    "Soft, then louder"
+   ],
+   [
+    "Each stand",
+    "15 to 20 min"
+   ]
+  ]
+ },
+ "story": {
+  "kicker": "New on Field Notes",
+  "title": "Coyote hunting in Texas for beginners",
+  "body": "The rules, the gear, and how to call in your first one.",
+  "cta": "Link in bio"
+ },
+ "caption": "Your first coyote probably smelled you before it ever saw you. Set up with the wind in your face, start soft, build volume, and give each stand 15 to 20 minutes. No closed season, but you still need a hunting license. Full guide on Field Notes, link in bio. 🐺\n\nSource: Texas Parks and Wildlife Outdoor Annual.\n\n#coyotehunting #predatorhunting #texashunting #hunting #texas #outdoors",
+ "yt_title": "Why your first coyote never comes in #shorts",
+ "yt_desc": "Beginner coyote calling: play the wind, get in quietly, start soft and build, stay 15 to 20 minutes, and bark to stop a running coyote. Texas coyotes are nongame: no closed season or bag limit, hunting license required (TPWD Outdoor Annual). Full guide: https://webbitoutdoors.wordpress.com/2026/12/10/coyote-hunting-texas-beginners/",
+ "yt_tags": [
+  "coyote hunting",
+  "predator calling",
+  "texas hunting",
+  "coyote calls",
+  "beginner hunting",
+  "tpwd"
+ ],
+ "link": "https://webbitoutdoors.wordpress.com/2026/12/10/coyote-hunting-texas-beginners/"
+}

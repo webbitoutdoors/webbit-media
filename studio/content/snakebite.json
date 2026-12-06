@@ -1,0 +1,111 @@
+{
+ "id": "snakebite",
+ "sound": "storm",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Snakebite",
+   "title": "Do NOT cut it. Do NOT suck it out.",
+   "body": "What to actually do."
+  },
+  {
+   "type": "rows",
+   "kicker": "Do",
+   "rows": [
+    [
+     "Get away from it",
+     "First"
+    ],
+    [
+     "Call 911",
+     "Hospital"
+    ],
+    [
+     "Take off rings",
+     "Before swelling"
+    ],
+    [
+     "Keep it still",
+     "Splint if needed"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "Do not",
+   "rows": [
+    [
+     "Cut the bite",
+     "No"
+    ],
+    [
+     "Suck the venom",
+     "No"
+    ],
+    [
+     "Tourniquet",
+     "No"
+    ],
+    [
+     "Ice",
+     "No"
+    ],
+    [
+     "Catch the snake",
+     "Photo only"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Good news",
+   "title": "You have time",
+   "body": "Texas DSHS: on average 1 to 2 people die from venomous snakebites in Texas each year. Get to the hospital and stay calm."
+  },
+  {
+   "type": "end",
+   "title": "Your car keys are your best snakebite kit",
+   "body": "General safety info, not medical advice.",
+   "cta": "Field Notes - link in bio",
+   "src": "Source: TPWD, Texas DSHS"
+  }
+ ],
+ "pin": {
+  "kicker": "Field Notes",
+  "title": "Snakebite first aid: what to do and what not to do",
+  "rows": [
+   [
+    "Do",
+    "Call 911"
+   ],
+   [
+    "Do",
+    "Remove rings"
+   ],
+   [
+    "Do",
+    "Keep limb still"
+   ],
+   [
+    "Do not",
+    "Cut or suck"
+   ],
+   [
+    "Do not",
+    "Tourniquet or ice"
+   ]
+  ]
+ },
+ "caption": "Snakebite? Forget the old camp tricks. Do not cut it, do not suck it out, no tourniquet, no ice. Get away from the snake, call 911, take off rings and tight boots, keep the limb still, and get to a hospital. General info, not medical advice. More on Field Notes, link in bio.\n\nSource: Texas Parks and Wildlife, Texas DSHS.\n\n#snakebite #firstaid #texassnakes #hikingsafety #texas #outdoors",
+ "yt_title": "Snakebite: what to do (and the myths to skip) #shorts",
+ "yt_desc": "Snakebite first aid from TPWD and Texas DSHS: move away from the snake, call 911 and get to a hospital, remove rings and tight clothing, keep the limb still. Do not cut, suck, tourniquet or ice the bite, and do not try to catch the snake. General safety information, not medical advice. More: https://webbitoutdoors.wordpress.com/2026/12/08/venomous-snakes-of-texas/",
+ "yt_tags": [
+  "snakebite",
+  "first aid",
+  "texas snakes",
+  "rattlesnake bite",
+  "hiking safety",
+  "tpwd"
+ ],
+ "link": "https://webbitoutdoors.wordpress.com/2026/12/08/venomous-snakes-of-texas/"
+}

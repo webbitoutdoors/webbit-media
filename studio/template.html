@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:P;font-weight:400;src:url(assets/fonts/poppins-latin-400-normal.woff2)}
+@font-face{font-family:P;font-weight:500;src:url(assets/fonts/poppins-latin-500-normal.woff2)}
+@font-face{font-family:P;font-weight:600;src:url(assets/fonts/poppins-latin-600-normal.woff2)}
+@font-face{font-family:P;font-weight:700;src:url(assets/fonts/poppins-latin-700-normal.woff2)}
+@font-face{font-family:P;font-weight:800;src:url(assets/fonts/poppins-latin-800-normal.woff2)}
+:root{--cream:#ECE3CE;--orange:#F28A2E;--bg1:#243224;--bg2:#141c14;--row:rgba(236,227,206,.07);--rowb:rgba(236,227,206,.12)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:var(--W);height:var(--H);overflow:hidden;background:var(--bg2)}
+#stage{position:relative;width:var(--W);height:var(--H);font-family:P,sans-serif;color:var(--cream);
+ background:radial-gradient(ellipse at 50% 30%,var(--bg1) 0%,var(--bg2) 85%)}
+canvas{position:absolute;inset:0}
+.logo{position:absolute;left:50%;transform:translateX(-50%);top:calc(var(--u)*5.5);width:calc(var(--u)*13);opacity:.95}
+.box{position:absolute;left:calc(var(--u)*8.5);right:calc(var(--u)*8.5);top:var(--top);}
+.kicker{color:var(--orange);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:calc(var(--u)*3.2);margin-bottom:calc(var(--u)*2.4)}
+.title{font-weight:800;line-height:1.08;font-size:calc(var(--u)*var(--ts));margin-bottom:calc(var(--u)*3)}
+.title em{font-style:normal;color:var(--orange)}
+.body{font-weight:500;line-height:1.38;font-size:calc(var(--u)*4.4);opacity:.93}
+.body b{color:var(--orange);font-weight:700}
+.rows{display:flex;flex-direction:column;gap:calc(var(--u)*1.6)}
+.r{display:flex;justify-content:space-between;align-items:center;gap:calc(var(--u)*3);background:var(--row);border:1px solid var(--rowb);border-radius:calc(var(--u)*1.6);padding:calc(var(--u)*2.4) calc(var(--u)*3)}
+.r .l{font-weight:600;font-size:calc(var(--u)*3.9)}
+.r .v{font-weight:700;color:var(--orange);font-size:calc(var(--u)*3.9);text-align:right;white-space:nowrap}
+.dots{position:absolute;left:0;right:0;top:var(--dots);display:flex;justify-content:center;gap:calc(var(--u)*1.1)}
+.dots i{width:calc(var(--u)*.9);height:calc(var(--u)*.9);border-radius:50%;background:rgba(236,227,206,.35)}
+.dots i.on{background:var(--orange)}
+.foot{position:absolute;left:calc(var(--u)*8.5);right:calc(var(--u)*8.5);bottom:var(--foot);font-size:calc(var(--u)*2.9);font-weight:500;opacity:.75;text-align:center}
+.cta{display:inline-block;margin-top:calc(var(--u)*3.4);background:var(--orange);color:#1a1a12;font-weight:800;border-radius:calc(var(--u)*5);padding:calc(var(--u)*2) calc(var(--u)*4.4);font-size:calc(var(--u)*4)}
+.src{margin-top:calc(var(--u)*3.6);font-size:calc(var(--u)*3);opacity:.7;font-weight:500}
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="topo"></canvas><img class="logo" src="assets/logo.png"><div id="content"></div></div>
+<script>
+// Data is injected as window.SLIDE before render() is called.
+function rand(seed){return function(){seed=(seed*16807)%2147483647;return (seed-1)/2147483646}}
+function topo(W,H,seed){
+  const c=document.getElementById('topo');c.width=W;c.height=H;const g=c.getContext('2d');
+  const r=rand(seed||7);g.lineWidth=Math.max(1.2,W/700);
+  const n=46;
+  for(let k=0;k<n;k++){
+    const y0=(k/(n-1))*H*1.15-H*.07, a1=40+r()*90, f1=.002+r()*.004, p1=r()*6.28, a2=15+r()*40, f2=.007+r()*.008, p2=r()*6.28;
+    g.strokeStyle='rgba(190,205,170,'+(0.10+r()*0.09)+')';g.beginPath();
+    for(let x=-20;x<=W+20;x+=8){const y=y0+a1*Math.sin(x*f1+p1+k*.21)+a2*Math.sin(x*f2+p2);x<0?g.moveTo(x,y):g.lineTo(x,y)}
+    g.stroke();
+  }
+}
+function esc(s){return String(s)}
+function render(){
+  const s=window.SLIDE, F=window.FMT;
+  const W=F.w,H=F.h,u=W/100;
+  const R=document.documentElement.style;
+  R.setProperty('--W',W+'px');R.setProperty('--H',H+'px');R.setProperty('--u',u+'px');
+  R.setProperty('--top',(F.top)+'px');R.setProperty('--dots',(F.dots)+'px');R.setProperty('--foot',(F.foot)+'px');
+  topo(W,H,s.seed||11);
+  let h='';
+  const ts=s.ts||(s.type==='hook'?9.6:7.6);
+  R.setProperty('--ts',ts);
+  if(s.kicker)h+='<div class="kicker">'+esc(s.kicker)+'</div>';
+  if(s.title)h+='<div class="title">'+esc(s.title)+'</div>';
+  if(s.body)h+='<div class="body">'+esc(s.body)+'</div>';
+  if(s.rows){h+='<div class="rows">'+s.rows.map(x=>'<div class="r"><span class="l">'+esc(x[0])+'</span><span class="v">'+esc(x[1])+'</span></div>').join('')+'</div>'}
+  if(s.cta)h+='<div class="cta">'+esc(s.cta)+'</div>';
+  if(s.src)h+='<div class="src">'+esc(s.src)+'</div>';
+  const box=document.createElement('div');box.className='box';box.innerHTML=h;
+  const ct=document.getElementById('content');ct.innerHTML='';ct.appendChild(box);
+  if(s.n>1){let d='<div class="dots">';for(let i=0;i<s.n;i++)d+='<i class="'+(i===s.i?'on':'')+'"></i>';ct.insertAdjacentHTML('beforeend',d+'</div>')}
+  if(s.foot)ct.insertAdjacentHTML('beforeend','<div class="foot">'+esc(s.foot)+'</div>');
+  // keep text inside the safe area: shrink title until the box fits
+  const maxH=F.safeBottom-F.top;let t=ts;
+  while(box.offsetHeight>maxH&&t>4){t-=.3;R.setProperty('--ts',t)}
+  box.querySelectorAll('.body,.r .l,.r .v').forEach(()=>{});
+  return {h:box.offsetHeight,max:maxH,ts:t};
+}
+</script>
+</body>
+</html>

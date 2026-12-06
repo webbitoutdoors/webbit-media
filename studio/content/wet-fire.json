@@ -1,0 +1,102 @@
+{
+ "id": "wet-fire",
+ "sound": "campfire",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Cold rain at camp",
+   "title": "Everything is soaked. Can you still get a fire going?",
+   "body": "Yes. Here is how."
+  },
+  {
+   "type": "text",
+   "kicker": "Look up, not down",
+   "title": "Skip the ground wood",
+   "body": "Ground wood soaks up water like a sponge. Use dead branches still on the tree. If it snaps with a crack, it is dry enough."
+  },
+  {
+   "type": "text",
+   "kicker": "Split it",
+   "title": "Dry wood hides inside",
+   "body": "Split a wrist-thick stick. The center is often dry, even after a day of rain."
+  },
+  {
+   "type": "rows",
+   "kicker": "Tinder that works wet",
+   "rows": [
+    [
+     "Feather sticks",
+     "4 to 6"
+    ],
+    [
+     "Fatwood",
+     "East Texas"
+    ],
+    [
+     "Cedar bark",
+     "Hill Country"
+    ],
+    [
+     "Packed starter",
+     "Always"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Build it right",
+   "title": "Raft first, then feed it slow",
+   "body": "Lay sticks side by side so your tinder stays off wet ground. Do not jump to big logs until the kindling is roaring."
+  },
+  {
+   "type": "end",
+   "title": "Full wet-weather fire guide",
+   "body": "Check for a county burn ban first, even when it is wet.",
+   "cta": "Field Notes - link in bio"
+  }
+ ],
+ "pin": {
+  "kicker": "Field Notes",
+  "title": "How to start a fire in wet weather",
+  "rows": [
+   [
+    "Find dry wood",
+    "Standing dead"
+   ],
+   [
+    "Split it open",
+    "Dry center"
+   ],
+   [
+    "Tinder",
+    "Feather sticks"
+   ],
+   [
+    "Base",
+    "Stick raft"
+   ],
+   [
+    "Feed it",
+    "Slow"
+   ]
+  ]
+ },
+ "story": {
+  "kicker": "New on Field Notes",
+  "title": "How to start a fire in wet or cold conditions",
+  "body": "Dry wood hides inside wet wood. Full guide is up now.",
+  "cta": "Link in bio"
+ },
+ "caption": "Everything at camp is soaked. You can still get a fire going. Look up, not down: dead branches still on the tree shed water. Split them, make feather sticks, build on a stick raft, and feed it slow. Check for a burn ban first. Full guide on Field Notes, link in bio. 🔥\n\n#bushcraft #firestarting #camping #wintercamping #texas #outdoors",
+ "yt_title": "How to start a fire when everything is wet #shorts",
+ "yt_desc": "Wet-weather fire basics: use standing dead wood, split it to reach the dry center, make feather sticks or use fatwood and cedar bark, build on a stick raft, and feed it slowly. Check for a county burn ban first. Full guide: https://webbitoutdoors.wordpress.com/2026/12/07/how-to-start-a-fire-in-wet-or-cold-conditions/",
+ "yt_tags": [
+  "bushcraft",
+  "fire starting",
+  "wet weather fire",
+  "camping",
+  "survival skills",
+  "texas"
+ ],
+ "link": "https://webbitoutdoors.wordpress.com/2026/12/07/how-to-start-a-fire-in-wet-or-cold-conditions/"
+}

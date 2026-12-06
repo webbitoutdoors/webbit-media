@@ -1,0 +1,271 @@
+{
+ "about": "WEBBiT daily posting queue. The daily scheduled task posts every item whose date is today (America/Chicago). Evening Reels are still posted by their own reminders through Dec 26.",
+ "boards": {
+  "hunting": "708261547587903714",
+  "fishing": "708261547587613192",
+  "bushcraft": "708261547587616821",
+  "gear": "708261547589027698",
+  "legends": "708261547589027699"
+ },
+ "items": [
+  {
+   "date": "2026-12-07",
+   "slot": "noon",
+   "type": "youtube_short",
+   "id": "wet-fire",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/reels/wet-fire.mp4",
+   "title": "How to start a fire when everything is wet #shorts",
+   "description": "Wet-weather fire basics: use standing dead wood, split it to reach the dry center, make feather sticks or use fatwood and cedar bark, build on a stick raft, and feed it slowly. Check for a county burn ban first. Full guide: https://webbitoutdoors.wordpress.com/2026/12/07/how-to-start-a-fire-in-wet-or-cold-conditions/",
+   "tags": [
+    "bushcraft",
+    "fire starting",
+    "wet weather fire",
+    "camping",
+    "survival skills",
+    "texas"
+   ],
+   "categoryId": "26"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "noon",
+   "type": "instagram_story",
+   "id": "wet-fire",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/stories/wet-fire.jpg"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "noon",
+   "type": "pinterest_pin",
+   "id": "wet-fire",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/pins/wet-fire.jpg",
+   "board_id": "708261547587616821",
+   "title": "How to start a fire in wet weather",
+   "description": "Everything at camp is soaked. You can still get a fire going. Look up, not down: dead branches still on the tree shed water. Split them, make feather sticks, build on a stick raft, and feed it slow. Check for a burn ban first. Full guide on Field Notes, link in bio. 🔥 #texas #outdoors",
+   "link": "https://webbitoutdoors.wordpress.com/2026/12/07/how-to-start-a-fire-in-wet-or-cold-conditions/?utm_source=pinterest&utm_medium=social&utm_campaign=daily",
+   "alt_text": "How to start a fire in wet weather"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "noon",
+   "type": "youtube_short",
+   "id": "snake-id",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/reels/snake-id.mp4",
+   "title": "The 4 venomous snakes of Texas (and how to tell them apart) #shorts",
+   "description": "Texas has all four groups of dangerously venomous snakes in North America: rattlesnakes, copperheads, cottonmouths and the coral snake. Sources: TPWD, Texas DSHS. Full guide: https://webbitoutdoors.wordpress.com/2026/12/08/venomous-snakes-of-texas/",
+   "tags": [
+    "texas snakes",
+    "venomous snakes",
+    "rattlesnake",
+    "copperhead",
+    "cottonmouth",
+    "coral snake"
+   ],
+   "categoryId": "26"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "noon",
+   "type": "instagram_story",
+   "id": "snake-id",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/stories/snake-id.jpg"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "noon",
+   "type": "pinterest_pin",
+   "id": "snake-id",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/pins/snake-id.jpg",
+   "board_id": "708261547589027699",
+   "title": "Venomous snakes of Texas: how to tell them apart",
+   "description": "Texas has all four groups of venomous snakes: rattlesnakes, copperheads, cottonmouths and coral snakes. Here is how to tell them apart. Not sure what you are looking at? Give it room and leave it alone. Full guide on Field Notes, link in bio. 🐍 #texas #outdoors",
+   "link": "https://webbitoutdoors.wordpress.com/2026/12/08/venomous-snakes-of-texas/?utm_source=pinterest&utm_medium=social&utm_campaign=daily",
+   "alt_text": "Venomous snakes of Texas: how to tell them apart"
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "noon",
+   "type": "youtube_short",
+   "id": "post-rut",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/reels/post-rut.mp4",
+   "title": "The rut is over. Here's how to still get a Texas buck #shorts",
+   "description": "Post-rut whitetail in Texas: bucks are worn down and food drives movement. Hunt food plots, acorns and green browse, focus on afternoons and cold fronts, and play the wind. North Zone general season ends Jan 3, 2027; South Zone ends Jan 17 (TPWD). Full guide: https://webbitoutdoors.wordpress.com/2026/12/09/late-season-whitetail-texas-how-deer-change-after-the-rut/",
+   "tags": [
+    "deer hunting",
+    "late season",
+    "whitetail",
+    "post rut",
+    "texas hunting",
+    "tpwd"
+   ],
+   "categoryId": "26"
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "noon",
+   "type": "instagram_story",
+   "id": "post-rut",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/stories/post-rut.jpg"
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "noon",
+   "type": "pinterest_pin",
+   "id": "post-rut",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/pins/post-rut.jpg",
+   "board_id": "708261547587903714",
+   "title": "Late-season whitetail in Texas: how deer change after the rut",
+   "description": "The rut is over across most of Texas. The deer are not gone, they are just eating and resting. Hunt the food, hunt afternoons, and hunt the first evening after a cold front. North Zone general season runs to Jan 3, South Zone to Jan 17. Full guide on Field Notes, link in bio. 🦌 #texas #outdoors",
+   "link": "https://webbitoutdoors.wordpress.com/2026/12/09/late-season-whitetail-texas-how-deer-change-after-the-rut/?utm_source=pinterest&utm_medium=social&utm_campaign=daily",
+   "alt_text": "Late-season whitetail in Texas: how deer change after the rut"
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "noon",
+   "type": "youtube_short",
+   "id": "coyote-setup",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/reels/coyote-setup.mp4",
+   "title": "Why your first coyote never comes in #shorts",
+   "description": "Beginner coyote calling: play the wind, get in quietly, start soft and build, stay 15 to 20 minutes, and bark to stop a running coyote. Texas coyotes are nongame: no closed season or bag limit, hunting license required (TPWD Outdoor Annual). Full guide: https://webbitoutdoors.wordpress.com/2026/12/10/coyote-hunting-texas-beginners/",
+   "tags": [
+    "coyote hunting",
+    "predator calling",
+    "texas hunting",
+    "coyote calls",
+    "beginner hunting",
+    "tpwd"
+   ],
+   "categoryId": "26"
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "noon",
+   "type": "instagram_story",
+   "id": "coyote-setup",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/stories/coyote-setup.jpg"
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "noon",
+   "type": "pinterest_pin",
+   "id": "coyote-setup",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/pins/coyote-setup.jpg",
+   "board_id": "708261547587903714",
+   "title": "Coyote hunting in Texas for beginners",
+   "description": "Your first coyote probably smelled you before it ever saw you. Set up with the wind in your face, start soft, build volume, and give each stand 15 to 20 minutes. No closed season, but you still need a hunting license. Full guide on Field Notes, link in bio. 🐺 #texas #outdoors",
+   "link": "https://webbitoutdoors.wordpress.com/2026/12/10/coyote-hunting-texas-beginners/?utm_source=pinterest&utm_medium=social&utm_campaign=daily",
+   "alt_text": "Coyote hunting in Texas for beginners"
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "noon",
+   "type": "youtube_short",
+   "id": "snakebite",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/reels/snakebite.mp4",
+   "title": "Snakebite: what to do (and the myths to skip) #shorts",
+   "description": "Snakebite first aid from TPWD and Texas DSHS: move away from the snake, call 911 and get to a hospital, remove rings and tight clothing, keep the limb still. Do not cut, suck, tourniquet or ice the bite, and do not try to catch the snake. General safety information, not medical advice. More: https://webbitoutdoors.wordpress.com/2026/12/08/venomous-snakes-of-texas/",
+   "tags": [
+    "snakebite",
+    "first aid",
+    "texas snakes",
+    "rattlesnake bite",
+    "hiking safety",
+    "tpwd"
+   ],
+   "categoryId": "26"
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "noon",
+   "type": "instagram_story",
+   "id": "story-best-rifles-2026",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/stories/story-best-rifles-2026.jpg"
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "noon",
+   "type": "pinterest_pin",
+   "id": "snakebite",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/pins/snakebite.jpg",
+   "board_id": "708261547587616821",
+   "title": "Snakebite first aid: what to do and what not to do",
+   "description": "Snakebite? Forget the old camp tricks. Do not cut it, do not suck it out, no tourniquet, no ice. Get away from the snake, call 911, take off rings and tight boots, keep the limb still, and get to a hospital. General info, not medical advice. More on Field Notes, link in bio. #texas #outdoors",
+   "link": "https://webbitoutdoors.wordpress.com/2026/12/08/venomous-snakes-of-texas/?utm_source=pinterest&utm_medium=social&utm_campaign=daily",
+   "alt_text": "Snakebite first aid: what to do and what not to do"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "noon",
+   "type": "youtube_short",
+   "id": "field-dress",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/reels/field-dress.mp4",
+   "title": "How to field dress a deer (first-timer steps) #shorts",
+   "description": "Field dressing a deer step by step: tag it first (Texas rules), open the belly with the two-finger trick, free and tie off the back end, cut the diaphragm and windpipe, roll it out, and cool the meat fast. Full guide: https://webbitoutdoors.wordpress.com/2026/11/09/how-to-field-dress-a-deer-step-by-step-for-first-timers/",
+   "tags": [
+    "field dressing",
+    "deer hunting",
+    "first deer",
+    "how to gut a deer",
+    "texas hunting",
+    "whitetail"
+   ],
+   "categoryId": "26"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "noon",
+   "type": "instagram_story",
+   "id": "story-lions-bears",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/stories/story-lions-bears.jpg"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "noon",
+   "type": "pinterest_pin",
+   "id": "field-dress",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/pins/field-dress.jpg",
+   "board_id": "708261547587903714",
+   "title": "How to field dress a deer: step by step for first-timers",
+   "description": "Your first deer is down. Tag it first, then open the belly with the two-finger trick so you never nick the guts. Free the back end, cut the diaphragm and windpipe, roll it out, and get that deer cold fast. Full step-by-step on Field Notes, link in bio. 🦌 #texas #outdoors",
+   "link": "https://webbitoutdoors.wordpress.com/2026/11/09/how-to-field-dress-a-deer-step-by-step-for-first-timers/?utm_source=pinterest&utm_medium=social&utm_campaign=daily",
+   "alt_text": "How to field dress a deer: step by step for first-timers"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "noon",
+   "type": "youtube_short",
+   "id": "winter-dove",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/reels/winter-dove.mp4",
+   "title": "Texas winter dove season 2026-27: dates and limits #shorts",
+   "description": "Texas 2026-27 second dove split: Central Dec 11 - Jan 14, North Dec 18 - Jan 7, South Dec 18 - Jan 21. Daily bag 15 (max 2 white-tipped), shooting hours to sunset, hunting license plus Migratory Game Bird Endorsement and HIP. No hunting over bait (federal law). Sources: TPWD, USFWS. Full guide: https://webbitoutdoors.wordpress.com/2026/12/13/winter-dove-season-texas-second-split/",
+   "tags": [
+    "dove hunting",
+    "texas dove season",
+    "winter dove",
+    "tpwd",
+    "wingshooting",
+    "texas hunting"
+   ],
+   "categoryId": "26"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "noon",
+   "type": "instagram_story",
+   "id": "winter-dove",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/stories/winter-dove.jpg"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "noon",
+   "type": "pinterest_pin",
+   "id": "winter-dove",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/pins/winter-dove.jpg",
+   "board_id": "708261547587903714",
+   "title": "Texas winter dove season: the second split most hunters skip",
+   "description": "Dove season is open again in Texas. Central Zone: Dec 11 to Jan 14. North: Dec 18 to Jan 7. South: Dec 18 to Jan 21. 15 a day, no more than 2 white-tipped. Bring your Migratory Game Bird Endorsement and HIP. Full guide on Field Notes, link in bio. 🕊️ #texas #outdoors",
+   "link": "https://webbitoutdoors.wordpress.com/2026/12/13/winter-dove-season-texas-second-split/?utm_source=pinterest&utm_medium=social&utm_campaign=daily",
+   "alt_text": "Texas winter dove season: the second split most hunters skip"
+  }
+ ]
+}

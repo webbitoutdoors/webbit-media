@@ -1,0 +1,95 @@
+{
+ "id": "field-dress",
+ "sound": "campfire",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "First deer",
+   "title": "Your deer is down. Now what?",
+   "body": "Field dressing in 6 steps."
+  },
+  {
+   "type": "text",
+   "kicker": "Step zero",
+   "title": "Tag it first",
+   "body": "In Texas, fill out and attach the tag before the deer is moved. Proof of sex stays with the deer."
+  },
+  {
+   "type": "text",
+   "kicker": "The big one",
+   "title": "The two-finger trick",
+   "body": "Open the belly with two fingers in a V, blade edge up between them. Your fingers push the guts away so you do not puncture anything."
+  },
+  {
+   "type": "rows",
+   "kicker": "Then",
+   "rows": [
+    [
+     "Free the back end",
+     "Tie it off"
+    ],
+    [
+     "Cut the diaphragm",
+     "Close to ribs"
+    ],
+    [
+     "Cut the windpipe",
+     "Go slow"
+    ],
+    [
+     "Roll it out",
+     "One mass"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Most important in Texas",
+   "title": "Get it cold fast",
+   "body": "Bacteria grow fast in warm meat. Prop the cavity open and get it on ice or to a cooler."
+  },
+  {
+   "type": "end",
+   "title": "Full step-by-step guide",
+   "cta": "Field Notes - link in bio"
+  }
+ ],
+ "pin": {
+  "kicker": "Field Notes",
+  "title": "How to field dress a deer: step by step for first-timers",
+  "rows": [
+   [
+    "Step 0",
+    "Tag it first"
+   ],
+   [
+    "Open belly",
+    "Two-finger V"
+   ],
+   [
+    "Back end",
+    "Tie it off"
+   ],
+   [
+    "Chest",
+    "Diaphragm, windpipe"
+   ],
+   [
+    "Finish",
+    "Get it cold fast"
+   ]
+  ]
+ },
+ "caption": "Your first deer is down. Tag it first, then open the belly with the two-finger trick so you never nick the guts. Free the back end, cut the diaphragm and windpipe, roll it out, and get that deer cold fast. Full step-by-step on Field Notes, link in bio. 🦌\n\n#deerhunting #fielddressing #firstdeer #texashunting #whitetail #hunting",
+ "yt_title": "How to field dress a deer (first-timer steps) #shorts",
+ "yt_desc": "Field dressing a deer step by step: tag it first (Texas rules), open the belly with the two-finger trick, free and tie off the back end, cut the diaphragm and windpipe, roll it out, and cool the meat fast. Full guide: https://webbitoutdoors.wordpress.com/2026/11/09/how-to-field-dress-a-deer-step-by-step-for-first-timers/",
+ "yt_tags": [
+  "field dressing",
+  "deer hunting",
+  "first deer",
+  "how to gut a deer",
+  "texas hunting",
+  "whitetail"
+ ],
+ "link": "https://webbitoutdoors.wordpress.com/2026/11/09/how-to-field-dress-a-deer-step-by-step-for-first-timers/"
+}
