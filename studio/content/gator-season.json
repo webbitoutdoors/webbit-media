@@ -1,0 +1,73 @@
+{
+ "id": "gator-season",
+ "sound": "dawn-woods",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Yes, really",
+   "title": "Can you hunt alligators in Texas?",
+   "body": "Yes. But not like deer season."
+  },
+  {
+   "type": "rows",
+   "kicker": "Core counties",
+   "rows": [
+    [
+     "Season",
+     "Sept 10 - 30"
+    ],
+    [
+     "Tags",
+     "Landowner CITES"
+    ],
+    [
+     "Example",
+     "Chambers, Jefferson"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "Rest of the state",
+   "rows": [
+    [
+     "Season",
+     "Apr 1 - June 30"
+    ],
+    [
+     "Bag limit",
+     "1 per year"
+    ],
+    [
+     "Report",
+     "Within 72 hrs"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Methods",
+   "title": "No shooting from public water",
+   "body": "Hook-and-line sets on private land, gigs, snares, archery with a float. Firearms only in limited cases."
+  },
+  {
+   "type": "end",
+   "title": "Most first-timers go with a guide",
+   "body": "Read the Outdoor Annual alligator rules first.",
+   "cta": "Field Notes - link in bio",
+   "src": "Source: TPWD 2026-27 Outdoor Annual"
+  }
+ ],
+ "caption": "Yes, you can hunt alligators in Texas, but you cannot just buy a license and go. Core counties run Sept 10 to 30 with landowner tags. The rest of the state runs Apr 1 to June 30, 2027, one gator a year, reported within 72 hours. No shooting from public water. Full guide on Field Notes, link in bio. 🐊\n\nSource: Texas Parks and Wildlife 2026-27 Outdoor Annual.\n\n#gatorhunting #alligator #texashunting #easttexas #texas #hunting",
+ "yt_title": "Can you hunt alligators in Texas? #shorts",
+ "yt_desc": "Texas alligator season (2026-27 Outdoor Annual): core counties Sept 10-30, 2026 with landowner CITES tags after a TPWD inspection; non-core counties Apr 1 - June 30, 2027, one per person per year, report within 72 hours for a CITES tag. Any resident hunting license. Shooting from or across public water is illegal. Source: TPWD. Full guide: https://webbitoutdoors.wordpress.com/2026/12/14/alligators-in-texas/",
+ "yt_tags": [
+  "alligator hunting",
+  "gator hunting texas",
+  "texas hunting",
+  "alligator season",
+  "tpwd",
+  "east texas"
+ ],
+ "link": "https://webbitoutdoors.wordpress.com/2026/12/14/alligators-in-texas/"
+}

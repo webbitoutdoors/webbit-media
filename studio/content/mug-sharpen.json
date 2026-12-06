@@ -1,0 +1,101 @@
+{
+ "id": "mug-sharpen",
+ "sound": "porch-picking",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Deer camp hack",
+   "title": "Your knife is dull and you forgot the stone",
+   "body": "Grab a coffee mug."
+  },
+  {
+   "type": "text",
+   "kicker": "Flip it over",
+   "title": "The rough ring on the bottom",
+   "body": "That unglazed ring works like a medium-grit stone."
+  },
+  {
+   "type": "rows",
+   "kicker": "How",
+   "rows": [
+    [
+     "Angle",
+     "About 20 degrees"
+    ],
+    [
+     "Strokes",
+     "About 10"
+    ],
+    [
+     "Direction",
+     "Heel to tip"
+    ],
+    [
+     "Then",
+     "Flip and repeat"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Find 20 degrees",
+   "title": "Halve it, then halve it again",
+   "body": "Straight up is 90. Tilt halfway is 45. Halfway again is about 22. Close enough."
+  },
+  {
+   "type": "text",
+   "kicker": "Gray streaks?",
+   "title": "That means it is working",
+   "body": "It is steel coming off the blade. Wash the mug when you are done."
+  },
+  {
+   "type": "end",
+   "title": "4 ways to sharpen in the field",
+   "cta": "Field Notes - link in bio"
+  }
+ ],
+ "pin": {
+  "kicker": "Field Notes",
+  "title": "How to sharpen a knife in the field (no fancy gear)",
+  "rows": [
+   [
+    "Best",
+    "Pocket diamond stone"
+   ],
+   [
+    "Backup",
+    "Bottom of a mug"
+   ],
+   [
+    "Quick fix",
+    "Strop on a belt"
+   ],
+   [
+    "Angle",
+    "About 20 degrees"
+   ],
+   [
+    "Test",
+    "Slice paper"
+   ]
+  ]
+ },
+ "story": {
+  "kicker": "New on Field Notes",
+  "title": "How to sharpen a knife in the field",
+  "body": "No fancy gear. Even a coffee mug works.",
+  "cta": "Link in bio"
+ },
+ "caption": "Dull knife at deer camp and no stone? Flip a coffee mug over. The rough unglazed ring on the bottom works like a medium-grit stone. About 20 degrees, about 10 strokes a side, heel to tip. 3 more field methods on Field Notes, link in bio. 🔪\n\n#knifesharpening #bushcraft #deercamp #huntingtips #texas #outdoors",
+ "yt_title": "Sharpen a knife with a coffee mug #shorts",
+ "yt_desc": "Field knife sharpening trick: the unglazed ring on the bottom of a ceramic mug works like a medium-grit stone. Hold about 20 degrees, about 10 strokes heel to tip per side. Gray streaks mean it is working. Full guide with 4 field methods: https://webbitoutdoors.wordpress.com/2026/12/15/how-to-sharpen-a-knife-in-the-field/",
+ "yt_tags": [
+  "knife sharpening",
+  "coffee mug sharpening",
+  "bushcraft",
+  "camp hacks",
+  "hunting knife",
+  "deer camp"
+ ],
+ "link": "https://webbitoutdoors.wordpress.com/2026/12/15/how-to-sharpen-a-knife-in-the-field/"
+}

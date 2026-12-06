@@ -1,0 +1,89 @@
+{
+ "id": "car-winter-seasons",
+ "carousel": [
+  {
+   "type": "hook",
+   "kicker": "Save this",
+   "title": "What you can still hunt in Texas this winter",
+   "body": "2026-27 cheat sheet."
+  },
+  {
+   "type": "rows",
+   "kicker": "Whitetail, general",
+   "rows": [
+    [
+     "North Zone",
+     "Ends Jan 3"
+    ],
+    [
+     "South Zone",
+     "Ends Jan 17"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "Whitetail, special late",
+   "rows": [
+    [
+     "North Zone",
+     "Jan 4 - 17"
+    ],
+    [
+     "South Zone",
+     "Jan 18 - 31"
+    ],
+    [
+     "Note",
+     "Different rules"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "Dove, second split",
+   "rows": [
+    [
+     "Central",
+     "Dec 11 - Jan 14"
+    ],
+    [
+     "North",
+     "Dec 18 - Jan 7"
+    ],
+    [
+     "South",
+     "Dec 18 - Jan 21"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "More options",
+   "rows": [
+    [
+     "Javelina, N zone",
+     "To Feb 28"
+    ],
+    [
+     "Hogs, private",
+     "Year-round"
+    ],
+    [
+     "Coyotes, private",
+     "Year-round"
+    ]
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Check your county before you go",
+   "body": "Rules vary by county. Use the TPWD Outdoor Annual.",
+   "cta": "Guides: link in bio",
+   "src": "Source: TPWD 2026-27 season dates"
+  }
+ ],
+ "caption": "Season is not over. Save this 2026-27 winter cheat sheet: whitetail, the special late season, the dove second split, javelina, hogs and coyotes. Check your county in the TPWD Outdoor Annual before you go. Send it to your hunting group. 🦌\n\nSource: Texas Parks and Wildlife 2026-27 season dates and Outdoor Annual.\n\n#texashunting #deerseason #dovehunting #hoghunting #texas #hunting",
+ "link": "https://webbitoutdoors.wordpress.com/2026/12/09/late-season-whitetail-texas-how-deer-change-after-the-rut/",
+ "slides": []
+}

@@ -1,0 +1,45 @@
+{
+ "id": "car-snake-id",
+ "carousel": [
+  {
+   "type": "hook",
+   "kicker": "Save this",
+   "title": "Texas venomous snakes: ID cheat sheet",
+   "body": "Swipe through all 4."
+  },
+  {
+   "type": "text",
+   "kicker": "1. Rattlesnakes",
+   "title": "Rattle, banded tail",
+   "body": "Western diamondbacks have black and white bands before the rattle. Small or wet ones may not rattle much."
+  },
+  {
+   "type": "text",
+   "kicker": "2. Copperheads",
+   "title": "Leaf litter bands",
+   "body": "Chestnut crossbands that vanish in dead leaves. Watch woodpiles and where you step."
+  },
+  {
+   "type": "text",
+   "kicker": "3. Cottonmouths",
+   "title": "White mouth, near water",
+   "body": "Eastern half of Texas. Harmless water snakes get mistaken for them. Not sure? Leave it."
+  },
+  {
+   "type": "text",
+   "kicker": "4. Coral snakes",
+   "title": "Red touches yellow",
+   "body": "On the harmless milk snake, red touches black. Never pick one up to check."
+  },
+  {
+   "type": "end",
+   "title": "Bitten? Call 911. No cutting, no sucking, no ice.",
+   "body": "General info, not medical advice.",
+   "cta": "Full guide: link in bio",
+   "src": "Source: TPWD, Texas DSHS"
+  }
+ ],
+ "caption": "Save this before your next hike or hunt. The 4 venomous snakes of Texas and how to tell them apart. Swipe through, then send it to the person in your group who always reaches under logs. Full guide on Field Notes, link in bio. 🐍\n\nSource: Texas Parks and Wildlife, Texas DSHS.\n\n#texassnakes #rattlesnake #copperhead #cottonmouth #coralsnake #texas",
+ "link": "https://webbitoutdoors.wordpress.com/2026/12/08/venomous-snakes-of-texas/",
+ "slides": []
+}

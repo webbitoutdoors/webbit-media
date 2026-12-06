@@ -1,0 +1,100 @@
+{
+ "id": "gator-safety",
+ "sound": "texas-night",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "East Texas water",
+   "title": "You might be 10 feet from a gator right now",
+   "body": "They float with just eyes and nostrils showing."
+  },
+  {
+   "type": "text",
+   "kicker": "Where they live",
+   "title": "The eastern third of Texas",
+   "body": "Coastal marshes, bayous, rivers, stock ponds and big reservoirs. Assume one could be close."
+  },
+  {
+   "type": "rows",
+   "kicker": "TPWD rules",
+   "rows": [
+    [
+     "Stay back",
+     "30 feet"
+    ],
+    [
+     "It hisses",
+     "Back away"
+    ],
+    [
+     "Swim at dusk",
+     "Don't"
+    ],
+    [
+     "Pets",
+     "Leashed"
+    ],
+    [
+     "Baby gators",
+     "Leave alone"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Never feed one",
+   "title": "It is a crime in Texas",
+   "body": "Feeding an alligator is a Class C misdemeanor, fine up to $500. Fed gators learn people mean food."
+  },
+  {
+   "type": "end",
+   "title": "Alligators in Texas: the full guide",
+   "cta": "Field Notes - link in bio",
+   "src": "Source: TPWD"
+  }
+ ],
+ "pin": {
+  "kicker": "Field Notes",
+  "title": "Alligators in Texas: where they live and how to stay safe",
+  "rows": [
+   [
+    "Range",
+    "Eastern third"
+   ],
+   [
+    "Size",
+    "6 to 14 feet"
+   ],
+   [
+    "Stay back",
+    "30 feet"
+   ],
+   [
+    "Feeding",
+    "Illegal"
+   ],
+   [
+    "Hissing",
+    "Back away"
+   ]
+  ]
+ },
+ "story": {
+  "kicker": "New on Field Notes",
+  "title": "Alligators in Texas",
+  "body": "Where they live, how to stay safe, and how gator season works.",
+  "cta": "Link in bio"
+ },
+ "caption": "If you fish or hunt in East Texas, you are in gator country. Stay 30 feet back, back away if it hisses, keep pets leashed, and never feed one. It is illegal in Texas. Full guide on Field Notes, link in bio. 🐊\n\nSource: Texas Parks and Wildlife.\n\n#alligator #texaswildlife #easttexas #fishing #texas #outdoors",
+ "yt_title": "Alligators in Texas: the 30 foot rule #shorts",
+ "yt_desc": "Alligators live across the eastern third of Texas. TPWD safety rules: stay at least 30 feet away, back off if one hisses, do not swim at dusk, night or dawn in gator water, keep pets leashed, leave babies alone. Feeding an alligator is a Class C misdemeanor (up to $500). Source: TPWD. Full guide: https://webbitoutdoors.wordpress.com/2026/12/14/alligators-in-texas/",
+ "yt_tags": [
+  "alligator",
+  "texas alligators",
+  "gator safety",
+  "texas wildlife",
+  "east texas",
+  "tpwd"
+ ],
+ "link": "https://webbitoutdoors.wordpress.com/2026/12/14/alligators-in-texas/"
+}
