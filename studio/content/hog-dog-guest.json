@@ -1,0 +1,67 @@
+{
+ "id": "hog-dog-guest",
+ "sound": "trail-beat",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "First hog dog hunt?",
+   "title": "How to be the guest they invite back",
+   "body": "5 rules."
+  },
+  {
+   "type": "rows",
+   "kicker": "Rules",
+   "rows": [
+    [
+     "Dog owner",
+     "Listen to them"
+    ],
+    [
+     "The bay",
+     "Stay behind"
+    ],
+    [
+     "Near dogs",
+     "Never shoot"
+    ],
+    [
+     "Clothes",
+     "Brush boots, pants"
+    ],
+    [
+     "Cleaning",
+     "Wear gloves"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Why gloves",
+   "title": "Hogs carry disease",
+   "body": "Feral hogs can carry diseases that spread to people, including swine brucellosis."
+  },
+  {
+   "type": "text",
+   "kicker": "Before the hunt",
+   "title": "Get permission first",
+   "body": "Dogs do not read fence lines. Good hog hunters work it out with neighbors ahead of time."
+  },
+  {
+   "type": "end",
+   "title": "Full hog dog guide",
+   "cta": "Field Notes - link in bio"
+  }
+ ],
+ "caption": "Got invited on your first hog dog hunt? Listen to the dog owner, stay behind the handler at the bay, never shoot near the dogs, wear brush pants, and wear gloves when you clean one. Tag the buddy who would run straight into the bay. Full guide on Field Notes, link in bio. 🐗\n\n#hogdogs #hoghunting #texashunting #feralhogs #texas #hunting",
+ "yt_title": "First hog dog hunt? 5 rules #shorts",
+ "yt_desc": "Rules for your first hog dog hunt: listen to the dog owner, stay behind the handler at the bay, never shoot near the dogs, wear brush boots and pants, and wear gloves when cleaning (feral hogs can carry swine brucellosis). Get landowner and neighbor permission first. Full guide: https://webbitoutdoors.wordpress.com/2026/12/21/hog-hunting-with-dogs-bay-vs-catch-dogs/",
+ "yt_tags": [
+  "hog dogs",
+  "hog hunting",
+  "texas hunting",
+  "feral hogs",
+  "hunting tips",
+  "hog dog hunt"
+ ],
+ "link": "https://webbitoutdoors.wordpress.com/2026/12/21/hog-hunting-with-dogs-bay-vs-catch-dogs/"
+}

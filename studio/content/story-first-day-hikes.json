@@ -1,0 +1,33 @@
+{
+ "id": "story-first-day-hikes",
+ "story": {
+  "kicker": "New on Field Notes",
+  "title": "First Day Hikes 2027",
+  "body": "Start the new year on a Texas state park trail.",
+  "cta": "Link in bio"
+ },
+ "pin": {
+  "kicker": "Field Notes",
+  "title": "First Day Hikes 2027: start the new year on a Texas state park trail",
+  "rows": [
+   [
+    "When",
+    "Jan 1, 2027"
+   ],
+   [
+    "Where",
+    "Texas state parks"
+   ],
+   [
+    "Cost",
+    "Park entry"
+   ],
+   [
+    "Tip",
+    "Buy a day pass early"
+   ]
+  ]
+ },
+ "link": "https://webbitoutdoors.wordpress.com/2026/12/23/first-day-hikes-2027-texas-state-parks/",
+ "slides": []
+}

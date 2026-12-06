@@ -1,5 +1,5 @@
 {
- "about": "WEBBiT daily posting queue. The daily scheduled task posts every item whose date is today (America/Chicago). Evening Reels are still posted by their own reminders through Dec 26.",
+ "about": "WEBBiT posting queue. 'noon' items are posted by the daily 11:41 CT task, 'evening' items by the 6:09 PM CT task. Evening Reels before Dec 27 are still posted by their own reminders.",
  "boards": {
   "hunting": "708261547587903714",
   "fishing": "708261547587613192",
@@ -539,6 +539,243 @@
    "description": "May 1971, Fouke, Arkansas, a short drive from Texarkana. A man says something hairy and 7 feet tall grabbed him at his own front door. The tracks had three toes. A year later it was a drive-in movie. Real or not? Tell us below. Full story on Field Notes, link in bio. 👣 #texas #outdoors",
    "link": "https://webbitoutdoors.wordpress.com/2026/12/20/fouke-monster-boggy-creek/?utm_source=pinterest&utm_medium=social&utm_campaign=daily",
    "alt_text": "The Fouke Monster: the Boggy Creek legend near Texarkana"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "noon",
+   "type": "youtube_short",
+   "id": "bay-vs-catch",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/reels/bay-vs-catch.mp4",
+   "title": "Bay dog vs catch dog: how Texas hog dogs work #shorts",
+   "description": "How a hog dog team works: bay dogs (curs and hounds like the Black Mouth Cur, Blue Lacy, Catahoula and Plott) find the hog and hold it at bay; catch dogs grab and hold it until the hunter moves in. Protective cut collars, cut vests and GPS collars. Sources: Texas A&M feral hog program, TPWD. Full guide: https://webbitoutdoors.wordpress.com/2026/12/21/hog-hunting-with-dogs-bay-vs-catch-dogs/",
+   "tags": [
+    "hog dogs",
+    "hog hunting",
+    "bay dog",
+    "catch dog",
+    "texas hunting",
+    "blue lacy"
+   ],
+   "categoryId": "26"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "noon",
+   "type": "instagram_story",
+   "id": "bay-vs-catch",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/stories/bay-vs-catch.jpg"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "noon",
+   "type": "pinterest_pin",
+   "id": "bay-vs-catch",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/pins/bay-vs-catch.jpg",
+   "board_id": "708261547587903714",
+   "title": "Hog hunting with dogs in Texas: bay dogs vs catch dogs",
+   "description": "Bay dog finds it and holds it. Catch dog closes it out. That is how a Texas hog dog team works. Blue Lacy, Black Mouth Cur, Catahoula, Plott: what runs on your team? Full breakdown on Field Notes, link in bio. 🐗🐕 #texas #outdoors",
+   "link": "https://webbitoutdoors.wordpress.com/2026/12/21/hog-hunting-with-dogs-bay-vs-catch-dogs/?utm_source=pinterest&utm_medium=social&utm_campaign=daily",
+   "alt_text": "Hog hunting with dogs in Texas: bay dogs vs catch dogs"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "noon",
+   "type": "instagram_carousel",
+   "id": "car-hog-dogs",
+   "files": [
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-hog-dogs-1.jpg",
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-hog-dogs-2.jpg",
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-hog-dogs-3.jpg",
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-hog-dogs-4.jpg",
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-hog-dogs-5.jpg",
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-hog-dogs-6.jpg"
+   ],
+   "caption": "Save this. How a Texas hog dog team works: bay dogs, catch dogs, the breeds, and the rules. Send it to your hog crew. Full guide on Field Notes, link in bio. 🐗\n\nSources: Texas Parks and Wildlife, Texas A&M feral hog program.\n\n#hogdogs #hoghunting #feralhogs #texashunting #texas #hunting"
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "noon",
+   "type": "youtube_short",
+   "id": "hog-dog-guest",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/reels/hog-dog-guest.mp4",
+   "title": "First hog dog hunt? 5 rules #shorts",
+   "description": "Rules for your first hog dog hunt: listen to the dog owner, stay behind the handler at the bay, never shoot near the dogs, wear brush boots and pants, and wear gloves when cleaning (feral hogs can carry swine brucellosis). Get landowner and neighbor permission first. Full guide: https://webbitoutdoors.wordpress.com/2026/12/21/hog-hunting-with-dogs-bay-vs-catch-dogs/",
+   "tags": [
+    "hog dogs",
+    "hog hunting",
+    "texas hunting",
+    "feral hogs",
+    "hunting tips",
+    "hog dog hunt"
+   ],
+   "categoryId": "26"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "noon",
+   "type": "youtube_short",
+   "id": "blue-lacy",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/reels/blue-lacy.mp4",
+   "title": "Texas has an official state dog (it's a hog dog) #shorts",
+   "description": "The Blue Lacy is the official state dog of Texas and works as a bay dog on Texas hog hunts. Full guide to bay dogs and catch dogs: https://webbitoutdoors.wordpress.com/2026/12/21/hog-hunting-with-dogs-bay-vs-catch-dogs/",
+   "tags": [
+    "blue lacy",
+    "texas state dog",
+    "hog dogs",
+    "texas trivia",
+    "bay dog",
+    "texas"
+   ],
+   "categoryId": "26"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "noon",
+   "type": "instagram_story",
+   "id": "story-first-day-hikes",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/stories/story-first-day-hikes.jpg"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "noon",
+   "type": "pinterest_pin",
+   "id": "story-first-day-hikes",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/pins/story-first-day-hikes.jpg",
+   "board_id": "708261547587616821",
+   "title": "First Day Hikes 2027: start the new year on a Texas state park trail",
+   "description": "Start the new year on a Texas state park trail. #texas #outdoors",
+   "link": "https://webbitoutdoors.wordpress.com/2026/12/23/first-day-hikes-2027-texas-state-parks/?utm_source=pinterest&utm_medium=social&utm_campaign=daily",
+   "alt_text": "First Day Hikes 2027: start the new year on a Texas state park trail"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "noon",
+   "type": "instagram_carousel",
+   "id": "car-sharpen",
+   "files": [
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-sharpen-1.jpg",
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-sharpen-2.jpg",
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-sharpen-3.jpg",
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-sharpen-4.jpg",
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-sharpen-5.jpg",
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-sharpen-6.jpg"
+   ],
+   "caption": "Save this for deer camp. How to find 20 degrees, the Sharpie trick, 4 ways to sharpen in the field, and 3 ways to test your edge. Full guide on Field Notes, link in bio. 🔪\n\n#knifesharpening #bushcraft #huntingknife #deercamp #texas #outdoors"
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "noon",
+   "type": "youtube_short",
+   "id": "whooping-cranes",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/reels/whooping-cranes.mp4",
+   "title": "The tallest bird in North America winters in Texas #shorts",
+   "description": "Whooping cranes stand nearly 5 feet tall. The only natural wild flock winters on the Texas coast around Aransas National Wildlife Refuge near Rockport, November through March (TPWD). The flock was down to 18 birds by the late 1930s. View from the refuge tower and boardwalks or a Rockport boat tour. Full guide: https://webbitoutdoors.wordpress.com/2026/12/25/winter-wildlife-watching-texas/",
+   "tags": [
+    "whooping crane",
+    "texas wildlife",
+    "aransas",
+    "rockport",
+    "birding",
+    "texas coast"
+   ],
+   "categoryId": "26"
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "noon",
+   "type": "instagram_story",
+   "id": "whooping-cranes",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/stories/whooping-cranes.jpg"
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "noon",
+   "type": "pinterest_pin",
+   "id": "whooping-cranes",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/pins/whooping-cranes.jpg",
+   "board_id": "708261547589027699",
+   "title": "Winter wildlife in Texas: cranes, eagles and geese worth a drive",
+   "description": "The tallest bird in North America spends the winter in Texas. Whooping cranes stand nearly 5 feet tall and winter around Aransas National Wildlife Refuge near Rockport from November to March. By the late 1930s there were just 18. Merry Christmas from WEBBiT. Full guide on Field Notes, link in bio. #texas #outdoors",
+   "link": "https://webbitoutdoors.wordpress.com/2026/12/25/winter-wildlife-watching-texas/?utm_source=pinterest&utm_medium=social&utm_campaign=daily",
+   "alt_text": "Winter wildlife in Texas: cranes, eagles and geese worth a drive"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "noon",
+   "type": "youtube_short",
+   "id": "crane-or-goose",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/reels/crane-or-goose.mp4",
+   "title": "Whooping crane or snow goose? How to tell #shorts",
+   "description": "Telling Texas winter birds apart: snow geese are small, white with black wing tips, in huge flocks (100,000+ at Brazoria NWR); whooping cranes are nearly 5 feet tall and travel in pairs or small family groups; sandhill cranes are gray with a red patch. Full guide: https://webbitoutdoors.wordpress.com/2026/12/25/winter-wildlife-watching-texas/",
+   "tags": [
+    "whooping crane",
+    "snow geese",
+    "sandhill crane",
+    "birding",
+    "texas wildlife",
+    "bird id"
+   ],
+   "categoryId": "26"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "noon",
+   "type": "instagram_carousel",
+   "id": "car-winter-birds",
+   "files": [
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-winter-birds-1.jpg",
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-winter-birds-2.jpg",
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-winter-birds-3.jpg",
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-winter-birds-4.jpg",
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-winter-birds-5.jpg",
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-winter-birds-6.jpg"
+   ],
+   "caption": "Save this for the holiday break. Where to see whooping cranes, snow geese, sandhill cranes and bald eagles in Texas this winter. Who are you taking? Full guide on Field Notes, link in bio.\n\nSources: Texas Parks and Wildlife, U.S. Fish and Wildlife Service.\n\n#texaswildlife #birding #whoopingcrane #snowgeese #roadtrip #texas"
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "noon",
+   "type": "youtube_short",
+   "id": "chupacabra",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/reels/chupacabra.mp4",
+   "title": "The Texas Chupacabra DNA test (Cuero, 2007) #shorts",
+   "description": "In 2007 a Cuero, Texas rancher found a hairless gray animal near her ranch. Texas State University DNA testing matched coyote; later tests suggested coyote with some wolf ancestry. Most Texas Chupacabra reports turn out to be coyotes with severe sarcoptic mange. Full story: https://webbitoutdoors.wordpress.com/2026/12/27/texas-chupacabra-cuero/",
+   "tags": [
+    "chupacabra",
+    "texas chupacabra",
+    "cuero",
+    "cryptids",
+    "coyote",
+    "texas legends"
+   ],
+   "categoryId": "26"
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "noon",
+   "type": "instagram_story",
+   "id": "chupacabra",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/stories/chupacabra.jpg"
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "noon",
+   "type": "pinterest_pin",
+   "id": "chupacabra",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/pins/chupacabra.jpg",
+   "board_id": "708261547589027699",
+   "title": "The Texas Chupacabra: what was really killing chickens in Cuero",
+   "description": "Summer 2007, Cuero, Texas. A rancher finds a hairless, gray, big-toothed animal and saves the head in her freezer. The DNA came back coyote. The scary look? Severe mange. Seen a mangy coyote that made you look twice? Tell us below. Full story on Field Notes, link in bio. #texas #outdoors",
+   "link": "https://webbitoutdoors.wordpress.com/2026/12/27/texas-chupacabra-cuero/?utm_source=pinterest&utm_medium=social&utm_campaign=daily",
+   "alt_text": "The Texas Chupacabra: what was really killing chickens in Cuero"
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "evening",
+   "type": "instagram_reel",
+   "id": "chupacabra",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/reels/chupacabra.mp4",
+   "caption": "Summer 2007, Cuero, Texas. A rancher finds a hairless, gray, big-toothed animal and saves the head in her freezer. The DNA came back coyote. The scary look? Severe mange. Seen a mangy coyote that made you look twice? Tell us below. Full story on Field Notes, link in bio.\n\n#chupacabra #texaslegends #cryptids #coyote #southtexas #texas"
   }
  ]
 }

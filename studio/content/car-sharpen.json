@@ -1,0 +1,72 @@
+{
+ "id": "car-sharpen",
+ "carousel": [
+  {
+   "type": "hook",
+   "kicker": "Save this",
+   "title": "Field knife sharpening cheat sheet",
+   "body": "No fancy gear."
+  },
+  {
+   "type": "text",
+   "kicker": "Find 20 degrees",
+   "title": "Halve it twice",
+   "body": "Straight up is 90. Halfway is 45. Halfway again is about 22. Close enough."
+  },
+  {
+   "type": "text",
+   "kicker": "The Sharpie trick",
+   "title": "Color the bevel first",
+   "body": "After a few strokes, if the ink is gone from the whole bevel, your angle is right."
+  },
+  {
+   "type": "rows",
+   "kicker": "Field methods",
+   "rows": [
+    [
+     "Best",
+     "Pocket diamond stone"
+    ],
+    [
+     "Backup",
+     "Bottom of a mug"
+    ],
+    [
+     "Quick fix",
+     "Strop on a belt"
+    ],
+    [
+     "Last resort",
+     "Smooth river rock"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "Is it sharp?",
+   "rows": [
+    [
+     "Paper",
+     "Clean slice"
+    ],
+    [
+     "Stick",
+     "Long curls"
+    ],
+    [
+     "Light",
+     "No shine on edge"
+    ]
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Consistent beats perfect",
+   "body": "Same angle every stroke.",
+   "cta": "Full guide: link in bio"
+  }
+ ],
+ "caption": "Save this for deer camp. How to find 20 degrees, the Sharpie trick, 4 ways to sharpen in the field, and 3 ways to test your edge. Full guide on Field Notes, link in bio. 🔪\n\n#knifesharpening #bushcraft #huntingknife #deercamp #texas #outdoors",
+ "link": "https://webbitoutdoors.wordpress.com/2026/12/15/how-to-sharpen-a-knife-in-the-field/",
+ "slides": []
+}

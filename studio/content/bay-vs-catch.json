@@ -1,0 +1,114 @@
+{
+ "id": "bay-vs-catch",
+ "sound": "tension",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Texas hog dogs",
+   "title": "The bay dog finds it. The catch dog finishes it.",
+   "body": "How a hog dog team works."
+  },
+  {
+   "type": "text",
+   "kicker": "Bay dog",
+   "title": "Nose, legs, and sense",
+   "body": "Strikes the track, stops the hog, and barks just out of reach. That bark is how hunters find the dogs."
+  },
+  {
+   "type": "rows",
+   "kicker": "Common bay dogs",
+   "rows": [
+    [
+     "Black Mouth Cur",
+     "Cur"
+    ],
+    [
+     "Blue Lacy",
+     "Texas state dog"
+    ],
+    [
+     "Catahoula",
+     "Leopard dog"
+    ],
+    [
+     "Plott",
+     "Hound"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Catch dog",
+   "title": "Waits for the bay",
+   "body": "Turned loose once the hunter is close. Grabs the ear or jowl and holds the hog still."
+  },
+  {
+   "type": "rows",
+   "kicker": "Dog protection",
+   "rows": [
+    [
+     "Bay dogs",
+     "Cut collars"
+    ],
+    [
+     "Catch dogs",
+     "Cut vests"
+    ],
+    [
+     "Everyone",
+     "GPS collars"
+    ]
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Bay dogs vs catch dogs, explained",
+   "cta": "Field Notes - link in bio",
+   "src": "Source: Texas A&M feral hog program, TPWD"
+  }
+ ],
+ "pin": {
+  "kicker": "Field Notes",
+  "title": "Hog hunting with dogs in Texas: bay dogs vs catch dogs",
+  "rows": [
+   [
+    "Bay dog",
+    "Finds and holds"
+   ],
+   [
+    "Catch dog",
+    "Grabs and holds"
+   ],
+   [
+    "Bay breeds",
+    "Curs, hounds"
+   ],
+   [
+    "Gear",
+    "Cut vests, GPS"
+   ],
+   [
+    "License",
+    "Private land: no"
+   ]
+  ]
+ },
+ "story": {
+  "kicker": "New on Field Notes",
+  "title": "Hog hunting with dogs in Texas",
+  "body": "Bay dogs vs catch dogs, the gear, and how to be a good guest on your first hunt.",
+  "cta": "Link in bio"
+ },
+ "caption": "Bay dog finds it and holds it. Catch dog closes it out. That is how a Texas hog dog team works. Blue Lacy, Black Mouth Cur, Catahoula, Plott: what runs on your team? Full breakdown on Field Notes, link in bio. 🐗🐕\n\nSources: Texas A&M feral hog program, Texas Parks and Wildlife.\n\n#hogdogs #hoghunting #baydog #catchdog #texashunting #texas",
+ "yt_title": "Bay dog vs catch dog: how Texas hog dogs work #shorts",
+ "yt_desc": "How a hog dog team works: bay dogs (curs and hounds like the Black Mouth Cur, Blue Lacy, Catahoula and Plott) find the hog and hold it at bay; catch dogs grab and hold it until the hunter moves in. Protective cut collars, cut vests and GPS collars. Sources: Texas A&M feral hog program, TPWD. Full guide: https://webbitoutdoors.wordpress.com/2026/12/21/hog-hunting-with-dogs-bay-vs-catch-dogs/",
+ "yt_tags": [
+  "hog dogs",
+  "hog hunting",
+  "bay dog",
+  "catch dog",
+  "texas hunting",
+  "blue lacy"
+ ],
+ "link": "https://webbitoutdoors.wordpress.com/2026/12/21/hog-hunting-with-dogs-bay-vs-catch-dogs/"
+}

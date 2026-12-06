@@ -1,0 +1,92 @@
+{
+ "id": "car-winter-birds",
+ "carousel": [
+  {
+   "type": "hook",
+   "kicker": "Save this",
+   "title": "Texas winter wildlife road trip",
+   "body": "Where to go before March."
+  },
+  {
+   "type": "rows",
+   "kicker": "Whooping cranes",
+   "rows": [
+    [
+     "Where",
+     "Aransas NWR"
+    ],
+    [
+     "Near",
+     "Rockport"
+    ],
+    [
+     "When",
+     "Nov to March"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "Snow geese",
+   "rows": [
+    [
+     "Where",
+     "Brazoria NWR"
+    ],
+    [
+     "Near",
+     "Freeport"
+    ],
+    [
+     "How many",
+     "100,000+"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "Sandhill cranes",
+   "rows": [
+    [
+     "Where",
+     "Statewide"
+    ],
+    [
+     "Look",
+     "Gray, red cap"
+    ],
+    [
+     "Listen",
+     "Rattling call"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "Bald eagles",
+   "rows": [
+    [
+     "Where",
+     "Big lakes, rivers"
+    ],
+    [
+     "Also",
+     "Aransas area"
+    ],
+    [
+     "Rule",
+     "Stay off nests"
+    ]
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Bring binoculars and patience",
+   "cta": "Full guide: link in bio",
+   "src": "Source: TPWD, USFWS"
+  }
+ ],
+ "caption": "Save this for the holiday break. Where to see whooping cranes, snow geese, sandhill cranes and bald eagles in Texas this winter. Who are you taking? Full guide on Field Notes, link in bio.\n\nSources: Texas Parks and Wildlife, U.S. Fish and Wildlife Service.\n\n#texaswildlife #birding #whoopingcrane #snowgeese #roadtrip #texas",
+ "link": "https://webbitoutdoors.wordpress.com/2026/12/25/winter-wildlife-watching-texas/",
+ "slides": []
+}

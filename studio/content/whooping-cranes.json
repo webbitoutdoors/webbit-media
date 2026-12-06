@@ -1,0 +1,93 @@
+{
+ "id": "whooping-cranes",
+ "sound": "dawn-woods",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Holiday road trip",
+   "title": "The tallest bird in North America is in Texas right now",
+   "body": "Nearly 5 feet tall."
+  },
+  {
+   "type": "text",
+   "kicker": "Whooping cranes",
+   "title": "Winter on the Texas coast",
+   "body": "The only natural wild flock spends November to March on the marshes around Aransas National Wildlife Refuge near Rockport."
+  },
+  {
+   "type": "text",
+   "kicker": "A comeback",
+   "title": "Down to 18 birds",
+   "body": "By the late 1930s the Aransas flock had just 18 birds. Today hundreds winter on the coast."
+  },
+  {
+   "type": "rows",
+   "kicker": "How to see them",
+   "rows": [
+    [
+     "Aransas NWR",
+     "Tower, boardwalks"
+    ],
+    [
+     "Rockport",
+     "Boat tours"
+    ],
+    [
+     "Bring",
+     "Binoculars"
+    ]
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Cranes, eagles and geese worth a drive",
+   "body": "Endangered. Enjoy them from a distance.",
+   "cta": "Field Notes - link in bio",
+   "src": "Source: TPWD"
+  }
+ ],
+ "pin": {
+  "kicker": "Field Notes",
+  "title": "Winter wildlife in Texas: cranes, eagles and geese worth a drive",
+  "rows": [
+   [
+    "Whooping cranes",
+    "Aransas NWR"
+   ],
+   [
+    "Snow geese",
+    "Brazoria NWR"
+   ],
+   [
+    "Sandhill cranes",
+    "Statewide"
+   ],
+   [
+    "Bald eagles",
+    "Big lakes"
+   ],
+   [
+    "Season",
+    "Nov to March"
+   ]
+  ]
+ },
+ "story": {
+  "kicker": "New on Field Notes",
+  "title": "Winter wildlife in Texas",
+  "body": "Cranes, eagles, and geese worth a holiday drive. Merry Christmas from WEBBiT.",
+  "cta": "Link in bio"
+ },
+ "caption": "The tallest bird in North America spends the winter in Texas. Whooping cranes stand nearly 5 feet tall and winter around Aransas National Wildlife Refuge near Rockport from November to March. By the late 1930s there were just 18. Merry Christmas from WEBBiT. Full guide on Field Notes, link in bio.\n\nSource: Texas Parks and Wildlife.\n\n#whoopingcrane #texaswildlife #birding #rockport #texascoast #texas",
+ "yt_title": "The tallest bird in North America winters in Texas #shorts",
+ "yt_desc": "Whooping cranes stand nearly 5 feet tall. The only natural wild flock winters on the Texas coast around Aransas National Wildlife Refuge near Rockport, November through March (TPWD). The flock was down to 18 birds by the late 1930s. View from the refuge tower and boardwalks or a Rockport boat tour. Full guide: https://webbitoutdoors.wordpress.com/2026/12/25/winter-wildlife-watching-texas/",
+ "yt_tags": [
+  "whooping crane",
+  "texas wildlife",
+  "aransas",
+  "rockport",
+  "birding",
+  "texas coast"
+ ],
+ "link": "https://webbitoutdoors.wordpress.com/2026/12/25/winter-wildlife-watching-texas/"
+}

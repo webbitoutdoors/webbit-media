@@ -1,0 +1,80 @@
+{
+ "id": "car-hog-dogs",
+ "carousel": [
+  {
+   "type": "hook",
+   "kicker": "Save this",
+   "title": "Texas hog dog team, explained",
+   "body": "Swipe through."
+  },
+  {
+   "type": "text",
+   "kicker": "Bay dog",
+   "title": "Find it and hold it",
+   "body": "Strikes the track, stops the hog, barks just out of reach. A good one never grabs."
+  },
+  {
+   "type": "rows",
+   "kicker": "Bay dog breeds",
+   "rows": [
+    [
+     "Black Mouth Cur",
+     "Cur"
+    ],
+    [
+     "Blue Lacy",
+     "State dog"
+    ],
+    [
+     "Catahoula",
+     "Leopard dog"
+    ],
+    [
+     "Plott Hound",
+     "Hound"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Catch dog",
+   "title": "The closer",
+   "body": "Waits until the hog is bayed and the hunter is close, then grabs the ear or jowl and holds."
+  },
+  {
+   "type": "rows",
+   "kicker": "Texas rules",
+   "rows": [
+    [
+     "Season",
+     "None, year-round"
+    ],
+    [
+     "Bag limit",
+     "None"
+    ],
+    [
+     "Private land",
+     "No license"
+    ],
+    [
+     "Hunter Ed",
+     "Still applies"
+    ],
+    [
+     "Public land",
+     "Check rules"
+    ]
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Get permission first. Dogs do not read fence lines.",
+   "cta": "Full guide: link in bio",
+   "src": "Source: TPWD, Texas A&M"
+  }
+ ],
+ "caption": "Save this. How a Texas hog dog team works: bay dogs, catch dogs, the breeds, and the rules. Send it to your hog crew. Full guide on Field Notes, link in bio. 🐗\n\nSources: Texas Parks and Wildlife, Texas A&M feral hog program.\n\n#hogdogs #hoghunting #feralhogs #texashunting #texas #hunting",
+ "link": "https://webbitoutdoors.wordpress.com/2026/12/21/hog-hunting-with-dogs-bay-vs-catch-dogs/",
+ "slides": []
+}
