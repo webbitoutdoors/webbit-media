@@ -195,6 +195,32 @@
   },
   {
    "date": "2026-12-12",
+   "slot": "evening",
+   "type": "instagram_reel",
+   "id": "outdoor-boys-netflix",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/reels/outdoor-boys-netflix.mp4",
+   "caption": "Outdoor Boys is now on Netflix! 🏕️ As of December 12, a collection of Luke Nichols' videos is streaming there. Heads up: these are classic videos, not new episodes, and the originals are still free on YouTube. Luke stepped away in May 2025 to protect his family's privacy, and he has not announced a return. Which Outdoor Boys adventure is your all-time favorite? Tell us below. Full story on Field Notes, link in bio.\n\nSources: KSL / Deseret News, Netflix, vidIQ.\n\n#outdoorboys #netflix #lukenichols #bushcraft #familyoutdoors #camping"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "evening",
+   "type": "youtube_short",
+   "id": "outdoor-boys-netflix",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/reels/outdoor-boys-netflix.mp4",
+   "title": "Outdoor Boys is now on Netflix (what fans need to know) #shorts",
+   "description": "As of December 12, 2026, a collection of existing Outdoor Boys videos is streaming on Netflix. These are classic videos, not new episodes, and the originals are still free on YouTube. Luke Nichols stepped away in May 2025 and has not announced a return. Sources: KSL / Deseret News, Netflix, vidIQ. Full story: https://webbitoutdoors.wordpress.com/2026/12/12/outdoor-boys-netflix/",
+   "tags": [
+    "outdoor boys",
+    "outdoor boys netflix",
+    "luke nichols",
+    "netflix",
+    "bushcraft",
+    "family camping"
+   ],
+   "categoryId": "26"
+  },
+  {
+   "date": "2026-12-12",
    "slot": "noon",
    "type": "youtube_short",
    "id": "field-dress",
@@ -266,6 +292,25 @@
    "description": "Dove season is open again in Texas. Central Zone: Dec 11 to Jan 14. North: Dec 18 to Jan 7. South: Dec 18 to Jan 21. 15 a day, no more than 2 white-tipped. Bring your Migratory Game Bird Endorsement and HIP. Full guide on Field Notes, link in bio. 🕊️ #texas #outdoors",
    "link": "https://webbitoutdoors.wordpress.com/2026/12/13/winter-dove-season-texas-second-split/?utm_source=pinterest&utm_medium=social&utm_campaign=daily",
    "alt_text": "Texas winter dove season: the second split most hunters skip"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "noon",
+   "type": "instagram_story",
+   "id": "outdoor-boys-netflix",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/stories/outdoor-boys-netflix.jpg"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "noon",
+   "type": "pinterest_pin",
+   "id": "outdoor-boys-netflix",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/pins/outdoor-boys-netflix.jpg",
+   "board_id": "708261547587616821",
+   "title": "Outdoor Boys is on Netflix: what fans need to know",
+   "description": "Outdoor Boys is now streaming on Netflix as of December 12, 2026. These are classic videos, not new episodes, and the originals are still free on YouTube. Luke Nichols has not announced a return. Full story on Field Notes. #outdoorboys #netflix #bushcraft",
+   "link": "https://webbitoutdoors.wordpress.com/2026/12/12/outdoor-boys-netflix/?utm_source=pinterest&utm_medium=social&utm_campaign=daily",
+   "alt_text": "Outdoor Boys is on Netflix: what fans need to know"
   },
   {
    "date": "2026-12-14",
@@ -734,6 +779,14 @@
   },
   {
    "date": "2026-12-27",
+   "slot": "evening",
+   "type": "instagram_reel",
+   "id": "chupacabra",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/reels/chupacabra.mp4",
+   "caption": "Summer 2007, Cuero, Texas. A rancher finds a hairless, gray, big-toothed animal and saves the head in her freezer. The DNA came back coyote. The scary look? Severe mange. Seen a mangy coyote that made you look twice? Tell us below. Full story on Field Notes, link in bio.\n\n#chupacabra #texaslegends #cryptids #coyote #southtexas #texas"
+  },
+  {
+   "date": "2026-12-27",
    "slot": "noon",
    "type": "youtube_short",
    "id": "chupacabra",
@@ -768,14 +821,6 @@
    "description": "Summer 2007, Cuero, Texas. A rancher finds a hairless, gray, big-toothed animal and saves the head in her freezer. The DNA came back coyote. The scary look? Severe mange. Seen a mangy coyote that made you look twice? Tell us below. Full story on Field Notes, link in bio. #texas #outdoors",
    "link": "https://webbitoutdoors.wordpress.com/2026/12/27/texas-chupacabra-cuero/?utm_source=pinterest&utm_medium=social&utm_campaign=daily",
    "alt_text": "The Texas Chupacabra: what was really killing chickens in Cuero"
-  },
-  {
-   "date": "2026-12-27",
-   "slot": "evening",
-   "type": "instagram_reel",
-   "id": "chupacabra",
-   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/reels/chupacabra.mp4",
-   "caption": "Summer 2007, Cuero, Texas. A rancher finds a hairless, gray, big-toothed animal and saves the head in her freezer. The DNA came back coyote. The scary look? Severe mange. Seen a mangy coyote that made you look twice? Tell us below. Full story on Field Notes, link in bio.\n\n#chupacabra #texaslegends #cryptids #coyote #southtexas #texas"
   }
  ]
 }

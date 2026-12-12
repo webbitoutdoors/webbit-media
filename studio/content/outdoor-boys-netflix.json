@@ -1,0 +1,66 @@
+{
+ "id": "outdoor-boys-netflix",
+ "sound": "campfire",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Outdoor news",
+   "title": "Outdoor Boys is now on Netflix",
+   "body": "Streaming as of December 12."
+  },
+  {
+   "type": "text",
+   "kicker": "What it is",
+   "title": "Classic videos, not new ones",
+   "body": "Netflix licensed a collection of existing Outdoor Boys videos. The originals are still free on YouTube."
+  },
+  {
+   "type": "rows",
+   "kicker": "How we got here",
+   "rows": [
+    ["May 2015", "Channel starts"],
+    ["May 2025", "Goodbye video"],
+    ["Nov 2025", "3 final videos"],
+    ["Dec 2026", "On Netflix"]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "By the numbers",
+   "rows": [
+    ["Subscribers", "21.2 million"],
+    ["Total views", "4 billion+"],
+    ["At shutdown", "15.3 million"],
+    ["New episodes", "Not announced"]
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Is Luke Nichols coming back?",
+   "body": "Nothing announced. Full story on Field Notes.",
+   "cta": "Link in bio",
+   "src": "Sources: KSL, Netflix, vidIQ"
+  }
+ ],
+ "pin": {
+  "kicker": "Outdoor news",
+  "title": "Outdoor Boys is on Netflix: what fans need to know",
+  "rows": [
+   ["Streaming", "Dec 12, 2026"],
+   ["What", "Classic videos"],
+   ["YouTube", "Still free"],
+   ["Comeback", "Not announced"]
+  ]
+ },
+ "story": {
+  "kicker": "Outdoor news",
+  "title": "Outdoor Boys is now on Netflix",
+  "body": "Classic videos, not new episodes. Here is what fans need to know.",
+  "cta": "Link in bio"
+ },
+ "caption": "Outdoor Boys is now on Netflix! 🏕️ As of December 12, a collection of Luke Nichols' videos is streaming there. Heads up: these are classic videos, not new episodes, and the originals are still free on YouTube. Luke stepped away in May 2025 to protect his family's privacy, and he has not announced a return. Which Outdoor Boys adventure is your all-time favorite? Tell us below. Full story on Field Notes, link in bio.\n\nSources: KSL / Deseret News, Netflix, vidIQ.\n\n#outdoorboys #netflix #lukenichols #bushcraft #familyoutdoors #camping",
+ "yt_title": "Outdoor Boys is now on Netflix (what fans need to know) #shorts",
+ "yt_desc": "As of December 12, 2026, a collection of existing Outdoor Boys videos is streaming on Netflix. These are classic videos, not new episodes, and the originals are still free on YouTube. Luke Nichols stepped away in May 2025 and has not announced a return. Sources: KSL / Deseret News, Netflix, vidIQ. Full story: https://webbitoutdoors.wordpress.com/2026/12/12/outdoor-boys-netflix/",
+ "yt_tags": ["outdoor boys", "outdoor boys netflix", "luke nichols", "netflix", "bushcraft", "family camping"],
+ "link": "https://webbitoutdoors.wordpress.com/2026/12/12/outdoor-boys-netflix/"
+}
