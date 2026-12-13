@@ -1,0 +1,98 @@
+{
+ "id": "hog-sign",
+ "sound": "porch-picking",
+ "link": "https://webbitoutdoors.wordpress.com/2026/07/25/how-to-read-animal-tracks-a-field-guide-for-beginners/",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Hogs on your place?",
+   "title": "Read the sign before you ever see a hog",
+   "body": "Five things hogs leave behind."
+  },
+  {
+   "type": "rows",
+   "kicker": "Hog sign",
+   "rows": [
+    [
+     "Rooting",
+     "Torn-up ground"
+    ],
+    [
+     "Wallows",
+     "Mud by water"
+    ],
+    [
+     "Rubs",
+     "Mud on trees, poles"
+    ],
+    [
+     "Beds",
+     "Deep in thick cover"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Track check",
+   "title": "Hog or deer?",
+   "body": "Hog toes are rounded and blunt. Deer tracks are pointed, more heart shaped."
+  },
+  {
+   "type": "text",
+   "kicker": "Drought tip",
+   "title": "No rooting? Look harder.",
+   "body": "In dry spells rooting drops off. Wallows, rubs, trails and droppings tell the story."
+  },
+  {
+   "type": "end",
+   "title": "Read animal tracks",
+   "body": "Our beginner tracking guide.",
+   "cta": "Field Notes - link in bio",
+   "src": "Source: Texas A&M AgriLife, Recognizing Feral Hog Sign"
+  }
+ ],
+ "pin": {
+  "kicker": "Field Notes",
+  "title": "How to tell if hogs are on your land: 5 signs",
+  "rows": [
+   [
+    "Rooting",
+    "Torn-up ground"
+   ],
+   [
+    "Wallows",
+    "Mud by water"
+   ],
+   [
+    "Rubs",
+    "Mud on trees, poles"
+   ],
+   [
+    "Tracks",
+    "Rounded toes"
+   ],
+   [
+    "Beds",
+    "Thick cover"
+   ]
+  ]
+ },
+ "story": {
+  "kicker": "Hog sign",
+  "title": "Hog or deer?",
+  "body": "Rounded toes are hog. Pointed, heart shaped tracks are deer.",
+  "cta": "Link in bio"
+ },
+ "caption": "Hogs on your place? Read the sign before you ever see one: rooted-up ground, mud wallows near water, mud rubbed on trees and utility poles, beds in the thickest cover, and tracks with rounded, blunt toes (deer are pointed and heart shaped). In a drought, rooting drops off, so look for the rest. What do you find most on your lease?\n\nSource: Texas A&M AgriLife Extension, Recognizing Feral Hog Sign.\n\n#feralhogs #hoghunting #tracking #scouting #texashunting #texas",
+ "yt_title": "Hog or deer? How to read feral hog sign #shorts",
+ "yt_desc": "Five feral hog signs from Texas A&M AgriLife's Recognizing Feral Hog Sign: rooting, wallows near water, rubs on trees and creosote utility poles, beds in thick cover, and tracks with rounded blunt toes (deer tracks are more pointed and heart shaped). In droughts rooting is minimal, so look for wallows, rubs, trails and droppings. Tracking guide: https://webbitoutdoors.wordpress.com/2026/07/25/how-to-read-animal-tracks-a-field-guide-for-beginners/",
+ "yt_tags": [
+  "feral hogs",
+  "hog sign",
+  "hog tracks",
+  "deer tracks",
+  "scouting",
+  "texas hunting"
+ ],
+ "board": "hunting"
+}

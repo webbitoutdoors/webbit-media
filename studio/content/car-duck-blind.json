@@ -1,0 +1,87 @@
+{
+ "id": "car-duck-blind",
+ "carousel": [
+  {
+   "type": "hook",
+   "kicker": "Save this",
+   "title": "Late season duck blind checklist",
+   "body": "Swipe before your next hunt."
+  },
+  {
+   "type": "text",
+   "kicker": "Rule one",
+   "title": "Match the hatch",
+   "body": "Brush with what grows where you hunt. Cut it from a little way off."
+  },
+  {
+   "type": "rows",
+   "kicker": "Layers",
+   "rows": [
+    [
+     "Base",
+     "Burlap or grass mat"
+    ],
+    [
+     "Bulk",
+     "Local grass, cane"
+    ],
+    [
+     "Mix",
+     "Two or three plants"
+    ],
+    [
+     "Fresh",
+     "Fill gaps each hunt"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "Kill the outline",
+   "rows": [
+    [
+     "Top",
+     "Uneven, no flat line"
+    ],
+    [
+     "Shadow",
+     "Brush the base"
+    ],
+    [
+     "Opening",
+     "Brushed lid or skirt"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "The small stuff",
+   "rows": [
+    [
+     "Shine",
+     "Barrels, phones"
+    ],
+    [
+     "Faces",
+     "Mask and gloves"
+    ],
+    [
+     "Mud trail",
+     "Cover with brush"
+    ],
+    [
+     "Movement",
+     "Stay still"
+    ]
+   ]
+  },
+  {
+   "type": "end",
+   "title": "How to brush a duck blind",
+   "body": "Full guide on Field Notes.",
+   "cta": "Link in bio",
+   "src": "Sources: Ducks Unlimited, Realtree"
+  }
+ ],
+ "caption": "Save this for your next hunt. Late season duck blind checklist: match the cover, build it in layers, break the outline, hide the shadow, and fix the small stuff ducks flare at. Tag your blind partner. Full guide on Field Notes, link in bio.\n\nSources: Ducks Unlimited, Realtree.\n\n#duckhunting #waterfowl #duckblind #texashunting #texas #hunting"
+}

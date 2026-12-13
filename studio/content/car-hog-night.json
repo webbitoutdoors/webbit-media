@@ -1,0 +1,87 @@
+{
+ "id": "car-hog-night",
+ "carousel": [
+  {
+   "type": "hook",
+   "kicker": "Save this",
+   "title": "Texas hog rules, day and night",
+   "body": "Swipe through."
+  },
+  {
+   "type": "rows",
+   "kicker": "Private land",
+   "rows": [
+    [
+     "Season",
+     "None, year-round"
+    ],
+    [
+     "Hours",
+     "Day or night"
+    ],
+    [
+     "Bag limit",
+     "None"
+    ],
+    [
+     "License",
+     "Not with consent"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Still applies",
+   "title": "Hunter education",
+   "body": "The license exemption does not change hunter ed rules."
+  },
+  {
+   "type": "rows",
+   "kicker": "Need a license",
+   "rows": [
+    [
+     "Public land",
+     "Yes"
+    ],
+    [
+     "No consent",
+     "Violation"
+    ],
+    [
+     "Public road",
+     "Never shoot"
+    ],
+    [
+     "Aircraft",
+     "Permit only"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "The hog math",
+   "rows": [
+    [
+     "Hogs in Texas",
+     "About 2.6 million"
+    ],
+    [
+     "Taken a year",
+     "About 29%"
+    ],
+    [
+     "Needed",
+     "Up to 66%"
+    ]
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Send this to your hog crew",
+   "body": "Hog guides on Field Notes.",
+   "cta": "Link in bio",
+   "src": "Sources: TPWD, Texas A&M AgriLife"
+  }
+ ],
+ "caption": "Save this. Texas hog rules in one place: no season, no bag limit, day or night, and no license on private land with the landowner's OK. Hunter ed still applies and public land still needs a license. Send it to your hog crew. Hog guides on Field Notes, link in bio.\n\nSources: Texas Parks and Wildlife, Texas A&M AgriLife.\n\n#hoghunting #feralhogs #nighthunting #texashunting #texas #hunting"
+}
