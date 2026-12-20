@@ -1,0 +1,114 @@
+{
+ "id": "winter-trout",
+ "sound": "dawn-woods",
+ "link": "https://webbitoutdoors.wordpress.com/2026/12/06/texas-fishing-for-beginners/",
+ "board": "fishing",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Texas winter fishing",
+   "title": "There are rainbow trout in a pond near you",
+   "body": "Right now."
+  },
+  {
+   "type": "text",
+   "kicker": "Every winter",
+   "title": "TPWD stocks trout",
+   "body": "Neighborhood ponds, state parks and a few tailraces, late November through early March."
+  },
+  {
+   "type": "rows",
+   "kicker": "The rules",
+   "rows": [
+    [
+     "Daily bag",
+     "5 trout"
+    ],
+    [
+     "Min length",
+     "None"
+    ],
+    [
+     "License",
+     "Yes, most places"
+    ],
+    [
+     "State parks",
+     "No license needed"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "What to use",
+   "rows": [
+    [
+     "Rod",
+     "Light spinning"
+    ],
+    [
+     "Lures",
+     "Small spinners"
+    ],
+    [
+     "Bait",
+     "Corn, trout bait"
+    ],
+    [
+     "When",
+     "Right after stocking"
+    ]
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Check the schedule",
+   "body": "TPWD posts every stocking date and pond.",
+   "cta": "Search WEBBiT Field Notes",
+   "src": "Source: TPWD trout stocking"
+  }
+ ],
+ "pin": {
+  "kicker": "Field Notes",
+  "title": "Texas winter trout fishing: where the rainbows are stocked",
+  "rows": [
+   [
+    "Season",
+    "Late Nov to Mar"
+   ],
+   [
+    "Daily bag",
+    "5 trout"
+   ],
+   [
+    "Min length",
+    "None"
+   ],
+   [
+    "Where",
+    "Ponds, state parks"
+   ],
+   [
+    "Schedule",
+    "TPWD website"
+   ]
+  ]
+ },
+ "story": {
+  "kicker": "Winter fishing",
+  "title": "Trout in Texas?",
+  "body": "TPWD stocks rainbows in ponds near you all winter. Bag limit is 5.",
+  "cta": "Link in bio"
+ },
+ "caption": "Yes, there are rainbow trout in Texas. Every winter TPWD stocks them in neighborhood ponds, state parks and a few tailraces from late November to early March. Daily bag is 5 with no minimum length, and you can keep them since they will not survive the summer. Small spinners, corn or trout bait. Check the stocking schedule and go. Tag your fishing buddy.\n\nSource: Texas Parks and Wildlife.\n\n#troutfishing #texasfishing #rainbowtrout #winterfishing #kidsfishing #texas",
+ "yt_title": "Rainbow trout in a Texas pond? Yes.",
+ "yt_desc": "Texas winter trout: TPWD stocks rainbow trout in neighborhood ponds, state parks and some tailraces from late November to early March. Daily bag 5 trout, no minimum length. A fishing license is required except inside Texas state parks. Use a light spinning rod with small spinners, corn or trout bait, and fish soon after a stocking. Check the TPWD trout stocking schedule. Source: TPWD. Beginner fishing guide on WEBBiT Field Notes.",
+ "yt_tags": [
+  "trout fishing",
+  "texas fishing",
+  "rainbow trout",
+  "winter fishing",
+  "tpwd",
+  "fishing for beginners"
+ ]
+}

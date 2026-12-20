@@ -1,0 +1,98 @@
+{
+ "id": "lake-worth-hike",
+ "sound": "texas-night",
+ "link": "https://webbitoutdoors.wordpress.com/2026/12/02/lake-worth-monster/",
+ "board": "legends",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Fort Worth, July 1969",
+   "title": "The Lake Worth Monster",
+   "body": "Half man, half goat. Allegedly."
+  },
+  {
+   "type": "text",
+   "kicker": "The story",
+   "title": "It attacked a parked car",
+   "body": "Three couples at Greer Island told police something came out of the woods. Crowds hunted it all summer."
+  },
+  {
+   "type": "text",
+   "kicker": "The likely answer",
+   "title": "A prank that got out of hand",
+   "body": "In 2005 an anonymous letter claimed three teens in a homemade mask. Nobody ever confirmed it."
+  },
+  {
+   "type": "rows",
+   "kicker": "Hike it today",
+   "rows": [
+    [
+     "Where",
+     "Fort Worth Nature Ctr"
+    ],
+    [
+     "Trail",
+     "Greer Island loop"
+    ],
+    [
+     "Length",
+     "About 1 mile"
+    ],
+    [
+     "Note",
+     "Fee, daytime only"
+    ]
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Walk where it started",
+   "body": "Bring the kids. No midnight monster hunts.",
+   "cta": "Search WEBBiT Field Notes",
+   "src": "Source: Fort Worth Star-Telegram archives"
+  }
+ ],
+ "pin": {
+  "kicker": "Field Notes",
+  "title": "The Lake Worth Monster: the true story and the trail where it started",
+  "rows": [
+   [
+    "When",
+    "July 1969"
+   ],
+   [
+    "Where",
+    "Greer Island"
+   ],
+   [
+    "Likely",
+    "Teen prank"
+   ],
+   [
+    "Hike",
+    "1 mile loop"
+   ],
+   [
+    "Park",
+    "Fort Worth Nature Ctr"
+   ]
+  ]
+ },
+ "story": {
+  "kicker": "Texas legends",
+  "title": "The Lake Worth Monster",
+  "body": "The Goatman story, and the trail where it all started.",
+  "cta": "Link in bio"
+ },
+ "caption": "July 1969, Lake Worth. Three couples parked by Greer Island told police something half man, half goat came out of the woods and attacked their car. Fort Worth went monster hunting all summer. Today Greer Island is part of the Fort Worth Nature Center, with an easy mile-long loop right where it started. Ever been out there? Full story on Field Notes, link in bio.\n\n#lakeworthmonster #texaslegends #fortworth #hiking #cryptids #texas",
+ "yt_title": "The Lake Worth Monster: Fort Worth Goatman",
+ "yt_desc": "In July 1969, couples parked at Greer Island on Lake Worth told police a half man, half goat creature attacked their car, and crowds hunted it all summer. In 2005 an anonymous letter claimed it was three teens in a homemade mask. Greer Island is now part of the Fort Worth Nature Center and Refuge, with an easy loop of about a mile. Entrance fee, daytime hours. Full story on WEBBiT Field Notes. Tiny Wilds players: code LAKEWORTH1969.",
+ "yt_tags": [
+  "lake worth monster",
+  "goatman",
+  "texas legends",
+  "fort worth",
+  "hiking",
+  "cryptids"
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "id": "special-late-deer",
+ "sound": "trail-beat",
+ "link": "https://webbitoutdoors.wordpress.com/2027/01/02/post-season-scouting-texas-deer/",
+ "board": "hunting",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Texas whitetail",
+   "title": "Deer season is not over yet",
+   "body": "Special Late season, 2026-27."
+  },
+  {
+   "type": "rows",
+   "kicker": "Special Late dates",
+   "rows": [
+    [
+     "North Zone",
+     "Jan 4 to 17"
+    ],
+    [
+     "South Zone",
+     "Jan 18 to 31"
+    ],
+    [
+     "Youth late",
+     "Jan 4 to 17"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "What you can take",
+   "title": "Does and spikes only",
+   "body": "Antlerless deer and bucks with unbranched antlers. No branched bucks."
+  },
+  {
+   "type": "text",
+   "kicker": "Read the fine print",
+   "title": "Not every county has it",
+   "body": "And it is not extra deer. It counts toward your general season bag."
+  },
+  {
+   "type": "end",
+   "title": "Done hunting? Go scout",
+   "body": "January is the best month to learn your lease.",
+   "cta": "Search WEBBiT Field Notes",
+   "src": "Source: TPWD 2026-27 season dates"
+  }
+ ],
+ "pin": {
+  "kicker": "Field Notes",
+  "title": "Texas Special Late deer season 2026-27: dates and rules",
+  "rows": [
+   [
+    "North Zone",
+    "Jan 4 to 17"
+   ],
+   [
+    "South Zone",
+    "Jan 18 to 31"
+   ],
+   [
+    "Take",
+    "Does and spikes"
+   ],
+   [
+    "Bag",
+    "Not extra deer"
+   ],
+   [
+    "Counties",
+    "Check yours"
+   ]
+  ]
+ },
+ "story": {
+  "kicker": "Season update",
+  "title": "Deer season is not over",
+  "body": "Special Late runs Jan 4 to 17 up north, Jan 18 to 31 down south.",
+  "cta": "Link in bio"
+ },
+ "caption": "Deer season is not over yet. Special Late runs Jan 4 to 17 in the North Zone and Jan 18 to 31 in the South Zone, in counties that have it. Does and unbranched-antlered bucks only, and it counts toward your general season bag. Tag a buddy who still has a tag.\n\nSource: Texas Parks and Wildlife 2026-27 season dates.\n\n#deerhunting #texashunting #whitetail #deerseason #texas #hunting",
+ "yt_title": "Texas deer season is not over yet",
+ "yt_desc": "2026-27 Texas Special Late deer season: North Zone Jan 4-17, South Zone Jan 18-31, in counties that have one. Harvest is limited to antlerless and unbranched-antlered deer, and the bag counts toward the county general season bag. Late youth-only season Jan 4-17. Check your county in the TPWD Outdoor Annual. Full scouting guide on WEBBiT Field Notes.",
+ "yt_tags": [
+  "texas deer season",
+  "special late season",
+  "whitetail",
+  "texas hunting",
+  "tpwd",
+  "deer hunting"
+ ]
+}

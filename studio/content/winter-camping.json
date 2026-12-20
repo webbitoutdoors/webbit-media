@@ -1,0 +1,114 @@
+{
+ "id": "winter-camping",
+ "sound": "porch-picking",
+ "link": "https://webbitoutdoors.wordpress.com/2026/12/03/winter-camping-in-texas-where-to-go-and-what-to-bring/",
+ "board": "bushcraft",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Texas camping",
+   "title": "Winter is the best camping season in Texas",
+   "body": "No bugs. No crowds."
+  },
+  {
+   "type": "rows",
+   "kicker": "Sleep warm",
+   "rows": [
+    [
+     "Bag",
+     "10 deg below low"
+    ],
+    [
+     "Pad",
+     "Ground steals heat"
+    ],
+    [
+     "Head",
+     "Sleep in a beanie"
+    ],
+    [
+     "Feet",
+     "Dry socks for bed"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Never do this",
+   "title": "No fuel heater in a tent",
+   "body": "Propane heaters and stoves make carbon monoxide. It can kill you in your sleep."
+  },
+  {
+   "type": "rows",
+   "kicker": "Before you go",
+   "rows": [
+    [
+     "Burn ban",
+     "Check that morning"
+    ],
+    [
+     "Booking",
+     "Up to 5 months out"
+    ],
+    [
+     "Backup",
+     "Cabin or car nearby"
+    ],
+    [
+     "Forecast",
+     "Watch for ice"
+    ]
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Start close to home",
+   "body": "One night at a state park an hour away.",
+   "cta": "Search WEBBiT Field Notes",
+   "src": "Source: Texas State Parks, TPWD"
+  }
+ ],
+ "pin": {
+  "kicker": "Field Notes",
+  "title": "Winter camping in Texas: where to go and what to bring",
+  "rows": [
+   [
+    "Bag",
+    "10 deg below low"
+   ],
+   [
+    "Pad",
+    "Ground steals heat"
+   ],
+   [
+    "Heater",
+    "Never in a tent"
+   ],
+   [
+    "Burn ban",
+    "Check first"
+   ],
+   [
+    "Bonus",
+    "No bugs"
+   ]
+  ]
+ },
+ "story": {
+  "kicker": "Camping",
+  "title": "Best season to camp",
+  "body": "Texas winter: no bugs, empty parks, and campfires that feel good.",
+  "cta": "Link in bio"
+ },
+ "caption": "Winter might be the best camping season in Texas. No chiggers, no mosquitoes, quiet parks. Bring a bag rated about 10 degrees below the forecast low, a good pad, a beanie to sleep in, and never run a propane heater in your tent. Check the burn ban the morning you leave. Where is your favorite winter campsite? Full guide on Field Notes, link in bio.\n\nSource: Texas State Parks.\n\n#wintercamping #texascamping #statepark #camping #campfire #texas",
+ "yt_title": "Winter is the best camping season in Texas",
+ "yt_desc": "Why winter is the best camping season in Texas: no bugs, quiet parks, and campfires that feel good. Bring a sleeping bag rated about 10 degrees below the forecast low, a sleeping pad (the ground steals heat), a beanie and dry socks for bed. Never run a fuel-burning heater in a regular tent: carbon monoxide can kill. Check the burn ban before you go. Texas State Parks takes reservations up to 5 months ahead. Full guide on WEBBiT Field Notes.",
+ "yt_tags": [
+  "winter camping",
+  "texas camping",
+  "state parks",
+  "camping tips",
+  "tent camping",
+  "texas outdoors"
+ ]
+}

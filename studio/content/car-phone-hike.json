@@ -1,0 +1,79 @@
+{
+ "id": "car-phone-hike",
+ "carousel": [
+  {
+   "type": "hook",
+   "kicker": "Save this",
+   "title": "Cold hike phone checklist",
+   "body": "Swipe before you go."
+  },
+  {
+   "type": "text",
+   "kicker": "Why it dies",
+   "title": "Cold slows batteries",
+   "body": "Lithium-ion batteries lose power fast in the cold. Warm it back up and charge often returns."
+  },
+  {
+   "type": "rows",
+   "kicker": "At home",
+   "rows": [
+    [
+     "Maps",
+     "Download offline"
+    ],
+    [
+     "Trail map",
+     "Screenshot it"
+    ],
+    [
+     "Charge",
+     "100 percent"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "On trail",
+   "rows": [
+    [
+     "Pocket",
+     "Inside, near body"
+    ],
+    [
+     "Mode",
+     "Low power"
+    ],
+    [
+     "Screen",
+     "Off unless needed"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "Backup",
+   "rows": [
+    [
+     "Power bank",
+     "Keep it warm"
+    ],
+    [
+     "Paper map",
+     "Always"
+    ],
+    [
+     "Plan",
+     "Tell someone"
+    ]
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Learn the paper map",
+   "body": "Topo map guide on Field Notes.",
+   "cta": "Search WEBBiT Field Notes",
+   "src": "Sources: REI, Backpacker"
+  }
+ ],
+ "caption": "Save this before your next cold hike. Your phone is your map, light and lifeline, and the cold drains it fast. Offline maps, inside pocket, low power mode, warm power bank, and a paper map backup. Topo map guide on Field Notes, link in bio.\n\nSources: REI, Backpacker.\n\n#hiking #hikingtips #outdoortech #winterhiking #texasoutdoors #texas"
+}

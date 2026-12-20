@@ -1,0 +1,79 @@
+{
+ "id": "car-winter-trout",
+ "carousel": [
+  {
+   "type": "hook",
+   "kicker": "Save this",
+   "title": "Texas winter trout, explained",
+   "body": "Swipe."
+  },
+  {
+   "type": "text",
+   "kicker": "Where",
+   "title": "Ponds near you",
+   "body": "TPWD stocks rainbows in neighborhood ponds, state parks and a few tailraces every winter."
+  },
+  {
+   "type": "rows",
+   "kicker": "When",
+   "rows": [
+    [
+     "Starts",
+     "Late November"
+    ],
+    [
+     "Ends",
+     "Early March"
+    ],
+    [
+     "Best",
+     "Days after stocking"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "Rules",
+   "rows": [
+    [
+     "Daily bag",
+     "5 trout"
+    ],
+    [
+     "Min length",
+     "None"
+    ],
+    [
+     "State parks",
+     "No license needed"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "Gear",
+   "rows": [
+    [
+     "Rod",
+     "Light spinning"
+    ],
+    [
+     "Lures",
+     "Small spinners"
+    ],
+    [
+     "Bait",
+     "Corn, trout bait"
+    ]
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Take a kid fishing",
+   "body": "Check the TPWD stocking schedule.",
+   "cta": "Search WEBBiT Field Notes",
+   "src": "Source: TPWD"
+  }
+ ],
+ "caption": "Save this and take a kid fishing this weekend. TPWD stocks rainbow trout in ponds all over Texas until early March. Daily bag 5, no minimum length. Full beginner fishing guide on Field Notes, link in bio.\n\nSource: Texas Parks and Wildlife.\n\n#troutfishing #texasfishing #rainbowtrout #winterfishing #kidsfishing #texas"
+}

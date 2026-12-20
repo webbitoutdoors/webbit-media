@@ -1,0 +1,91 @@
+{
+ "id": "car-kids-cold",
+ "carousel": [
+  {
+   "type": "hook",
+   "kicker": "Save this",
+   "title": "Keep kids warm outside",
+   "body": "The checklist."
+  },
+  {
+   "type": "rows",
+   "kicker": "Layers",
+   "rows": [
+    [
+     "Base",
+     "Wool or synthetic"
+    ],
+    [
+     "Middle",
+     "Fleece or puffy"
+    ],
+    [
+     "Outer",
+     "Wind and rain shell"
+    ],
+    [
+     "Never",
+     "Cotton"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "Edges",
+   "rows": [
+    [
+     "Hands",
+     "Mittens, 2 pairs"
+    ],
+    [
+     "Feet",
+     "Wool, roomy boots"
+    ],
+    [
+     "Head",
+     "Beanie, gaiter"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "In the blind",
+   "rows": [
+    [
+     "Seat",
+     "Foam pad"
+    ],
+    [
+     "Cover",
+     "Blanket"
+    ],
+    [
+     "Sits",
+     "Keep them short"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "Fuel",
+   "rows": [
+    [
+     "Snacks",
+     "More than you think"
+    ],
+    [
+     "Drink",
+     "Water and cocoa"
+    ]
+   ]
+  },
+  {
+   "type": "end",
+   "title": "A kid who asks to go back",
+   "body": "Full guide on Field Notes.",
+   "cta": "Search WEBBiT Field Notes",
+   "src": "WEBBiT Field Notes"
+  }
+ ],
+ "caption": "Save this before your next trip with the kids. Layers, mittens, dry socks, short sits and lots of snacks. Send it to the parent who needs it. Full guide on Field Notes, link in bio.\n\n#outdoorkids #familycamping #huntingwithkids #wintercamping #texasoutdoors #texas"
+}
