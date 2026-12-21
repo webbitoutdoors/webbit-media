@@ -3,7 +3,7 @@
  "carousel": [
   {
    "type": "hook",
-   "kicker": "Save this",
+   "kicker": "Outdoor Families",
    "title": "Keep kids warm outside",
    "body": "The checklist."
   },
@@ -81,11 +81,12 @@
   },
   {
    "type": "end",
-   "title": "A kid who asks to go back",
+   "title": "Send this to the parent planning a trip",
    "body": "Full guide on Field Notes.",
    "cta": "Search WEBBiT Field Notes",
    "src": "WEBBiT Field Notes"
   }
  ],
- "caption": "Save this before your next trip with the kids. Layers, mittens, dry socks, short sits and lots of snacks. Send it to the parent who needs it. Full guide on Field Notes, link in bio.\n\n#outdoorkids #familycamping #huntingwithkids #wintercamping #texasoutdoors #texas"
+ "caption": "Save this before your next trip with the kids. Layers, mittens, dry socks, short sits and lots of snacks. Send it to the parent who needs it. Full guide on Field Notes, link in bio.\n\nSend this to the parent planning a trip.\n\n#outdoorkids #familycamping #huntingwithkids #wintercamping #texasoutdoors #texas",
+ "series": "Outdoor Families"
 }

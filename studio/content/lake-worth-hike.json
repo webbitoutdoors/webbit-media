@@ -7,21 +7,15 @@
   {
    "type": "hook",
    "ts": 11,
-   "kicker": "Fort Worth, July 1969",
+   "kicker": "Texas Legends",
    "title": "They told police a <em>goat man</em> attacked their car",
-   "body": "Then crowds went looking for it."
+   "body": "Fort Worth, 1969. Half man, half goat."
   },
   {
    "type": "text",
    "kicker": "Greer Island",
    "title": "Police found nothing",
    "body": "Three couples said it came out of the woods, half man, half goat. Crowds hunted it all summer."
-  },
-  {
-   "type": "text",
-   "kicker": "The likely answer",
-   "title": "A prank that got out of hand",
-   "body": "In 2005 an anonymous letter claimed three teens in a homemade mask. Nobody ever confirmed it."
   },
   {
    "type": "rows",
@@ -47,8 +41,8 @@
   },
   {
    "type": "end",
-   "title": "Prank or monster?",
-   "body": "Walk the trail where it started, then you tell us.",
+   "title": "Send this to your Fort Worth friend",
+   "body": "Likely a 1969 teen prank. Still a great hike.",
    "cta": "Search WEBBiT Field Notes",
    "src": "Source: Fort Worth Star-Telegram archives"
   }
@@ -85,7 +79,7 @@
   "body": "The Goatman story, and the trail where it all started.",
   "cta": "Link in bio"
  },
- "caption": "They told police a goat man attacked their car. July 1969, Lake Worth. Three couples parked by Greer Island said something half man, half goat came out of the woods. Fort Worth went monster hunting all summer. Today Greer Island is part of the Fort Worth Nature Center, with an easy mile-long loop right where it started. Ever been out there? Full story on Field Notes, link in bio.\n\n#lakeworthmonster #texaslegends #fortworth #hiking #cryptids #texas",
+ "caption": "They told police a goat man attacked their car. July 1969, Lake Worth. Three couples parked by Greer Island said something half man, half goat came out of the woods. Fort Worth went monster hunting all summer. Today Greer Island is part of the Fort Worth Nature Center, with an easy mile-long loop right where it started. Ever been out there? Full story on Field Notes, link in bio.\n\nSend this to your Fort Worth friend.\n\n#lakeworthmonster #texaslegends #fortworth #hiking #cryptids #texas",
  "yt_title": "They told police a goat man attacked their car",
  "yt_desc": "In July 1969, couples parked at Greer Island on Lake Worth told police a half man, half goat creature attacked their car, and crowds hunted it all summer. In 2005 an anonymous letter claimed it was three teens in a homemade mask. Greer Island is now part of the Fort Worth Nature Center and Refuge, with an easy loop of about a mile. Entrance fee, daytime hours. Full story on WEBBiT Field Notes. Tiny Wilds players: code LAKEWORTH1969.",
  "yt_tags": [
@@ -95,5 +89,6 @@
   "fort worth",
   "hiking",
   "cryptids"
- ]
+ ],
+ "series": "Texas Legends"
 }

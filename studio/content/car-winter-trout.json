@@ -3,7 +3,7 @@
  "carousel": [
   {
    "type": "hook",
-   "kicker": "Save this",
+   "kicker": "Fishing",
    "title": "Texas winter trout, explained",
    "body": "Swipe."
   },
@@ -69,11 +69,12 @@
   },
   {
    "type": "end",
-   "title": "Take a kid fishing",
+   "title": "Send this to your fishing buddy",
    "body": "Check the TPWD stocking schedule.",
    "cta": "Search WEBBiT Field Notes",
    "src": "Source: TPWD"
   }
  ],
- "caption": "Save this and take a kid fishing this weekend. TPWD stocks rainbow trout in ponds all over Texas until early March. Daily bag 5, no minimum length. Full beginner fishing guide on Field Notes, link in bio.\n\nSource: Texas Parks and Wildlife.\n\n#troutfishing #texasfishing #rainbowtrout #winterfishing #kidsfishing #texas"
+ "caption": "Save this and take a kid fishing this weekend. TPWD stocks rainbow trout in ponds all over Texas until early March. Daily bag 5, no minimum length. Full beginner fishing guide on Field Notes, link in bio.\n\nSend this to your fishing buddy.\n\nSource: Texas Parks and Wildlife.\n\n#troutfishing #texasfishing #rainbowtrout #winterfishing #kidsfishing #texas",
+ "series": "Fishing"
 }

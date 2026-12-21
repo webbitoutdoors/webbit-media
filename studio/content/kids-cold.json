@@ -7,7 +7,7 @@
   {
    "type": "hook",
    "ts": 12,
-   "kicker": "Hunting or camping with kids",
+   "kicker": "Outdoor Families",
    "title": "This shirt will make your kid <em>colder</em>",
    "body": "Check the tag before you leave."
   },
@@ -36,31 +36,9 @@
    ]
   },
   {
-   "type": "rows",
-   "kicker": "Hands, feet, fuel",
-   "rows": [
-    [
-     "Hands",
-     "Mittens, 2 pairs"
-    ],
-    [
-     "Feet",
-     "Wool socks, roomy"
-    ],
-    [
-     "Head",
-     "Beanie over ears"
-    ],
-    [
-     "Snacks",
-     "Often, plus water"
-    ]
-   ]
-  },
-  {
    "type": "end",
-   "title": "Pack dry socks too",
-   "body": "A warm kid is a kid who asks to go back.",
+   "title": "Send this to the parent planning a trip",
+   "body": "Pack more snacks than you think.",
    "cta": "Search WEBBiT Field Notes",
    "src": "WEBBiT Field Notes"
   }
@@ -97,7 +75,7 @@
   "body": "The layering plan for hunting, camping and hiking with kids.",
   "cta": "Link in bio"
  },
- "caption": "A cotton shirt will make your kid colder outside. It holds sweat against the skin. Go with a wool or synthetic base layer, fleece in the middle, and a wind and rain shell on top. Mittens over gloves, two pairs. Wool socks with room to wiggle. And pack more snacks than you think. What is your kid's must-have? Full guide on Field Notes, link in bio.\n\n#outdoorkids #familycamping #wintercamping #huntingwithkids #texasoutdoors #texas",
+ "caption": "A cotton shirt will make your kid colder outside. It holds sweat against the skin. Go with a wool or synthetic base layer, fleece in the middle, and a wind and rain shell on top. Mittens over gloves, two pairs. Wool socks with room to wiggle. And pack more snacks than you think. What is your kid's must-have? Full guide on Field Notes, link in bio.\n\nSend this to the parent planning a trip.\n\n#outdoorkids #familycamping #wintercamping #huntingwithkids #texasoutdoors #texas",
  "yt_title": "This shirt will make your kid colder outside",
  "yt_desc": "Keeping kids warm hunting, camping or hiking: a wool or synthetic base layer, a fleece or puffy middle, a wind and rain shell, and no cotton. Mittens (pack two pairs), roomy boots with wool socks, a beanie over the ears, dry socks in a zip bag. Feed them often and keep them drinking water. Full guide on WEBBiT Field Notes.",
  "yt_tags": [
@@ -107,5 +85,6 @@
   "layering",
   "hunting with kids",
   "cold weather"
- ]
+ ],
+ "series": "Outdoor Families"
 }

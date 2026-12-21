@@ -3,7 +3,7 @@
  "carousel": [
   {
    "type": "hook",
-   "kicker": "Save this",
+   "kicker": "Outdoor Tech",
    "title": "Cold hike phone checklist",
    "body": "Swipe before you go."
   },
@@ -69,11 +69,12 @@
   },
   {
    "type": "end",
-   "title": "Learn the paper map",
+   "title": "Send this to whoever you hike with",
    "body": "Topo map guide on Field Notes.",
    "cta": "Search WEBBiT Field Notes",
    "src": "Sources: REI, Backpacker"
   }
  ],
- "caption": "Save this before your next cold hike. Your phone is your map, light and lifeline, and the cold drains it fast. Offline maps, inside pocket, low power mode, warm power bank, and a paper map backup. Topo map guide on Field Notes, link in bio.\n\nSources: REI, Backpacker.\n\n#hiking #hikingtips #outdoortech #winterhiking #texasoutdoors #texas"
+ "caption": "Save this before your next cold hike. Your phone is your map, light and lifeline, and the cold drains it fast. Offline maps, inside pocket, low power mode, warm power bank, and a paper map backup. Topo map guide on Field Notes, link in bio.\n\nSend this to whoever you hike with.\n\nSources: REI, Backpacker.\n\n#hiking #hikingtips #outdoortech #winterhiking #texasoutdoors #texas",
+ "series": "Outdoor Tech"
 }

@@ -6,15 +6,9 @@
  "slides": [
   {
    "type": "hook",
-   "kicker": "Outdoor tech",
+   "kicker": "Outdoor Tech",
    "title": "Why your phone dies on cold hikes",
-   "body": "And 5 ways to stop it."
-  },
-  {
-   "type": "text",
-   "kicker": "The science",
-   "title": "Cold slows the battery",
-   "body": "Lithium-ion batteries deliver power less efficiently when cold. Warm it back up and charge usually returns."
+   "body": "Cold slows the battery. Here is the fix."
   },
   {
    "type": "rows",
@@ -62,8 +56,8 @@
   },
   {
    "type": "end",
-   "title": "Phone is the backup",
-   "body": "Learn a paper map too.",
+   "title": "Send this to whoever you hike with",
+   "body": "Cold slows the battery. Learn a paper map too.",
    "cta": "Search WEBBiT Field Notes",
    "src": "Sources: REI, Backpacker, Gaia GPS"
   }
@@ -100,7 +94,7 @@
   "body": "Keep it in an inside pocket and download maps before you leave.",
   "cta": "Link in bio"
  },
- "caption": "Phone at 60% at the trailhead, dead an hour later? Cold slows lithium-ion batteries down. Download offline maps before you leave, screenshot the trail map, keep the phone in an inside pocket, run low power mode, and keep your power bank warm too. Then learn a paper map as your backup. Full topo map guide on Field Notes, link in bio.\n\nSources: REI, Backpacker, Gaia GPS.\n\n#hiking #outdoortech #wintercamping #texasoutdoors #hikingtips #texas",
+ "caption": "Phone at 60% at the trailhead, dead an hour later? Cold slows lithium-ion batteries down. Download offline maps before you leave, screenshot the trail map, keep the phone in an inside pocket, run low power mode, and keep your power bank warm too. Then learn a paper map as your backup. Full topo map guide on Field Notes, link in bio.\n\nSend this to whoever you hike with.\n\nSources: REI, Backpacker, Gaia GPS.\n\n#hiking #outdoortech #wintercamping #texasoutdoors #hikingtips #texas",
  "yt_title": "Why your phone dies on cold hikes",
  "yt_desc": "Cold weather slows lithium-ion phone batteries, so a phone can drop fast or shut off on a cold hike. Before you go: download offline maps, screenshot the trail map, charge to full, pack a power bank. On the trail: keep the phone in an inside pocket near your body, use low power mode, keep the screen off, and let it warm up before charging. Sources: REI, Backpacker, Gaia GPS. Learn a paper map too: topo map guide on WEBBiT Field Notes.",
  "yt_tags": [
@@ -110,5 +104,6 @@
   "offline maps",
   "outdoor tech",
   "winter hiking"
- ]
+ ],
+ "series": "Outdoor Tech"
 }

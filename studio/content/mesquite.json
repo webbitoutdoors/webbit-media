@@ -6,7 +6,7 @@
  "slides": [
   {
    "type": "hook",
-   "kicker": "Texas brush country",
+   "kicker": "Bushcraft Basics",
    "title": "The tree you hate is the most useful in Texas",
    "body": "Mesquite."
   },
@@ -55,15 +55,9 @@
    ]
   },
   {
-   "type": "text",
-   "kicker": "Fair warning",
-   "title": "Respect the thorns",
-   "body": "Wear gloves. Thorns break off in skin and can get infected. Clean every stick."
-  },
-  {
    "type": "end",
-   "title": "Mesquite: Texas MVP",
-   "body": "Food, fuel, and the best grilling smoke around.",
+   "title": "Send this to the friend who hates mesquite",
+   "body": "Wear gloves. Those thorns break off in skin.",
    "cta": "Search WEBBiT Field Notes",
    "src": "WEBBiT Field Notes"
   }
@@ -100,7 +94,7 @@
   "body": "Food, firewood and the best steak smoke in Texas.",
   "cta": "Link in bio"
  },
- "caption": "The tree you curse every time it grabs your sleeve might be the most useful one in Texas. Mesquite pods were a staple food for thousands of years, the wood burns hot and long, and the coals make a mean steak. Mesquite or oak for the pit? Tell us below. Full guide on Field Notes, link in bio.\n\n#mesquite #bushcraft #texasoutdoors #campfire #bbq #texas",
+ "caption": "The tree you curse every time it grabs your sleeve might be the most useful one in Texas. Mesquite pods were a staple food for thousands of years, the wood burns hot and long, and the coals make a mean steak. Mesquite or oak for the pit? Tell us below. Full guide on Field Notes, link in bio.\n\nSend this to the friend who hates mesquite.\n\n#mesquite #bushcraft #texasoutdoors #campfire #bbq #texas",
  "yt_title": "Mesquite: the most useful tree in Texas",
  "yt_desc": "Honey mesquite: how to identify it (feathery leaves, paired thorns, dark shaggy bark, flat tan pods) and why it is so useful. Pods were a staple food ground into flour, the wood burns hot and long, mesquite coals are great for fast grilling, and the hard wood makes tent stakes and handles. Wear gloves around the thorns. Full guide on WEBBiT Field Notes.",
  "yt_tags": [
@@ -110,5 +104,6 @@
   "campfire",
   "foraging",
   "firewood"
- ]
+ ],
+ "series": "Bushcraft Basics"
 }
