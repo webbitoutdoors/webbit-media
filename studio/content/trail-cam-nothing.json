@@ -1,0 +1,97 @@
+{
+ "id": "trail-cam-nothing",
+ "series": "Outdoor Tech",
+ "sound": "dawn-woods",
+ "link": "https://webbitoutdoors.wordpress.com/2027/01/12/how-to-set-up-trail-camera/",
+ "board": "hunting",
+ "slides": [
+  {
+   "type": "hook",
+   "ts": 12,
+   "kicker": "Outdoor Tech",
+   "title": "900 photos and <em>not one deer</em>",
+   "body": "It is probably not the camera."
+  },
+  {
+   "type": "text",
+   "kicker": "The usual cause",
+   "title": "Sun and grass",
+   "body": "A camera facing the sun, or grass moving in the wind, will fill your card with nothing."
+  },
+  {
+   "type": "rows",
+   "kicker": "Fix it in 5 minutes",
+   "rows": [
+    [
+     "Face it",
+     "North"
+    ],
+    [
+     "Height",
+     "About 3 feet"
+    ],
+    [
+     "Angle",
+     "45 deg to the trail"
+    ],
+    [
+     "Brush",
+     "Trim what moves"
+    ]
+   ]
+  },
+  {
+   "type": "end",
+   "title": "What is the best thing your camera ever caught?",
+   "body": "Walk in front of it and test it before you leave.",
+   "cta": "Search WEBBiT Field Notes",
+   "src": "Sources: NDA, Browning, Field and Stream"
+  }
+ ],
+ "pin": {
+  "kicker": "Field Notes",
+  "title": "How to set up a trail camera and stop empty photos",
+  "rows": [
+   [
+    "Face it",
+    "North"
+   ],
+   [
+    "Height",
+    "About 3 feet"
+   ],
+   [
+    "Angle",
+    "45 deg to trail"
+   ],
+   [
+    "Distance",
+    "10 to 20 feet"
+   ],
+   [
+    "Brush",
+    "Trim what moves"
+   ]
+  ]
+ },
+ "story": {
+  "kicker": "Outdoor Tech",
+  "title": "Trail camera full of nothing?",
+  "body": "Face it north and trim the grass. Full setup guide is up.",
+  "cta": "Link in bio"
+ },
+ "caption": "900 photos and not one deer. Most of the time it is the setup, not the camera. Face it north so the sun is not in the lens. Hang it about 3 feet up. Aim it at an angle to the trail instead of straight across. Trim anything that moves in the wind. Then walk in front of it and test it before you leave. What is the best thing you have ever caught on camera? Full setup guide on Field Notes, link in bio.\n\nSources: National Deer Association, Browning Trail Cameras, Field and Stream.\n\n#trailcamera #trailcam #deerscouting #texashunting #outdoortech #texas",
+ "yt_title": "900 trail cam photos and not one deer",
+ "yt_desc": "Empty trail camera photos usually come from the setup. Face the camera north so the sun stays out of the lens, hang it about 3 feet up for deer, aim it about 45 degrees to the trail, and trim grass and limbs that move in the wind. Test it before you leave. Sources: National Deer Association, Browning Trail Cameras, Field and Stream. Full setup guide on WEBBiT Field Notes. Photo: Cortez Rohr, USFWS.",
+ "yt_tags": [
+  "trail camera",
+  "trail cam setup",
+  "deer scouting",
+  "trail camera tips",
+  "hunting tips",
+  "outdoor tech"
+ ],
+ "pin_desc": "900 photos and not one deer. Most of the time it is the setup, not the camera. Face it north so the sun is not in the lens. Hang it about 3 feet up. Aim it at an angle to the trail instead of straight across. Trim anything that moves in the wind. Then walk in front of it and test it before you leave. What is the best thing you have ever caught on camera? Full setup guide on Field Notes. #texas #outdoors",
+ "photo": "trail-camera.jpg",
+ "photoPos": "50% 30%"
+}

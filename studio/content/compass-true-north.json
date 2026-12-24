@@ -1,0 +1,97 @@
+{
+ "id": "compass-true-north",
+ "series": "Bushcraft Basics",
+ "sound": "campfire",
+ "link": "https://webbitoutdoors.wordpress.com/2026/05/18/how-to-read-a-topographic-map-for-beginners/",
+ "board": "bushcraft",
+ "slides": [
+  {
+   "type": "hook",
+   "ts": 12,
+   "kicker": "Bushcraft Basics",
+   "title": "Your compass does not point to <em>true north</em>",
+   "body": "In West Texas, it is off by a lot."
+  },
+  {
+   "type": "rows",
+   "kicker": "How far off, east",
+   "rows": [
+    [
+     "Houston",
+     "About 2 deg"
+    ],
+    [
+     "Austin",
+     "About 3 deg"
+    ],
+    [
+     "Lubbock",
+     "About 5 deg"
+    ],
+    [
+     "El Paso",
+     "About 7 deg"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Why it matters",
+   "title": "1 degree is 92 feet per mile",
+   "body": "Ignore 7 degrees in El Paso and you miss by more than 600 feet after one mile."
+  },
+  {
+   "type": "end",
+   "title": "Set it before you leave the truck",
+   "body": "The gap is called declination. NOAA has a free lookup.",
+   "cta": "Search WEBBiT Field Notes",
+   "src": "Source: NOAA World Magnetic Model, 2027"
+  }
+ ],
+ "pin": {
+  "kicker": "Field Notes",
+  "title": "Compass declination in Texas: how far off is north?",
+  "rows": [
+   [
+    "Houston",
+    "About 2 deg east"
+   ],
+   [
+    "Austin",
+    "About 3 deg east"
+   ],
+   [
+    "Lubbock",
+    "About 5 deg east"
+   ],
+   [
+    "El Paso",
+    "About 7 deg east"
+   ],
+   [
+    "1 degree off",
+    "92 ft per mile"
+   ]
+  ]
+ },
+ "story": {
+  "kicker": "Bushcraft Basics",
+  "title": "Your compass is a little off",
+  "body": "It points to magnetic north. Your map uses true north.",
+  "cta": "Link in bio"
+ },
+ "caption": "Your compass points to magnetic north. Your map is drawn to true north. The gap is called declination, and in Texas it runs from about 1 degree on the east side to about 7 degrees in El Paso. One degree is roughly 92 feet for every mile you walk. Look up your spot on the NOAA calculator, then set it on your compass before you leave the truck. Map reading guide is on Field Notes, link in bio.\n\nSource: NOAA World Magnetic Model.\n\n#bushcraft #landnavigation #compass #hiking #texasoutdoors #texas",
+ "yt_title": "Your compass doesn't point to true north",
+ "yt_desc": "A compass points to magnetic north, but maps are drawn to true north. The difference is called declination. In early 2027 it is about 2 degrees east in Houston, 3 in Austin, 5 in Lubbock and 7 in El Paso. Each degree you ignore puts you about 92 feet off for every mile. Look up your location on the NOAA declination calculator, since it changes over time. Source: NOAA World Magnetic Model. Map reading guide on WEBBiT Field Notes. Photo: Staff Sgt. Clay Lancaster, U.S. Air Force.",
+ "yt_tags": [
+  "compass",
+  "land navigation",
+  "bushcraft",
+  "declination",
+  "map reading",
+  "hiking tips"
+ ],
+ "pin_desc": "Your compass points to magnetic north. Your map is drawn to true north. The gap is called declination, and in Texas it runs from about 1 degree on the east side to about 7 degrees in El Paso. One degree is roughly 92 feet for every mile you walk. Look up your spot on the NOAA calculator, then set it on your compass before you leave the truck. Map reading guide is on Field Notes. #texas #outdoors",
+ "photo": "compass.jpg",
+ "photoPos": "55% 50%"
+}

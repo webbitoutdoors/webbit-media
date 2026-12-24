@@ -31,10 +31,13 @@ canvas{position:absolute;inset:0}
 .foot{position:absolute;left:calc(var(--u)*8.5);right:calc(var(--u)*8.5);bottom:var(--foot);font-size:calc(var(--u)*2.9);font-weight:500;opacity:.75;text-align:center}
 .cta{display:inline-block;margin-top:calc(var(--u)*3.4);background:var(--orange);color:#1a1a12;font-weight:800;border-radius:calc(var(--u)*5);padding:calc(var(--u)*2) calc(var(--u)*4.4);font-size:calc(var(--u)*4)}
 .src{margin-top:calc(var(--u)*3.6);font-size:calc(var(--u)*3);opacity:.7;font-weight:500}
+.photo{position:absolute;left:0;top:0;width:100%;height:var(--ph);background-size:cover;-webkit-mask-image:linear-gradient(#000 62%,transparent 100%);mask-image:linear-gradient(#000 62%,transparent 100%)}
+.photo::after{content:'';position:absolute;inset:0;background:linear-gradient(rgba(16,22,16,.62),rgba(16,22,16,.08) 34%,rgba(16,22,16,.12) 60%,rgba(20,28,20,.75))}
+.haspic .logo{left:calc(var(--u)*6);transform:none;top:calc(var(--u)*4.5);width:calc(var(--u)*11);filter:drop-shadow(0 0 10px rgba(0,0,0,.75))}
 </style>
 </head>
 <body>
-<div id="stage"><canvas id="topo"></canvas><img class="logo" src="assets/logo.png"><div id="content"></div></div>
+<div id="stage"><canvas id="topo"></canvas><div class="photo" id="photo" style="display:none"></div><img class="logo" src="assets/logo.png"><div id="content"></div></div>
 <script>
 // Data is injected as window.SLIDE before render() is called.
 function rand(seed){return function(){seed=(seed*16807)%2147483647;return (seed-1)/2147483646}}
@@ -57,6 +60,9 @@ function render(){
   R.setProperty('--W',W+'px');R.setProperty('--H',H+'px');R.setProperty('--u',u+'px');
   R.setProperty('--top',(F.top)+'px');R.setProperty('--dots',(F.dots)+'px');R.setProperty('--foot',(F.foot)+'px');
   topo(W,H,s.seed||11);
+  const ph=document.getElementById('photo');ph.style.display=s.photo?'block':'none';document.getElementById('stage').classList.toggle('haspic',!!s.photo);
+  let top=F.top;
+  if(s.photo){top=F.photoTop;R.setProperty('--ph',F.photoH+'px');R.setProperty('--top',top+'px');ph.style.backgroundImage='url(photos/'+s.photo+')';ph.style.backgroundPosition=s.photoPos||'50% 50%'}
   let h='';
   const ts=s.ts||(s.type==='hook'?9.6:7.6);
   R.setProperty('--ts',ts);
@@ -71,7 +77,7 @@ function render(){
   if(s.n>1){let d='<div class="dots">';for(let i=0;i<s.n;i++)d+='<i class="'+(i===s.i?'on':'')+'"></i>';ct.insertAdjacentHTML('beforeend',d+'</div>')}
   if(s.foot)ct.insertAdjacentHTML('beforeend','<div class="foot">'+esc(s.foot)+'</div>');
   // keep text inside the safe area: shrink title until the box fits
-  const maxH=F.safeBottom-F.top;let t=ts;
+  const maxH=F.safeBottom-top;let t=ts;
   while(box.offsetHeight>maxH&&t>4){t-=.3;R.setProperty('--ts',t)}
   box.querySelectorAll('.body,.r .l,.r .v').forEach(()=>{});
   return {h:box.offsetHeight,max:maxH,ts:t};

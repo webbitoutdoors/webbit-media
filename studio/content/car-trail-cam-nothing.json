@@ -1,0 +1,98 @@
+{
+ "id": "car-trail-cam-nothing",
+ "series": "Outdoor Tech",
+ "photo": "trail-camera.jpg",
+ "photoPos": "50% 30%",
+ "carousel": [
+  {
+   "type": "hook",
+   "kicker": "Outdoor Tech",
+   "title": "Set up your trail camera <em>once</em>",
+   "body": "Where, how high, and which way."
+  },
+  {
+   "type": "rows",
+   "kicker": "Where",
+   "rows": [
+    [
+     "Trails",
+     "Where two cross"
+    ],
+    [
+     "Water",
+     "Creeks and ponds"
+    ],
+    [
+     "Food",
+     "Feeders, oak flats"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "How",
+   "rows": [
+    [
+     "Face",
+     "North"
+    ],
+    [
+     "Height",
+     "About 3 feet"
+    ],
+    [
+     "Angle",
+     "45 deg to trail"
+    ],
+    [
+     "Distance",
+     "10 to 20 feet"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "Settings",
+   "rows": [
+    [
+     "Burst",
+     "2 to 3 photos"
+    ],
+    [
+     "Delay, trails",
+     "30 sec to 1 min"
+    ],
+    [
+     "Clock",
+     "Set it right"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "Then leave it alone",
+   "rows": [
+    [
+     "Check",
+     "Every 1 to 2 weeks"
+    ],
+    [
+     "Time",
+     "Midday"
+    ],
+    [
+     "Wind",
+     "In your face"
+    ]
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Hang it right, then leave it alone",
+   "body": "Full guide on Field Notes.",
+   "cta": "Search WEBBiT Field Notes",
+   "src": "WEBBiT Field Notes"
+  }
+ ],
+ "caption": "Save this for the next time you hang a camera. Where to put it, how to aim it, what to set, and how long to leave it alone. Full guide on Field Notes, link in bio.\n\n#trailcamera #trailcam #deerscouting #huntingtips #texashunting #texas"
+}

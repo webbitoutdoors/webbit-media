@@ -1,0 +1,97 @@
+{
+ "id": "wet-tent",
+ "series": "Camp Out",
+ "sound": "texas-night",
+ "link": "https://webbitoutdoors.wordpress.com/2026/12/03/winter-camping-in-texas-where-to-go-and-what-to-bring/",
+ "board": "bushcraft",
+ "slides": [
+  {
+   "type": "hook",
+   "ts": 12,
+   "kicker": "Camp Out",
+   "title": "Your tent is soaked and it <em>never rained</em>",
+   "body": "The leak is you."
+  },
+  {
+   "type": "text",
+   "kicker": "What happened",
+   "title": "It was your breath",
+   "body": "Warm, damp air hits the cold rainfly and turns back into water."
+  },
+  {
+   "type": "rows",
+   "kicker": "Tonight, do this",
+   "rows": [
+    [
+     "Vents",
+     "Open, even if cold"
+    ],
+    [
+     "Rainfly",
+     "Pulled tight"
+    ],
+    [
+     "Wet gear",
+     "Out of the tent"
+    ],
+    [
+     "Campsite",
+     "Away from water"
+    ]
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Crack a vent tonight. Sleep dry.",
+   "body": "A little air beats a wet sleeping bag.",
+   "cta": "Search WEBBiT Field Notes",
+   "src": "Sources: MSR, NEMO Equipment, REI"
+  }
+ ],
+ "pin": {
+  "kicker": "Field Notes",
+  "title": "Why your tent is wet inside when it did not rain",
+  "rows": [
+   [
+    "Cause",
+    "Your breath"
+   ],
+   [
+    "Vents",
+    "Open, even if cold"
+   ],
+   [
+    "Rainfly",
+    "Pulled tight"
+   ],
+   [
+    "Wet gear",
+    "Out of the tent"
+   ],
+   [
+    "Campsite",
+    "Away from water"
+   ]
+  ]
+ },
+ "story": {
+  "kicker": "Camp Out",
+  "title": "Wet tent, no rain?",
+  "body": "That is your breath. Open the vents, even when it is cold.",
+  "cta": "Link in bio"
+ },
+ "caption": "Woke up to a wet tent and it never rained? That was you. Your breath hits the cold rainfly and turns back into water. Crack the vents even when it is cold, pull the fly tight so it is not touching the inner tent, keep wet clothes out, and set up away from the creek. You will not stop all of it, but you will sleep a lot drier. Winter camping guide is on Field Notes, link in bio.\n\nSources: MSR, NEMO Equipment, REI.\n\n#wintercamping #tentcamping #campingtips #texascamping #camping #texas",
+ "yt_title": "Your tent is wet and it never rained",
+ "yt_desc": "Water inside a tent on a dry night is usually condensation. Your breath warms the air, and that damp air turns to water on the cold rainfly. Open the vents even when it is cold, pull the fly tight so it stays off the inner tent, keep wet gear out, and camp away from water. Sources: MSR, NEMO Equipment, REI. Winter camping guide on WEBBiT Field Notes. Photo: Adam Griffith (CC0).",
+ "yt_tags": [
+  "tent condensation",
+  "winter camping",
+  "camping tips",
+  "tent camping",
+  "texas camping",
+  "camping hacks"
+ ],
+ "pin_desc": "Woke up to a wet tent and it never rained? That was you. Your breath hits the cold rainfly and turns back into water. Crack the vents even when it is cold, pull the fly tight so it is not touching the inner tent, keep wet clothes out, and set up away from the creek. You will not stop all of it, but you will sleep a lot drier. Winter camping guide is on Field Notes. #texas #outdoors",
+ "photo": "campfire-night.jpg",
+ "photoPos": "50% 60%"
+}

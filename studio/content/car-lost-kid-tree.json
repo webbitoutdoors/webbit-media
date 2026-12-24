@@ -1,0 +1,46 @@
+{
+ "id": "car-lost-kid-tree",
+ "series": "Outdoor Families",
+ "photo": "kids-trail.jpg",
+ "photoPos": "60% 40%",
+ "carousel": [
+  {
+   "type": "hook",
+   "kicker": "Outdoor Families",
+   "title": "Teach your kid this <em>before</em> the trip",
+   "body": "What to do if they get lost."
+  },
+  {
+   "type": "text",
+   "kicker": "1. Before you go",
+   "title": "Tell an adult",
+   "body": "Where you are going, who is with you, and when you will be back."
+  },
+  {
+   "type": "text",
+   "kicker": "2. If you are lost",
+   "title": "Stop. Hug a tree.",
+   "body": "Pick one tree or big rock and stay with it."
+  },
+  {
+   "type": "text",
+   "kicker": "3. While you wait",
+   "title": "Stay warm and dry",
+   "body": "Zip up and put your hood on. Stay off wet ground."
+  },
+  {
+   "type": "text",
+   "kicker": "4. Help them find you",
+   "title": "Make noise",
+   "body": "A whistle is best. Answer when people call your name. You are not in trouble."
+  },
+  {
+   "type": "end",
+   "title": "Practice it on the drive to camp",
+   "body": "Child missing outdoors? Call 911 right away.",
+   "cta": "Search WEBBiT Field Notes",
+   "src": "Source: San Diego Mountain Rescue, Hug-a-Tree"
+  }
+ ],
+ "caption": "Save this and go over it in the truck on the way there. Four things every kid should know before a camping trip or hike. Clip a whistle on their jacket while you are at it.\n\nIf a child is missing outdoors, call 911 right away.\n\nSource: San Diego Mountain Rescue Team, Hug-a-Tree and Survive.\n\n#outdoorkids #familycamping #hikingwithkids #scouting #campingtips #texas"
+}

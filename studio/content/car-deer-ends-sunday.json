@@ -1,0 +1,84 @@
+{
+ "id": "car-deer-ends-sunday",
+ "series": "Season Check",
+ "photo": "deer-winter.jpg",
+ "photoPos": "42% 30%",
+ "carousel": [
+  {
+   "type": "hook",
+   "kicker": "Season Check",
+   "title": "Deer season is closing. What is <em>still open?</em>",
+   "body": "Texas dates, January and February 2027."
+  },
+  {
+   "type": "rows",
+   "kicker": "Closes January 17",
+   "rows": [
+    [
+     "South Zone general",
+     "Jan 17"
+    ],
+    [
+     "North special late",
+     "Jan 17"
+    ],
+    [
+     "Muzzleloader",
+     "Jan 17"
+    ],
+    [
+     "Late youth",
+     "Jan 17"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "Closes January 31",
+   "rows": [
+    [
+     "South special late",
+     "Jan 18 to 31"
+    ],
+    [
+     "Ducks, all zones",
+     "Jan 31"
+    ],
+    [
+     "Woodcock",
+     "Jan 31"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "Open into February",
+   "rows": [
+    [
+     "Snipe",
+     "Feb 21"
+    ],
+    [
+     "Quail",
+     "Feb 28"
+    ],
+    [
+     "East TX squirrel",
+     "Feb 28"
+    ],
+    [
+     "North javelina",
+     "Feb 28"
+    ]
+   ]
+  },
+  {
+   "type": "end",
+   "title": "There is still plenty of season left",
+   "body": "Check your county in the TPWD Outdoor Annual.",
+   "cta": "Search WEBBiT Field Notes",
+   "src": "Source: TPWD 2026-27 season dates"
+  }
+ ],
+ "caption": "Deer season winding down does not mean you are done. Save this one. Swipe for what closes January 17, what runs to January 31, and what stays open into February. Some seasons are only in certain counties, so check yours in the TPWD Outdoor Annual.\n\nSource: Texas Parks and Wildlife.\n\n#texashunting #duckhunting #quailhunting #squirrelhunting #deerseason #texas"
+}

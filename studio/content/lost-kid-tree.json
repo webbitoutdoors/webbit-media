@@ -1,0 +1,97 @@
+{
+ "id": "lost-kid-tree",
+ "series": "Outdoor Families",
+ "sound": "porch-picking",
+ "link": "https://webbitoutdoors.wordpress.com/2026/05/27/how-to-get-your-kids-into-camping-without-the-meltdowns/",
+ "board": "bushcraft",
+ "slides": [
+  {
+   "type": "hook",
+   "ts": 12,
+   "kicker": "Outdoor Families",
+   "title": "Ask your kid this <em>tonight</em>",
+   "body": "You are lost in the woods. What do you do first?"
+  },
+  {
+   "type": "text",
+   "kicker": "The right answer",
+   "title": "Stop and hug a tree",
+   "body": "Pick one tree and stay with it. Kids who stay put get found faster than kids who keep moving."
+  },
+  {
+   "type": "rows",
+   "kicker": "Teach them the rest",
+   "rows": [
+    [
+     "Noise",
+     "Blow a whistle"
+    ],
+    [
+     "Warm",
+     "Bundle up, stay dry"
+    ],
+    [
+     "Searchers",
+     "Answer them"
+    ],
+    [
+     "Trouble",
+     "You are not in any"
+    ]
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Send this to a parent you camp with",
+   "body": "Child missing outdoors? Call 911 right away.",
+   "cta": "Search WEBBiT Field Notes",
+   "src": "Source: San Diego Mountain Rescue, Hug-a-Tree"
+  }
+ ],
+ "pin": {
+  "kicker": "Field Notes",
+  "title": "What to teach kids to do if they get lost in the woods",
+  "rows": [
+   [
+    "First",
+    "Stop, hug a tree"
+   ],
+   [
+    "Noise",
+    "Blow a whistle"
+   ],
+   [
+    "Warm",
+    "Bundle up, stay dry"
+   ],
+   [
+    "Searchers",
+    "Answer them"
+   ],
+   [
+    "Remember",
+    "Not in trouble"
+   ]
+  ]
+ },
+ "story": {
+  "kicker": "Outdoor Families",
+  "title": "Would your kid know what to do?",
+  "body": "Lost in the woods? Stop, hug a tree, blow a whistle.",
+  "cta": "Link in bio"
+ },
+ "caption": "Ask your kid tonight: you are lost in the woods, what do you do first? The answer search and rescue teams teach is stop and hug a tree. Stay with it. Blow a whistle, stay warm and dry, and answer the people calling your name. And tell them now that nobody will be mad. Put a whistle on their jacket before the next trip. What did your kid say?\n\nSend this to a parent you camp with.\n\nIf a child is missing outdoors, call 911 right away.\n\nSource: San Diego Mountain Rescue Team, Hug-a-Tree and Survive.\n\n#outdoorkids #familycamping #hikingwithkids #campingtips #texasoutdoors #texas",
+ "yt_title": "Ask your kid this before your next hike",
+ "yt_desc": "What should a child do if they get lost in the woods? Search and rescue teams teach Hug-a-Tree: stop, pick one tree and stay with it, blow a whistle, stay warm and dry, and answer searchers. Tell them ahead of time that they are not in trouble. If a child is missing outdoors, call 911 right away. Source: San Diego Mountain Rescue Team, Hug-a-Tree and Survive. More on camping with kids at WEBBiT Field Notes. Photo: USFWS.",
+ "yt_tags": [
+  "hiking with kids",
+  "kids outdoors",
+  "hug a tree",
+  "family camping",
+  "outdoor safety",
+  "lost in the woods"
+ ],
+ "pin_desc": "Ask your kid: you are lost in the woods, what do you do first? The answer search and rescue teams teach is stop and hug a tree. Stay with it. Blow a whistle, stay warm and dry, and answer the people calling your name. And tell them now that nobody will be mad. Put a whistle on their jacket before the next trip. #texas #outdoors",
+ "photo": "kids-trail.jpg",
+ "photoPos": "60% 40%"
+}

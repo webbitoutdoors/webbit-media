@@ -1,0 +1,113 @@
+{
+ "id": "deer-ends-sunday",
+ "series": "Season Check",
+ "sound": "trail-beat",
+ "link": "https://webbitoutdoors.wordpress.com/2026/11/07/texas-deer-season-2026-27-dates-bag-limits-and-rule-changes/",
+ "board": "hunting",
+ "slides": [
+  {
+   "type": "hook",
+   "ts": 12,
+   "kicker": "Season Check",
+   "title": "Four Texas deer seasons end <em>Sunday</em>",
+   "body": "Is yours one of them?"
+  },
+  {
+   "type": "rows",
+   "kicker": "Last day: January 17",
+   "rows": [
+    [
+     "South Zone general",
+     "Jan 17"
+    ],
+    [
+     "North special late",
+     "Jan 17"
+    ],
+    [
+     "Muzzleloader",
+     "Jan 17"
+    ],
+    [
+     "Late youth",
+     "Jan 17"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "Still open after that",
+   "rows": [
+    [
+     "South special late",
+     "To Jan 31"
+    ],
+    [
+     "Ducks",
+     "To Jan 31"
+    ],
+    [
+     "Quail",
+     "To Feb 28"
+    ],
+    [
+     "East TX squirrel",
+     "To Feb 28"
+    ]
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Which one are you still hunting?",
+   "body": "Not every county has every season. Check yours.",
+   "cta": "Search WEBBiT Field Notes",
+   "src": "Source: TPWD 2026-27 season dates"
+  }
+ ],
+ "pin": {
+  "kicker": "Field Notes",
+  "title": "What Texas hunting seasons close January 17, 2027",
+  "rows": [
+   [
+    "South general deer",
+    "Jan 17"
+   ],
+   [
+    "North special late",
+    "Jan 17"
+   ],
+   [
+    "South special late",
+    "Jan 31"
+   ],
+   [
+    "Ducks",
+    "Jan 31"
+   ],
+   [
+    "Quail",
+    "Feb 28"
+   ]
+  ]
+ },
+ "story": {
+  "kicker": "Season Check",
+  "title": "Last week for a lot of deer hunters",
+  "body": "Four Texas deer seasons close January 17.",
+  "cta": "Link in bio"
+ },
+ "caption": "Four Texas deer seasons end Sunday, January 17: South Zone general, North Zone special late, muzzleloader, and late youth. Not done yet? South Zone special late runs January 18 to 31 in counties that have it. Ducks go to January 31. Quail and East Texas squirrel go to February 28. Check your county before you load the truck.\n\nWhich one are you still hunting?\n\nSource: Texas Parks and Wildlife 2026-27 season dates.\n\n#deerhunting #texashunting #deerseason #duckhunting #whitetail #texas",
+ "yt_title": "Four Texas deer seasons end Sunday",
+ "yt_desc": "Closing January 17, 2027 in Texas: South Zone general deer, North Zone special late, muzzleloader, and late youth season. Still open after that: South Zone special late (January 18 to 31), ducks (to January 31), quail (to February 28), and East Texas squirrel (to February 28). Not every county has every season, so check yours in the TPWD Outdoor Annual. Source: TPWD. Full season guide on WEBBiT Field Notes. Photo: Courtney Celley, USFWS.",
+ "yt_tags": [
+  "texas deer season",
+  "deer season dates",
+  "texas hunting",
+  "tpwd",
+  "duck season",
+  "whitetail"
+ ],
+ "pin_desc": "Four Texas deer seasons end January 17, 2027: South Zone general, North Zone special late, muzzleloader, and late youth. South Zone special late runs January 18 to 31 in counties that have it. Ducks go to January 31. Quail and East Texas squirrel go to February 28. Check your county before you load the truck. #texas #outdoors",
+ "photo": "deer-winter.jpg",
+ "photoPos": "42% 30%"
+}

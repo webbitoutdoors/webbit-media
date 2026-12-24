@@ -734,14 +734,6 @@
   },
   {
    "date": "2026-12-27",
-   "slot": "evening",
-   "type": "instagram_reel",
-   "id": "chupacabra",
-   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/reels/chupacabra.mp4",
-   "caption": "Summer 2007, Cuero, Texas. A rancher finds a hairless, gray, big-toothed animal and saves the head in her freezer. The DNA came back coyote. The scary look? Severe mange. Seen a mangy coyote that made you look twice? Tell us below. Full story on Field Notes, link in bio.\n\n#chupacabra #texaslegends #cryptids #coyote #southtexas #texas"
-  },
-  {
-   "date": "2026-12-27",
    "slot": "noon",
    "type": "youtube_short",
    "id": "chupacabra",
@@ -776,6 +768,14 @@
    "description": "Summer 2007, Cuero, Texas. A rancher finds a hairless, gray, big-toothed animal and saves the head in her freezer. The DNA came back coyote. The scary look? Severe mange. Seen a mangy coyote that made you look twice? Tell us below. Full story on Field Notes, link in bio. #texas #outdoors",
    "link": "https://webbitoutdoors.wordpress.com/2026/12/27/texas-chupacabra-cuero/?utm_source=pinterest&utm_medium=social&utm_campaign=daily",
    "alt_text": "The Texas Chupacabra: what was really killing chickens in Cuero"
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "evening",
+   "type": "instagram_reel",
+   "id": "chupacabra",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/reels/chupacabra.mp4",
+   "caption": "Summer 2007, Cuero, Texas. A rancher finds a hairless, gray, big-toothed animal and saves the head in her freezer. The DNA came back coyote. The scary look? Severe mange. Seen a mangy coyote that made you look twice? Tell us below. Full story on Field Notes, link in bio.\n\n#chupacabra #texaslegends #cryptids #coyote #southtexas #texas"
   },
   {
    "date": "2026-12-28",
@@ -1498,6 +1498,170 @@
    "caption": "Never sleep with a fuel-burning heater running in your tent. Carbon monoxide can kill you before you wake up. Do it right, though, and winter might be the best camping season in Texas. No chiggers, no mosquitoes, quiet parks. Bring a bag rated about 10 degrees below the forecast low, a good pad, and a beanie to sleep in. Check the burn ban the morning you leave. Where is your favorite winter campsite? Full guide on Field Notes, link in bio.\n\nSend this to your camping crew.\n\nSources: CPSC, Texas State Parks.\n\n#wintercamping #texascamping #statepark #camping #campfire #texas"
   },
   {
+   "date": "2027-01-11",
+   "slot": "noon",
+   "type": "youtube_short",
+   "id": "deer-ends-sunday",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/reels/deer-ends-sunday.mp4",
+   "title": "Four Texas deer seasons end Sunday",
+   "description": "Closing January 17, 2027 in Texas: South Zone general deer, North Zone special late, muzzleloader, and late youth season. Still open after that: South Zone special late (January 18 to 31), ducks (to January 31), quail (to February 28), and East Texas squirrel (to February 28). Not every county has every season, so check yours in the TPWD Outdoor Annual. Source: TPWD. Full season guide on WEBBiT Field Notes. Photo: Courtney Celley, USFWS.",
+   "tags": [
+    "texas deer season",
+    "deer season dates",
+    "texas hunting",
+    "tpwd",
+    "duck season",
+    "whitetail"
+   ],
+   "categoryId": "26"
+  },
+  {
+   "date": "2027-01-11",
+   "slot": "noon",
+   "type": "instagram_story",
+   "id": "deer-ends-sunday",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/stories/deer-ends-sunday.jpg"
+  },
+  {
+   "date": "2027-01-11",
+   "slot": "noon",
+   "type": "pinterest_pin",
+   "id": "deer-ends-sunday",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/pins/deer-ends-sunday.jpg",
+   "board_id": "708261547587903714",
+   "title": "What Texas hunting seasons close January 17, 2027",
+   "description": "Four Texas deer seasons end January 17, 2027: South Zone general, North Zone special late, muzzleloader, and late youth. South Zone special late runs January 18 to 31 in counties that have it. Ducks go to January 31. Quail and East Texas squirrel go to February 28. Check your county before you load the truck. #texas #outdoors",
+   "link": "https://webbitoutdoors.wordpress.com/2026/11/07/texas-deer-season-2026-27-dates-bag-limits-and-rule-changes/?utm_source=pinterest&utm_medium=social&utm_campaign=daily",
+   "alt_text": "What Texas hunting seasons close January 17, 2027"
+  },
+  {
+   "date": "2027-01-11",
+   "slot": "noon",
+   "type": "instagram_carousel",
+   "id": "car-deer-ends-sunday",
+   "files": [
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-deer-ends-sunday-1.jpg",
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-deer-ends-sunday-2.jpg",
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-deer-ends-sunday-3.jpg",
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-deer-ends-sunday-4.jpg",
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-deer-ends-sunday-5.jpg"
+   ],
+   "caption": "Deer season winding down does not mean you are done. Save this one. Swipe for what closes January 17, what runs to January 31, and what stays open into February. Some seasons are only in certain counties, so check yours in the TPWD Outdoor Annual.\n\nSource: Texas Parks and Wildlife.\n\n#texashunting #duckhunting #quailhunting #squirrelhunting #deerseason #texas"
+  },
+  {
+   "date": "2027-01-11",
+   "slot": "evening",
+   "type": "instagram_reel",
+   "id": "deer-ends-sunday",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/reels/deer-ends-sunday.mp4",
+   "caption": "Four Texas deer seasons end Sunday, January 17: South Zone general, North Zone special late, muzzleloader, and late youth. Not done yet? South Zone special late runs January 18 to 31 in counties that have it. Ducks go to January 31. Quail and East Texas squirrel go to February 28. Check your county before you load the truck.\n\nWhich one are you still hunting?\n\nSource: Texas Parks and Wildlife 2026-27 season dates.\n\n#deerhunting #texashunting #deerseason #duckhunting #whitetail #texas"
+  },
+  {
+   "date": "2027-01-12",
+   "slot": "noon",
+   "type": "youtube_short",
+   "id": "compass-true-north",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/reels/compass-true-north.mp4",
+   "title": "Your compass doesn't point to true north",
+   "description": "A compass points to magnetic north, but maps are drawn to true north. The difference is called declination. In early 2027 it is about 2 degrees east in Houston, 3 in Austin, 5 in Lubbock and 7 in El Paso. Each degree you ignore puts you about 92 feet off for every mile. Look up your location on the NOAA declination calculator, since it changes over time. Source: NOAA World Magnetic Model. Map reading guide on WEBBiT Field Notes. Photo: Staff Sgt. Clay Lancaster, U.S. Air Force.",
+   "tags": [
+    "compass",
+    "land navigation",
+    "bushcraft",
+    "declination",
+    "map reading",
+    "hiking tips"
+   ],
+   "categoryId": "26"
+  },
+  {
+   "date": "2027-01-12",
+   "slot": "noon",
+   "type": "instagram_story",
+   "id": "compass-true-north",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/stories/compass-true-north.jpg"
+  },
+  {
+   "date": "2027-01-12",
+   "slot": "noon",
+   "type": "pinterest_pin",
+   "id": "compass-true-north",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/pins/compass-true-north.jpg",
+   "board_id": "708261547587616821",
+   "title": "Compass declination in Texas: how far off is north?",
+   "description": "Your compass points to magnetic north. Your map is drawn to true north. The gap is called declination, and in Texas it runs from about 1 degree on the east side to about 7 degrees in El Paso. One degree is roughly 92 feet for every mile you walk. Look up your spot on the NOAA calculator, then set it on your compass before you leave the truck. Map reading guide is on Field Notes. #texas #outdoors",
+   "link": "https://webbitoutdoors.wordpress.com/2026/05/18/how-to-read-a-topographic-map-for-beginners/?utm_source=pinterest&utm_medium=social&utm_campaign=daily",
+   "alt_text": "Compass declination in Texas: how far off is north?"
+  },
+  {
+   "date": "2027-01-12",
+   "slot": "evening",
+   "type": "instagram_reel",
+   "id": "compass-true-north",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/reels/compass-true-north.mp4",
+   "caption": "Your compass points to magnetic north. Your map is drawn to true north. The gap is called declination, and in Texas it runs from about 1 degree on the east side to about 7 degrees in El Paso. One degree is roughly 92 feet for every mile you walk. Look up your spot on the NOAA calculator, then set it on your compass before you leave the truck. Map reading guide is on Field Notes, link in bio.\n\nSource: NOAA World Magnetic Model.\n\n#bushcraft #landnavigation #compass #hiking #texasoutdoors #texas"
+  },
+  {
+   "date": "2027-01-13",
+   "slot": "noon",
+   "type": "youtube_short",
+   "id": "trail-cam-nothing",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/reels/trail-cam-nothing.mp4",
+   "title": "900 trail cam photos and not one deer",
+   "description": "Empty trail camera photos usually come from the setup. Face the camera north so the sun stays out of the lens, hang it about 3 feet up for deer, aim it about 45 degrees to the trail, and trim grass and limbs that move in the wind. Test it before you leave. Sources: National Deer Association, Browning Trail Cameras, Field and Stream. Full setup guide on WEBBiT Field Notes. Photo: Cortez Rohr, USFWS.",
+   "tags": [
+    "trail camera",
+    "trail cam setup",
+    "deer scouting",
+    "trail camera tips",
+    "hunting tips",
+    "outdoor tech"
+   ],
+   "categoryId": "26"
+  },
+  {
+   "date": "2027-01-13",
+   "slot": "noon",
+   "type": "instagram_story",
+   "id": "trail-cam-nothing",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/stories/trail-cam-nothing.jpg"
+  },
+  {
+   "date": "2027-01-13",
+   "slot": "noon",
+   "type": "pinterest_pin",
+   "id": "trail-cam-nothing",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/pins/trail-cam-nothing.jpg",
+   "board_id": "708261547587903714",
+   "title": "How to set up a trail camera and stop empty photos",
+   "description": "900 photos and not one deer. Most of the time it is the setup, not the camera. Face it north so the sun is not in the lens. Hang it about 3 feet up. Aim it at an angle to the trail instead of straight across. Trim anything that moves in the wind. Then walk in front of it and test it before you leave. What is the best thing you have ever caught on camera? Full setup guide on Field Notes. #texas #outdoors",
+   "link": "https://webbitoutdoors.wordpress.com/2027/01/12/how-to-set-up-trail-camera/?utm_source=pinterest&utm_medium=social&utm_campaign=daily",
+   "alt_text": "How to set up a trail camera and stop empty photos"
+  },
+  {
+   "date": "2027-01-13",
+   "slot": "noon",
+   "type": "instagram_carousel",
+   "id": "car-trail-cam-nothing",
+   "files": [
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-trail-cam-nothing-1.jpg",
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-trail-cam-nothing-2.jpg",
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-trail-cam-nothing-3.jpg",
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-trail-cam-nothing-4.jpg",
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-trail-cam-nothing-5.jpg",
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-trail-cam-nothing-6.jpg"
+   ],
+   "caption": "Save this for the next time you hang a camera. Where to put it, how to aim it, what to set, and how long to leave it alone. Full guide on Field Notes, link in bio.\n\n#trailcamera #trailcam #deerscouting #huntingtips #texashunting #texas"
+  },
+  {
+   "date": "2027-01-13",
+   "slot": "evening",
+   "type": "instagram_reel",
+   "id": "trail-cam-nothing",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/reels/trail-cam-nothing.mp4",
+   "caption": "900 photos and not one deer. Most of the time it is the setup, not the camera. Face it north so the sun is not in the lens. Hang it about 3 feet up. Aim it at an angle to the trail instead of straight across. Trim anything that moves in the wind. Then walk in front of it and test it before you leave. What is the best thing you have ever caught on camera? Full setup guide on Field Notes, link in bio.\n\nSources: National Deer Association, Browning Trail Cameras, Field and Stream.\n\n#trailcamera #trailcam #deerscouting #texashunting #outdoortech #texas"
+  },
+  {
    "date": "2027-01-14",
    "slot": "noon",
    "type": "youtube_short",
@@ -1517,11 +1681,123 @@
   },
   {
    "date": "2027-01-14",
+   "slot": "noon",
+   "type": "instagram_story",
+   "id": "army-camels",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/stories/army-camels.jpg"
+  },
+  {
+   "date": "2027-01-14",
    "slot": "evening",
    "type": "instagram_reel",
    "id": "army-camels",
    "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/reels/army-camels.mp4",
    "caption": "The Army brought camels to Texas. It got weird. In 1856 a shipload of them landed at Indianola and marched to Camp Verde in the Hill Country. They worked, too. Then the Civil War hit, the herd got sold off, and some wandered away. By the 1880s, folks in Arizona were telling stories about a giant red beast. Had you ever heard this one?\n\nSend this to a buddy who won't believe it.\n\nSources: Smithsonian Magazine, U.S. Army, Texas Highways, Sharlot Hall Museum.\n\n#texashistory #texaslegends #campverde #oldwest #redghost #texas"
+  },
+  {
+   "date": "2027-01-15",
+   "slot": "noon",
+   "type": "youtube_short",
+   "id": "lost-kid-tree",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/reels/lost-kid-tree.mp4",
+   "title": "Ask your kid this before your next hike",
+   "description": "What should a child do if they get lost in the woods? Search and rescue teams teach Hug-a-Tree: stop, pick one tree and stay with it, blow a whistle, stay warm and dry, and answer searchers. Tell them ahead of time that they are not in trouble. If a child is missing outdoors, call 911 right away. Source: San Diego Mountain Rescue Team, Hug-a-Tree and Survive. More on camping with kids at WEBBiT Field Notes. Photo: USFWS.",
+   "tags": [
+    "hiking with kids",
+    "kids outdoors",
+    "hug a tree",
+    "family camping",
+    "outdoor safety",
+    "lost in the woods"
+   ],
+   "categoryId": "26"
+  },
+  {
+   "date": "2027-01-15",
+   "slot": "noon",
+   "type": "instagram_story",
+   "id": "lost-kid-tree",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/stories/lost-kid-tree.jpg"
+  },
+  {
+   "date": "2027-01-15",
+   "slot": "noon",
+   "type": "pinterest_pin",
+   "id": "lost-kid-tree",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/pins/lost-kid-tree.jpg",
+   "board_id": "708261547587616821",
+   "title": "What to teach kids to do if they get lost in the woods",
+   "description": "Ask your kid: you are lost in the woods, what do you do first? The answer search and rescue teams teach is stop and hug a tree. Stay with it. Blow a whistle, stay warm and dry, and answer the people calling your name. And tell them now that nobody will be mad. Put a whistle on their jacket before the next trip. #texas #outdoors",
+   "link": "https://webbitoutdoors.wordpress.com/2026/05/27/how-to-get-your-kids-into-camping-without-the-meltdowns/?utm_source=pinterest&utm_medium=social&utm_campaign=daily",
+   "alt_text": "What to teach kids to do if they get lost in the woods"
+  },
+  {
+   "date": "2027-01-15",
+   "slot": "noon",
+   "type": "instagram_carousel",
+   "id": "car-lost-kid-tree",
+   "files": [
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-lost-kid-tree-1.jpg",
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-lost-kid-tree-2.jpg",
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-lost-kid-tree-3.jpg",
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-lost-kid-tree-4.jpg",
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-lost-kid-tree-5.jpg",
+    "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/carousels/car-lost-kid-tree-6.jpg"
+   ],
+   "caption": "Save this and go over it in the truck on the way there. Four things every kid should know before a camping trip or hike. Clip a whistle on their jacket while you are at it.\n\nIf a child is missing outdoors, call 911 right away.\n\nSource: San Diego Mountain Rescue Team, Hug-a-Tree and Survive.\n\n#outdoorkids #familycamping #hikingwithkids #scouting #campingtips #texas"
+  },
+  {
+   "date": "2027-01-15",
+   "slot": "evening",
+   "type": "instagram_reel",
+   "id": "lost-kid-tree",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/reels/lost-kid-tree.mp4",
+   "caption": "Ask your kid tonight: you are lost in the woods, what do you do first? The answer search and rescue teams teach is stop and hug a tree. Stay with it. Blow a whistle, stay warm and dry, and answer the people calling your name. And tell them now that nobody will be mad. Put a whistle on their jacket before the next trip. What did your kid say?\n\nSend this to a parent you camp with.\n\nIf a child is missing outdoors, call 911 right away.\n\nSource: San Diego Mountain Rescue Team, Hug-a-Tree and Survive.\n\n#outdoorkids #familycamping #hikingwithkids #campingtips #texasoutdoors #texas"
+  },
+  {
+   "date": "2027-01-17",
+   "slot": "noon",
+   "type": "youtube_short",
+   "id": "wet-tent",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/reels/wet-tent.mp4",
+   "title": "Your tent is wet and it never rained",
+   "description": "Water inside a tent on a dry night is usually condensation. Your breath warms the air, and that damp air turns to water on the cold rainfly. Open the vents even when it is cold, pull the fly tight so it stays off the inner tent, keep wet gear out, and camp away from water. Sources: MSR, NEMO Equipment, REI. Winter camping guide on WEBBiT Field Notes. Photo: Adam Griffith (CC0).",
+   "tags": [
+    "tent condensation",
+    "winter camping",
+    "camping tips",
+    "tent camping",
+    "texas camping",
+    "camping hacks"
+   ],
+   "categoryId": "26"
+  },
+  {
+   "date": "2027-01-17",
+   "slot": "noon",
+   "type": "instagram_story",
+   "id": "wet-tent",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/stories/wet-tent.jpg"
+  },
+  {
+   "date": "2027-01-17",
+   "slot": "noon",
+   "type": "pinterest_pin",
+   "id": "wet-tent",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/pins/wet-tent.jpg",
+   "board_id": "708261547587616821",
+   "title": "Why your tent is wet inside when it did not rain",
+   "description": "Woke up to a wet tent and it never rained? That was you. Your breath hits the cold rainfly and turns back into water. Crack the vents even when it is cold, pull the fly tight so it is not touching the inner tent, keep wet clothes out, and set up away from the creek. You will not stop all of it, but you will sleep a lot drier. Winter camping guide is on Field Notes. #texas #outdoors",
+   "link": "https://webbitoutdoors.wordpress.com/2026/12/03/winter-camping-in-texas-where-to-go-and-what-to-bring/?utm_source=pinterest&utm_medium=social&utm_campaign=daily",
+   "alt_text": "Why your tent is wet inside when it did not rain"
+  },
+  {
+   "date": "2027-01-17",
+   "slot": "evening",
+   "type": "instagram_reel",
+   "id": "wet-tent",
+   "file": "https://raw.githubusercontent.com/webbitoutdoors/webbit-media/main/reels/wet-tent.mp4",
+   "caption": "Woke up to a wet tent and it never rained? That was you. Your breath hits the cold rainfly and turns back into water. Crack the vents even when it is cold, pull the fly tight so it is not touching the inner tent, keep wet clothes out, and set up away from the creek. You will not stop all of it, but you will sleep a lot drier. Winter camping guide is on Field Notes, link in bio.\n\nSources: MSR, NEMO Equipment, REI.\n\n#wintercamping #tentcamping #campingtips #texascamping #camping #texas"
   }
  ]
 }
