@@ -1,0 +1,113 @@
+{
+ "id": "winter-blue-cats",
+ "series": "Fishing",
+ "sound": "dawn-woods",
+ "link": "https://webbitoutdoors.wordpress.com/2026/12/06/texas-fishing-for-beginners/",
+ "board": "fishing",
+ "slides": [
+  {
+   "type": "hook",
+   "ts": 12,
+   "kicker": "Fishing",
+   "title": "Want a giant catfish? <em>Go when it is cold.</em>",
+   "body": "Winter is big blue catfish time in Texas."
+  },
+  {
+   "type": "rows",
+   "kicker": "How to find them",
+   "rows": [
+    [
+     "Bait",
+     "Fresh cut shad"
+    ],
+    [
+     "Hook",
+     "Big circle hook"
+    ],
+    [
+     "Sunny day",
+     "Try shallow flats"
+    ],
+    [
+     "No luck",
+     "Follow the shad"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "Statewide limits",
+   "rows": [
+    [
+     "Blue plus channel",
+     "25 a day"
+    ],
+    [
+     "20 inches or longer",
+     "Only 10 of those"
+    ],
+    [
+     "Minimum length",
+     "None"
+    ],
+    [
+     "Your lake",
+     "May be different"
+    ]
+   ]
+  },
+  {
+   "type": "end",
+   "title": "What is your biggest catfish?",
+   "body": "Look up your lake first. Waco has its own rule.",
+   "cta": "Search WEBBiT Field Notes",
+   "src": "Sources: TPWD Outdoor Annual, TPW Magazine"
+  }
+ ],
+ "story": {
+  "kicker": "Fishing",
+  "title": "Too cold to fish?",
+  "body": "Not for big blue catfish.",
+  "cta": "Link in bio"
+ },
+ "caption": "Cold weather is when a lot of Texas anglers go after giant blue catfish. Use fresh cut shad on a big circle hook. On a sunny afternoon, try shallow flats that have warmed up. If nothing bites, find the shad and fish there. Statewide you can keep 25 blue and channel catfish a day combined, and only 10 can be 20 inches or longer. Some lakes have their own rules. At Lake Waco, blues from 30 to 45 inches go back. What is your biggest catfish?\n\nSources: TPWD Outdoor Annual, Texas Parks and Wildlife Magazine.\n\n#catfishing #bluecatfish #texasfishing #winterfishing #fishing #texas",
+ "yt_title": "Want a giant catfish? Fish the cold",
+ "yt_desc": "Winter is a prime time for big blue catfish in Texas. Use fresh cut shad on a large circle hook, check sun-warmed shallow flats, and follow schools of shad. Statewide daily bag is 25 blue and channel catfish combined, and only 10 can be 20 inches or longer. No statewide minimum length. Some lakes, including Waco, have special limits, so check yours. Sources: TPWD Outdoor Annual 2026-27, Texas Parks and Wildlife Magazine. Fishing guide on WEBBiT Field Notes. Photo: Sam Stukel, USFWS.",
+ "yt_tags": [
+  "blue catfish",
+  "catfishing",
+  "texas fishing",
+  "winter fishing",
+  "trophy catfish",
+  "tpwd"
+ ],
+ "photo": "blue-catfish.jpg",
+ "photoPos": "50% 30%",
+ "pin": {
+  "kicker": "Field Notes",
+  "title": "Winter blue catfish in Texas: bait, spots and limits",
+  "rows": [
+   [
+    "Bait",
+    "Fresh cut shad"
+   ],
+   [
+    "Hook",
+    "Big circle hook"
+   ],
+   [
+    "Sunny day",
+    "Shallow flats"
+   ],
+   [
+    "Daily bag",
+    "25, blue plus channel"
+   ],
+   [
+    "20 in or longer",
+    "Only 10"
+   ]
+  ]
+ },
+ "pin_desc": "How to catch big blue catfish in a Texas winter: fresh cut shad, a big circle hook, and sun-warmed flats. Plus the statewide limits. Check your lake for special rules. #texasfishing #catfishing"
+}

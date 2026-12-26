@@ -1,0 +1,53 @@
+{
+ "id": "marfa-lights",
+ "series": "Texas Legends",
+ "sound": "texas-night",
+ "board": "legends",
+ "slides": [
+  {
+   "type": "hook",
+   "ts": 12,
+   "kicker": "Texas Legends",
+   "title": "Lights glow over this desert. <em>Students chased them.</em>",
+   "body": "Marfa, Texas."
+  },
+  {
+   "type": "text",
+   "kicker": "The legend",
+   "title": "They glow, split, and vanish",
+   "body": "The story goes back to a young cowboy driving cattle in 1883. He thought they were campfires."
+  },
+  {
+   "type": "text",
+   "kicker": "The test",
+   "title": "In 2004, students went to find out",
+   "body": "UT Dallas physics students tracked them for four days. Their answer: headlights on Highway 67."
+  },
+  {
+   "type": "end",
+   "title": "Headlights, or something else?",
+   "body": "Judge for yourself: US 90, 9 miles east of Marfa.",
+   "cta": "Search WEBBiT Field Notes",
+   "src": "Sources: Texas Monthly, UT Dallas students"
+  }
+ ],
+ "story": {
+  "kicker": "Texas Legends",
+  "title": "Would you pull over?",
+  "body": "Glowing lights in the desert outside Marfa, Texas.",
+  "cta": "Link in bio"
+ },
+ "caption": "Outside Marfa, Texas, people pull over at night to watch lights glow, split apart and disappear. The story goes back to a young cowboy driving cattle in 1883. In 2004, a group of physics students from UT Dallas spent four days tracking them. Their answer was headlights on Highway 67. Plenty of folks who have seen them still do not buy it. The viewing area is on US 90, about 9 miles east of Marfa. Headlights, or something else?\n\nSources: Texas Monthly, UT Dallas Society of Physics Students. Photo: NPS, night sky over Big Bend, not the lights themselves.\n\n#marfalights #marfatexas #texaslegends #westtexas #unexplained #texas",
+ "yt_title": "The Marfa Lights: what students found",
+ "yt_desc": "The Marfa Lights are glowing lights seen in the desert east of Marfa, Texas. Local stories trace them to cowboy Robert Reed Ellison in 1883. In May 2004, UT Dallas physics students spent four days tracking the lights and concluded they were car headlights on US 67. The public viewing area is on US 90, about 9 miles east of Marfa. Sources: Texas Monthly, UT Dallas Society of Physics Students. Photo: NPS, night sky over the Chisos Mountains in Big Bend, not the lights themselves.",
+ "yt_tags": [
+  "marfa lights",
+  "marfa texas",
+  "texas legends",
+  "west texas",
+  "ghost lights",
+  "unexplained"
+ ],
+ "photo": "chisos-night-sky.jpg",
+ "photoPos": "50% 70%"
+}

@@ -1,0 +1,97 @@
+{
+ "id": "binocular-numbers",
+ "series": "Outdoor Tech",
+ "sound": "tension",
+ "link": "https://webbitoutdoors.wordpress.com/2026/05/23/best-budget-hunting-gear-for-new-hunters/",
+ "board": "gear",
+ "slides": [
+  {
+   "type": "hook",
+   "ts": 12,
+   "kicker": "Outdoor Tech",
+   "title": "The biggest gear show is this week. <em>You cannot get in.</em>",
+   "body": "SHOT Show is trade only."
+  },
+  {
+   "type": "text",
+   "kicker": "What you can do",
+   "title": "Learn to read the box",
+   "body": "New optics will be all over your feed. Start with two numbers: 8x42."
+  },
+  {
+   "type": "rows",
+   "kicker": "What 8x42 means",
+   "rows": [
+    [
+     "8",
+     "Looks 8x closer"
+    ],
+    [
+     "42",
+     "Front lens, in mm"
+    ],
+    [
+     "More zoom",
+     "More shake"
+    ],
+    [
+     "Bigger lens",
+     "Brighter, heavier"
+    ]
+   ]
+  },
+  {
+   "type": "end",
+   "title": "What gear are you actually replacing this year?",
+   "body": "Know the numbers before you spend.",
+   "cta": "Search WEBBiT Field Notes",
+   "src": "Sources: SHOT Show, REI"
+  }
+ ],
+ "story": {
+  "kicker": "Outdoor Tech",
+  "title": "What does 8x42 mean?",
+  "body": "8 times closer, through a 42 mm front lens.",
+  "cta": "Link in bio"
+ },
+ "caption": "SHOT Show runs January 19 to 22 in Las Vegas, and it is closed to the public. But the new optics are about to be all over your feed, so learn to read the box. In 8x42, the 8 means things look 8 times closer. The 42 is the front lens in millimeters. More zoom also means more shake. A bigger front lens lets in more light and weighs more. What gear are you actually replacing this year?\n\nSources: SHOT Show, REI.\n\n#binoculars #huntinggear #outdoorgear #shotshow #texashunting #hunting",
+ "yt_title": "What 8x42 on binoculars really means",
+ "yt_desc": "SHOT Show 2027 runs January 19 to 22 in Las Vegas and is open to the trade only. Before you buy new optics, know the two numbers. In 8x42, 8 is the magnification and 42 is the front lens diameter in millimeters. Higher magnification also magnifies hand shake. A larger front lens gathers more light but adds weight. Sources: SHOT Show, REI. More gear guides on WEBBiT Field Notes. Photo: Kari Cieszkiewicz, USFWS.",
+ "yt_tags": [
+  "binoculars",
+  "8x42",
+  "hunting gear",
+  "shot show",
+  "outdoor gear",
+  "optics"
+ ],
+ "photo": "binoculars-winter.jpg",
+ "photoPos": "75% 45%",
+ "pin": {
+  "kicker": "Field Notes",
+  "title": "What do the numbers on binoculars mean?",
+  "rows": [
+   [
+    "8 in 8x42",
+    "Looks 8x closer"
+   ],
+   [
+    "42 in 8x42",
+    "Front lens, in mm"
+   ],
+   [
+    "More zoom",
+    "More shake"
+   ],
+   [
+    "Bigger lens",
+    "Brighter, heavier"
+   ],
+   [
+    "Popular size",
+    "8x42"
+   ]
+  ]
+ },
+ "pin_desc": "What do the numbers on binoculars mean? In 8x42, 8 is how much closer things look and 42 is the front lens in millimeters. A quick guide before you buy. #huntinggear #binoculars"
+}

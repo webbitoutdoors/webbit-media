@@ -1,0 +1,97 @@
+{
+ "id": "cold-ground",
+ "series": "Camp Out",
+ "sound": "texas-night",
+ "link": "https://webbitoutdoors.wordpress.com/2026/06/18/sleeping-bag-temperature-ratings-explained-so-you-dont-freeze/",
+ "board": "bushcraft",
+ "slides": [
+  {
+   "type": "hook",
+   "ts": 12,
+   "kicker": "Camp Out",
+   "title": "Your sleeping bag is not why you are <em>freezing</em>",
+   "body": "Look at what is under it."
+  },
+  {
+   "type": "text",
+   "kicker": "The real problem",
+   "title": "The ground is stealing your heat",
+   "body": "Your pad is what stops it. The R-value on the label tells you how well."
+  },
+  {
+   "type": "rows",
+   "kicker": "Same 16 degree bag",
+   "rows": [
+    [
+     "Plain air pad",
+     "Good to about 33"
+    ],
+    [
+     "R 2 foam pad",
+     "About 28"
+    ],
+    [
+     "R 4 pad",
+     "About 19"
+    ],
+    [
+     "R 5 pad",
+     "The full 16"
+    ]
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Stack two pads. The R-values add up.",
+   "body": "Save this before your next cold trip.",
+   "cta": "Search WEBBiT Field Notes",
+   "src": "Sources: REI test data, Outdoor Life"
+  }
+ ],
+ "story": {
+  "kicker": "Camp Out",
+  "title": "Cold in a warm bag?",
+  "body": "Check your pad. The ground steals heat.",
+  "cta": "Link in bio"
+ },
+ "caption": "You bought the warm bag and still froze. Check what is under you. REI tested a 16 degree bag on different pads. On a plain air pad it only worked down to about 33 degrees. It took a pad around R 5 to get the full 16. You do not have to buy a new one, though. R-values add up, so put a foam pad under the one you have. Save this before your next cold trip.\n\nSources: REI test data, Outdoor Life.\n\n#wintercamping #campingtips #sleepingbag #campinggear #tentcamping #texascamping",
+ "yt_title": "Why you freeze in a warm sleeping bag",
+ "yt_desc": "A sleeping bag rating assumes a warm pad under it. In REI test data reported by Outdoor Life, a 16 degree bag performed to about 33 degrees on a plain air pad, 28 on an R 2 foam pad, 19 near R 4, and its full rating around R 5. R-values add together, so stacking a foam pad under your air pad helps. Sources: REI, Outdoor Life. Sleeping bag guide on WEBBiT Field Notes. Photo: Hannah Schwalbe, NPS.",
+ "yt_tags": [
+  "sleeping pad",
+  "r value",
+  "winter camping",
+  "sleeping bag",
+  "camping tips",
+  "camping gear"
+ ],
+ "photo": "tent-night.jpg",
+ "photoPos": "45% 85%",
+ "pin": {
+  "kicker": "Field Notes",
+  "title": "Why you are cold in a warm sleeping bag",
+  "rows": [
+   [
+    "Plain air pad",
+    "Good to about 33"
+   ],
+   [
+    "R 2 foam pad",
+    "About 28"
+   ],
+   [
+    "R 4 pad",
+    "About 19"
+   ],
+   [
+    "R 5 pad",
+    "The full 16"
+   ],
+   [
+    "Cheap fix",
+    "Stack two pads"
+   ]
+  ]
+ },
+ "pin_desc": "Cold in a warm sleeping bag? The ground is stealing your heat. How much your sleeping pad changes the rating on your bag, and the cheap fix. #camping #campinggear"
+}

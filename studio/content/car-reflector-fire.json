@@ -1,0 +1,46 @@
+{
+ "id": "car-reflector-fire",
+ "series": "Bushcraft Basics",
+ "photo": "campfire-logs.jpg",
+ "photoPos": "50% 50%",
+ "carousel": [
+  {
+   "type": "hook",
+   "kicker": "Bushcraft Basics",
+   "title": "Build a fire that heats <em>you</em>",
+   "body": "Not the whole woods."
+  },
+  {
+   "type": "text",
+   "kicker": "1. Pick the spot",
+   "title": "Wind at your back",
+   "body": "It pushes smoke away from you. Clear the leaves and grass."
+  },
+  {
+   "type": "text",
+   "kicker": "2. Drive four stakes",
+   "title": "Two pairs, 3 feet apart",
+   "body": "Leave about 6 inches between front and back. Lean them away from the fire."
+  },
+  {
+   "type": "text",
+   "kicker": "3. Stack the wall",
+   "title": "Green logs, 2 to 3 feet tall",
+   "body": "Leave a small gap at the bottom so the fire can breathe."
+  },
+  {
+   "type": "text",
+   "kicker": "4. Light it",
+   "title": "1 to 2 feet in front",
+   "body": "Do not let the fire touch the wall. Sit facing it."
+  },
+  {
+   "type": "end",
+   "title": "Drown it cold before you leave",
+   "body": "Check burn bans and park rules first.",
+   "cta": "Search WEBBiT Field Notes",
+   "src": "From the reflector fire guide on Field Notes"
+  }
+ ],
+ "caption": "How to build a reflector fire, one step at a time. The wall sends heat back to your side so you are not burning on one side and freezing on the other. Save it for the next cold night at camp. The full guide, with the long fire for sleeping, is on Field Notes now. Link in bio.\n\nCheck your county burn ban first, and ask before you build a wall in a park.\n\n#bushcraft #campfire #wintercamping #survivalskills #campingtips #texas"
+}

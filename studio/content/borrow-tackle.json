@@ -1,0 +1,97 @@
+{
+ "id": "borrow-tackle",
+ "series": "Outdoor Families",
+ "sound": "porch-picking",
+ "link": "https://webbitoutdoors.wordpress.com/2026/12/06/texas-fishing-for-beginners/",
+ "board": "fishing",
+ "slides": [
+  {
+   "type": "hook",
+   "ts": 12,
+   "kicker": "Outdoor Families",
+   "title": "Do not buy your kid a fishing rod <em>yet</em>",
+   "body": "Texas will loan you one for free."
+  },
+  {
+   "type": "text",
+   "kicker": "How it works",
+   "title": "Like a library, but for fishing",
+   "body": "Borrow a rod, reel and tackle box for up to 7 days from a loaner site."
+  },
+  {
+   "type": "rows",
+   "kicker": "Keep the trip cheap",
+   "rows": [
+    [
+     "Gear",
+     "Free to borrow"
+    ],
+    [
+     "State park license",
+     "Not needed"
+    ],
+    [
+     "Kids 12 and under",
+     "Free park entry"
+    ],
+    [
+     "You bring",
+     "Bait and snacks"
+    ]
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Call the site before you drive",
+   "body": "Ask what gear they have that day.",
+   "cta": "Search WEBBiT Field Notes",
+   "src": "Source: TPWD Tackle Loaner Program"
+  }
+ ],
+ "story": {
+  "kicker": "Outdoor Families",
+  "title": "Kid wants to fish?",
+  "body": "Texas loans out rods and tackle for free.",
+  "cta": "Link in bio"
+ },
+ "caption": "Before you spend money on a rod your kid might use twice, borrow one. The TPWD Tackle Loaner Program lets you check out rods, reels and a tackle box for up to 7 days, like a library book. Some sites only loan gear to use right there, so call first. Fish inside a state park and nobody needs a license. Kids 12 and under get in free. Adults still pay the entry fee. Save this for the next warm Saturday.\n\nSource: Texas Parks and Wildlife, Tackle Loaner Program.\n\n#kidsfishing #texasfishing #texasstateparks #familyoutdoors #fishingwithkids #texas",
+ "yt_title": "Texas will loan your kid a fishing rod",
+ "yt_desc": "The TPWD Tackle Loaner Program lets you borrow rods, reels and tackle boxes for up to 7 days at loaner sites across Texas, including many state parks. Some sites loan gear for on-site use only, so call first. No fishing license is needed inside a Texas state park, but entry fees apply. Children 12 and under enter free. Anyone under 17 needs an adult to borrow gear. Source: Texas Parks and Wildlife. Beginner fishing guide on WEBBiT Field Notes. Photo: USFWS.",
+ "yt_tags": [
+  "kids fishing",
+  "texas fishing",
+  "tackle loaner",
+  "texas state parks",
+  "family outdoors",
+  "fishing for beginners"
+ ],
+ "photo": "kids-fishing-pond.jpg",
+ "photoPos": "55% 60%",
+ "pin": {
+  "kicker": "Field Notes",
+  "title": "Borrow fishing gear for free in Texas",
+  "rows": [
+   [
+    "Rod and reel",
+    "Free to borrow"
+   ],
+   [
+    "Keep it",
+    "Up to 7 days"
+   ],
+   [
+    "State park license",
+    "Not needed"
+   ],
+   [
+    "Kids 12 and under",
+    "Free park entry"
+   ],
+   [
+    "First",
+    "Call the site"
+   ]
+  ]
+ },
+ "pin_desc": "You can borrow a rod, reel and tackle box for free in Texas, for up to 7 days. No license needed inside a state park, and kids 12 and under enter free. Call the site before you go. #texasfishing #kidsfishing"
+}

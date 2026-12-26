@@ -1,0 +1,97 @@
+{
+ "id": "reflector-fire",
+ "series": "Bushcraft Basics",
+ "sound": "campfire",
+ "link": "https://webbitoutdoors.wordpress.com/2027/01/20/reflector-fire-long-fire-stay-warm/",
+ "board": "bushcraft",
+ "slides": [
+  {
+   "type": "hook",
+   "ts": 12,
+   "kicker": "Bushcraft Basics",
+   "title": "Your face is hot. Your back is <em>freezing.</em>",
+   "body": "Most of that heat goes into the dark."
+  },
+  {
+   "type": "text",
+   "kicker": "The fix",
+   "title": "Build a wall behind the fire",
+   "body": "Stack green logs on the far side. The wall sends heat back at you."
+  },
+  {
+   "type": "rows",
+   "kicker": "How to set it",
+   "rows": [
+    [
+     "Wall",
+     "2 to 3 feet tall"
+    ],
+    [
+     "Fire",
+     "1 to 2 feet in front"
+    ],
+    [
+     "Wind",
+     "At your back"
+    ],
+    [
+     "You",
+     "Facing the wall"
+    ]
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Check the burn ban before you light it",
+   "body": "Some parks do not allow a wall. Ask first.",
+   "cta": "Search WEBBiT Field Notes",
+   "src": "From the reflector fire guide on Field Notes"
+  }
+ ],
+ "story": {
+  "kicker": "Bushcraft Basics",
+  "title": "Cold back, hot face?",
+  "body": "Put a log wall on the far side of the fire.",
+  "cta": "Link in bio"
+ },
+ "caption": "A campfire throws heat in every direction, and most of it is not yours. Stack green logs on the far side, 2 to 3 feet tall, and build the fire a foot or two in front. Sit facing the wall with the wind at your back. Got a big rock face? That works too. Keep your bedding well back from sparks, and drown the fire cold before you leave. Check the burn ban first, and ask before you build a wall in a park.\n\nThe full how-to goes up on Field Notes tomorrow morning.\n\n#bushcraft #campfire #campingtips #wintercamping #survivalskills #texas",
+ "yt_title": "Why your back freezes at the campfire",
+ "yt_desc": "A normal campfire throws heat in every direction. A reflector wall sends some of it back. Stack green logs 2 to 3 feet tall on the far side of the fire, build the fire 1 to 2 feet in front of it, and sit facing the wall with the wind at your back. Check burn bans and park rules first, clear the ground, and keep bedding away from sparks. Full guide on WEBBiT Field Notes. Photo: Free Nature Stock (CC0).",
+ "yt_tags": [
+  "reflector fire",
+  "bushcraft",
+  "campfire",
+  "winter camping",
+  "survival skills",
+  "camping tips"
+ ],
+ "photo": "campfire-logs.jpg",
+ "photoPos": "50% 50%",
+ "pin": {
+  "kicker": "Field Notes",
+  "title": "How to build a reflector fire that heats you, not the woods",
+  "rows": [
+   [
+    "Wall",
+    "2 to 3 ft, green logs"
+   ],
+   [
+    "Fire",
+    "1 to 2 ft in front"
+   ],
+   [
+    "Wind",
+    "At your back"
+   ],
+   [
+    "You",
+    "Facing the wall"
+   ],
+   [
+    "First",
+    "Check the burn ban"
+   ]
+  ]
+ },
+ "pin_desc": "A campfire heats every direction. A simple log wall sends some of that heat back to you. How to build a reflector fire, step by step, plus the long fire for cold nights. Check your burn ban first. #bushcraft #camping"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "car-borrow-tackle",
+ "series": "Outdoor Families",
+ "photo": "kids-fishing-pond.jpg",
+ "photoPos": "55% 60%",
+ "carousel": [
+  {
+   "type": "hook",
+   "kicker": "Outdoor Families",
+   "title": "First fishing trip for <em>almost nothing</em>",
+   "body": "A plan for this weekend."
+  },
+  {
+   "type": "text",
+   "kicker": "1. Find a loaner site",
+   "title": "Search TPWD Tackle Loaner",
+   "body": "Many state parks and some libraries loan gear for free."
+  },
+  {
+   "type": "text",
+   "kicker": "2. Call first",
+   "title": "Ask what is available",
+   "body": "Some sites only loan rods to use right there."
+  },
+  {
+   "type": "text",
+   "kicker": "3. Fish in a state park",
+   "title": "No license needed",
+   "body": "Kids 12 and under get in free. Adults pay the entry fee."
+  },
+  {
+   "type": "text",
+   "kicker": "4. Keep it short",
+   "title": "Quit while it is fun",
+   "body": "Bring bait, snacks and dry socks."
+  },
+  {
+   "type": "end",
+   "title": "Who took you fishing the first time?",
+   "body": "Tell us in the comments.",
+   "cta": "Search WEBBiT Field Notes",
+   "src": "Source: TPWD Tackle Loaner Program"
+  }
+ ],
+ "caption": "A first fishing trip does not need a cart full of gear. Borrow the rod, fish inside a state park, and go home while everybody still likes each other. Who took you fishing the first time?\n\nSource: Texas Parks and Wildlife, Tackle Loaner Program.\n\n#fishingwithkids #texasfishing #texasstateparks #familyoutdoors #kidsoutdoors #texas"
+}

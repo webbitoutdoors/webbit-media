@@ -4,3 +4,11 @@
 - trail-camera.jpg: Cortez Rohr, USFWS (public domain), media 502
 - kids-trail.jpg: USFWS (public domain), media 500
 - campfire-night.jpg: Adam Griffith (CC0), media 504
+- fox-squirrel.jpg: Gary Eslinger, USFWS (public domain), WordPress media 501
+- campfire-logs.jpg: Free Nature Stock (CC0), media 506
+- hog-corral-trap.jpg: Jay Cumbee, USDA (public domain), media 499
+- binoculars-winter.jpg: Kari Cieszkiewicz, USFWS (public domain), Wikimedia Commons
+- chisos-night-sky.jpg: NPS (public domain), Big Bend, Wikimedia Commons
+- kids-fishing-pond.jpg: USFWS Midwest Region (public domain), Wikimedia Commons
+- blue-catfish.jpg: Sam Stukel, USFWS (public domain), Wikimedia Commons
+- tent-night.jpg: Hannah Schwalbe, NPS (public domain), Joshua Tree, Wikimedia Commons
