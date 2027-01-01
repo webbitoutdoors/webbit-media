@@ -13,3 +13,5 @@
 - blue-catfish.jpg: Sam Stukel, USFWS (public domain), Wikimedia Commons
 - tent-night.jpg: Hannah Schwalbe, NPS (public domain), Joshua Tree, Wikimedia Commons
 - reels/trail-cam-nothing.mp4 (video clips, not stills): Kari Cieszkiewicz and USFWS Mountain-Prairie (public domain); Pete Sahr, USDA (public domain); NPS (public domain); grass clip CC0. All from Wikimedia Commons.
+- reels/find-rattlesnake.mp4: USFWS Midwest and BLM (Sterling White) video, NPS photo (public domain); hiker photo by Hermann (CC0). All from Wikimedia Commons.
+- reels/jeans-vs-orange.mp4: Florida Fish and Wildlife, Tony Ifland/USFWS, Liz Julian/USFWS photos (public domain); hiker photo by Hermann (CC0). All from Wikimedia Commons.
