@@ -1,0 +1,102 @@
+{
+ "id": "car-feb-open",
+ "series": "Season Check",
+ "photo": "bobwhite-quail.jpg",
+ "photoPos": "50% 40%",
+ "carousel": [
+  {
+   "type": "hook",
+   "kicker": "Season Check",
+   "title": "Deer season is over. <em>These are not.</em>",
+   "body": "What you can still hunt in Texas this February."
+  },
+  {
+   "type": "rows",
+   "kicker": "Closes February 28",
+   "rows": [
+    [
+     "Quail",
+     "Statewide"
+    ],
+    [
+     "Squirrel",
+     "East Texas"
+    ],
+    [
+     "Javelina",
+     "North Zone"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "Geese close sooner",
+   "rows": [
+    [
+     "West Zone",
+     "Feb 7"
+    ],
+    [
+     "Light geese, East",
+     "Feb 19"
+    ],
+    [
+     "Dark geese, East",
+     "Closed Jan 31"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "Open all year",
+   "rows": [
+    [
+     "Rabbits",
+     "Statewide"
+    ],
+    [
+     "Squirrel",
+     "Other open counties"
+    ],
+    [
+     "Javelina",
+     "South Zone"
+    ],
+    [
+     "Feral hogs",
+     "Private land"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "Next up: spring turkey",
+   "rows": [
+    [
+     "South Zone",
+     "Mar 20"
+    ],
+    [
+     "1-turkey counties",
+     "Apr 1"
+    ],
+    [
+     "North Zone",
+     "Apr 3"
+    ],
+    [
+     "East Texas",
+     "Apr 22"
+    ]
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Check your county before you go",
+   "body": "Not every county has every season.",
+   "cta": "Search WEBBiT Field Notes",
+   "src": "Source: TPWD 2026-27 season dates"
+  }
+ ],
+ "caption": "Deer season is done, but your license is not. Save this for February. Quail, East Texas squirrel and North Zone javelina all close February 28. Not every county has a season for every animal, so check yours in the TPWD Outdoor Annual before you load the truck.\n\nSource: TPWD 2026-27 season dates.\n\n#texashunting #quailhunting #squirrelhunting #javelina #huntingseason #texas"
+}

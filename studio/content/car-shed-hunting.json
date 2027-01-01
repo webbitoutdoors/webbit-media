@@ -1,0 +1,106 @@
+{
+ "id": "car-shed-hunting",
+ "series": "Season Check",
+ "photo": "whitetail-shed.jpg",
+ "photoPos": "50% 50%",
+ "carousel": [
+  {
+   "type": "hook",
+   "kicker": "Shed hunting",
+   "title": "Bucks are dropping antlers <em>right now</em>",
+   "body": "Here is where to look."
+  },
+  {
+   "type": "rows",
+   "kicker": "When",
+   "rows": [
+    [
+     "First ones drop",
+     "Mid-January"
+    ],
+    [
+     "Most big bucks",
+     "By end of Feb"
+    ],
+    [
+     "Young bucks",
+     "A little later"
+    ],
+    [
+     "Last ones",
+     "Mid-April"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "Where",
+   "rows": [
+    [
+     "Trails",
+     "Food to bed"
+    ],
+    [
+     "Crossings",
+     "Fences and creeks"
+    ],
+    [
+     "Beds",
+     "Flattened grass"
+    ],
+    [
+     "Food",
+     "Field edges"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "How",
+   "rows": [
+    [
+     "Speed",
+     "Slow, then stop"
+    ],
+    [
+     "Best light",
+     "Cloudy day"
+    ],
+    [
+     "Missed it?",
+     "Walk it back"
+    ],
+    [
+     "Found one",
+     "Look for its match"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "Before you go",
+   "rows": [
+    [
+     "Private land",
+     "Get permission"
+    ],
+    [
+     "State parks",
+     "Leave them there"
+    ],
+    [
+     "Other public land",
+     "Call first"
+    ]
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Found one? Mark the spot.",
+   "body": "That buck made it through most of the season.",
+   "cta": "Search WEBBiT Field Notes",
+   "src": "Sources: TPWD, Missouri Dept of Conservation"
+  }
+ ],
+ "caption": "Free bone, no tag, and it tells you which bucks made it. TPWD says Texas whitetails drop antlers from mid-January to mid-April, and most mature bucks are done by the end of February. Get permission on private land, and leave them where they lay in state parks. Full guide on Field Notes, link in bio.\n\nWhat is the best shed you ever picked up?\n\nSources: TPWD, Missouri Department of Conservation.\n\n#shedhunting #shedantlers #whitetail #deerlease #texashunting #texas"
+}

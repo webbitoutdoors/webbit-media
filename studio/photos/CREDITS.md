@@ -17,3 +17,8 @@
 - reels/jeans-vs-orange.mp4: Florida Fish and Wildlife, Tony Ifland/USFWS, Liz Julian/USFWS photos (public domain); hiker photo by Hermann (CC0). All from Wikimedia Commons.
 - reels/hog-nose.mp4: USDA APHIS, NASA Kennedy Space Center and USFWS photos (public domain). All from Wikimedia Commons.
 - reels/old-rip.mp4: Robert Burton and Steve Hillebrand, USFWS (public domain); Patrick Alexander (CC0). All from Wikimedia Commons.
+- bobwhite-quail.jpg: Liz Julian, USFWS (public domain), Wikimedia Commons
+- whitetail-shed.jpg: Tom Koerner, USFWS (public domain), Wikimedia Commons, WordPress media 558
+- reels/armadillo-fours.mp4: armadillo clip by gails_pictures, Flickr (CC BY 2.0, credit required); iNaturalist photo 209640017 (CC0); John James Audubon painting (public domain). All from Wikimedia Commons.
+- reels/coldest-spot.mp4: National Park Service photos (public domain): Glacier Bay tent, Neal Herbert (Yellowstone fog), Samantha Laarman (Joshua Tree tent). Wikimedia Commons.
+- reels/texas-grizzly.mp4: USFWS video, NPS photos by Jim Peaco and Jacob W. Frank, USDA NRCS Texas photo (public domain); Gomez Peak by Z3lvs (CC0). Wikimedia Commons.
