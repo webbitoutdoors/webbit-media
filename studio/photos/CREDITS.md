@@ -22,3 +22,4 @@
 - reels/armadillo-fours.mp4: armadillo clip by gails_pictures, Flickr (CC BY 2.0, credit required); iNaturalist photo 209640017 (CC0); John James Audubon painting (public domain). All from Wikimedia Commons.
 - reels/coldest-spot.mp4: National Park Service photos (public domain): Glacier Bay tent, Neal Herbert (Yellowstone fog), Samantha Laarman (Joshua Tree tent). Wikimedia Commons.
 - reels/texas-grizzly.mp4: USFWS video, NPS photos by Jim Peaco and Jacob W. Frank, USDA NRCS Texas photo (public domain); Gomez Peak by Z3lvs (CC0). Wikimedia Commons.
+- reels/screwworm-deer.mp4: Peggy Greb and John Kucharski, USDA ARS; Courtney Celley, Kari Cieszkiewicz and USFWS Mountain-Prairie; Pete Sahr, USDA; NPS. All public domain.

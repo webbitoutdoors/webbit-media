@@ -1,0 +1,105 @@
+{
+ "id": "car-screwworm",
+ "series": "Season Check",
+ "photo": "deer-winter.jpg",
+ "photoPos": "45% 30%",
+ "carousel": [
+  {
+   "type": "hook",
+   "kicker": "Season Check",
+   "title": "Check your deer <em>before loading up</em>",
+   "body": "Screwworm has been found in wild Texas deer."
+  },
+  {
+   "type": "rows",
+   "kicker": "Look for",
+   "rows": [
+    [
+     "Wounds",
+     "Open or draining"
+    ],
+    [
+     "Maggots",
+     "Alive, in the wound"
+    ],
+    [
+     "Smell",
+     "Rotten on a fresh kill"
+    ],
+    [
+     "Live deer",
+     "Shaking its head"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "Where to look",
+   "rows": [
+    [
+     "Face",
+     "Nose, eyes, mouth"
+    ],
+    [
+     "Back end",
+     "Genitals"
+    ],
+    [
+     "Hide",
+     "Every cut"
+    ],
+    [
+     "Cameras",
+     "This month's photos"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "If you find it",
+   "rows": [
+    [
+     "The deer",
+     "Do not move it"
+    ],
+    [
+     "The meat",
+     "Do not eat it"
+    ],
+    [
+     "Proof",
+     "Take photos"
+    ],
+    [
+     "Call TPWD",
+     "512-389-4505"
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "In an infested zone",
+   "rows": [
+    [
+     "Before you leave",
+     "Must be inspected"
+    ],
+    [
+     "The meat",
+     "Debone it"
+    ],
+    [
+     "Not sure?",
+     "800-550-8242"
+    ]
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Look at the zone map before you go",
+   "body": "Zones change fast. Full guide on Field Notes.",
+   "cta": "Search WEBBiT Field Notes",
+   "src": "Source: TPWD. Checked January 1, 2027"
+  }
+ ]
+}
