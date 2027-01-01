@@ -12,3 +12,4 @@
 - kids-fishing-pond.jpg: USFWS Midwest Region (public domain), Wikimedia Commons
 - blue-catfish.jpg: Sam Stukel, USFWS (public domain), Wikimedia Commons
 - tent-night.jpg: Hannah Schwalbe, NPS (public domain), Joshua Tree, Wikimedia Commons
+- reels/trail-cam-nothing.mp4 (video clips, not stills): Kari Cieszkiewicz and USFWS Mountain-Prairie (public domain); Pete Sahr, USDA (public domain); NPS (public domain); grass clip CC0. All from Wikimedia Commons.
